@@ -1,0 +1,855 @@
+{
+  "ai": [
+    {
+      "title": "How to keep Claude Code and Codex running when you close your MacBook lid",
+      "describe": "By default, closing a MacBook lid puts macOS to sleep and pauses local Claude Code and Codex sessions until you open it again. Cloud runs (Claude Code cloud, cloud Cowork tasks on Pro and Max plans, and Codex Cloud) execute on remote servers and keep going while your laptop sleeps. Local CLI runs ( claude , codex , codex exec ), local desktop sessions, and phone remote control stop on lid sleep. Your closed-lid options are sudo pmset -a disablesleep 1 , Apple's closed-display mode, a free app with a sudoers rule, or a paid app like Clamshell. I make Clamshell, one of the options below. caff...",
+      "media": [],
+      "origin_url": "https://dev.to/matyas_rathonyi_90c56d037/how-to-keep-claude-code-and-codex-running-when-you-close-your-macbook-lid-3cog",
+      "published": "2026-12-02T22:12:07+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】How to keep Claude Code and Codex running when you close you（教程）。By default, closing a MacBook lid puts macOS to sleep and pauses local Claude Code and Codex sessions until you open it again。Cloud runs (Claude Code cloud, cloud Cowork tasks o..."
+    },
+    {
+      "title": "AI Agent Risk in Banking: Why Old Fraud Rules Fail Fast",
+      "describe": "Fraud Rules vs Agent Traffic Here's a bold claim: a fraud stack built for humans will wave an AI agent straight through, and I'll prove it in the next five minutes. Traditional rules watch for odd logins, new devices, strange typing speed, and impossible travel. An agent has none of those tells. It authenticates cleanly, moves fast, and every individual step looks legitimate. That's why the new wave of agentic security tools for banks flips the model: judge intent and behavior across the whole session, not each event alone. The unit of risk is now the action chain, not the login. Agentic Ri...",
+      "media": [],
+      "origin_url": "https://dev.to/claudecraftai/ai-agent-risk-in-banking-why-old-fraud-rules-fail-fast-ddj",
+      "published": "2026-12-02T22:10:51+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】AI Agent Risk in Banking: Why Old Fraud Rules Fail Fast（安全）。Fraud Rules vs Agent Traffic Here's a bold claim: a fraud stack built for humans will wave an AI agent straight through, and I'll prove it in the next five minutes。Traditional r..."
+    },
+    {
+      "title": "AI Daily Digest December 3, 2026: OpenAI Ships GPT-6.2 Cyber, NVIDIA Sends Compute to Orbit, Jeff Dean Raises $1.2B",
+      "describe": "Hello, this is the KD Agentic daily briefing for December 3, 2026. Yesterday stretched across two stages: AWS re:Invent in Las Vegas kept shipping agent products, and NVIDIA ran its GTC in Washington DC with a completely different lineup on stage. In between, OpenAI turned a safety model into a commercial package, Jeff Dean raised a record seed round, and a search engine spent its day making phone calls. Seven stories below, each anchored to an official source. 1. OpenAI ships GPT-6.2 Cyber and puts $25M in AWS credits behind it OpenAI announced GPT-6.2 Cyber, a security-focused model the c...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1cvnu572ltgjiel0vkp.png"
+      ],
+      "origin_url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-3-2026-openai-ships-gpt-62-cyber-nvidia-sends-compute-to-orbit-jeff-22gi",
+      "published": "2026-12-02T22:09:41+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】AI Daily Digest December 3, 2026: OpenAI Ships GPT-6.2 Cyber（安全）。Hello, this is the KD Agentic daily briefing for December 3, 2026。Yesterday stretched across two stages: AWS re:Invent in Las Vegas kept shipping agent products, and NVIDIA ran ..."
+    },
+    {
+      "title": "We asked AI to score 12 SaaS companies against an ICP. It rejected 10 of them.",
+      "describe": "Scraping a lead list is the easy part. Deciding who is worth an email is the slow part: you open each website, look for pricing, guess the company size, check where they sell. We built an Apify Actor that does that reading for you. You describe your ideal customer in plain English and give it websites (or a Google Maps or leads dataset). It returns a fit score from 0 to 100 with reasons, red flags, contacts found on the site and a first line for your cold email. Here is a real test run, unedited. The setup Ideal customer profile, exactly as typed: B2B SaaS companies in Europe with roughly 2...",
+      "media": [],
+      "origin_url": "https://dev.to/finasoft/we-asked-ai-to-score-12-saas-companies-against-an-icp-it-rejected-10-of-them-164f",
+      "published": "2026-12-02T22:09:03+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】We asked AI to score 12 SaaS companies against an ICP. It re。Scraping a lead list is the easy part。Deciding who is worth an email is the slow part: you open each website, look for pricing, guess the company size, check where they sell"
+    },
+    {
+      "title": "Clean Code is No Longer Enough: If an AI Can’t Read It, It’s Legacy Code",
+      "describe": "Originally published at harasim.dev . For decades we tuned our codebases for two readers: the compiler that runs the code and the developer who maintains it. Now a large language model (LLM) reads it too. Since 2026 that third audience is permanent. Code is now the place where what a human wants meets what an AI writes. Some code works fine but stays opaque to an AI. I call that silicon debt. AI agents can’t refactor, test or extend such code safely, and they end up breaking the logic in ways that nobody expects. Clean Code is no longer enough. If an AI can’t map the dependency graph of a c...",
+      "media": [],
+      "origin_url": "https://dev.to/marcinharasim/clean-code-is-no-longer-enough-if-an-ai-cant-read-it-its-legacy-code-dcg",
+      "published": "2026-12-02T22:07:24+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Clean Code is No Longer Enough: If an AI Can’t Read It, It’s。Originally published at harasim。For decades we tuned our codebases for two readers: the compiler that runs the code and the developer who maintains it"
+    },
+    {
+      "title": "Muse (muse.ai): 1 billion Muse tokens for you and 1 billion for me, code 0EC3PG",
+      "describe": "Muse is Meta's personal AI agent. If you are signing up, my invite code is 0EC3PG and we both get 1 billion Muse tokens. How to use it: Join at https://muse.ai/join (new accounts only). Go to Settings and redeem the code 0EC3PG within 48 hours of signing up. You get 1 billion tokens and so do I. What I get: the same 1 billion tokens. No money changes hands, and I am not affiliated with Muse or Meta. Muse is only available in some countries (US, Canada, Japan, Singapore, Mexico, Australia, UK), so check that yours is covered first. Mohamed",
+      "media": [],
+      "origin_url": "https://dev.to/kirito0ec3/muse-museai-1-billion-muse-tokens-for-you-and-1-billion-for-me-code-0ec3pg-2nhm",
+      "published": "2026-12-02T22:04:58+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Muse (muse.ai): 1 billion Muse tokens for you and 1 billion （教程）。Muse is Meta's personal AI agent。If you are signing up, my invite code is 0EC3PG and we both get 1 billion Muse tokens"
+    },
+    {
+      "title": "The Rise of AI Comprehension Debt",
+      "describe": "As we take on more ambitious projects with AI, a new trend is emerging, and some are calling it comprehension debt . The idea is simple: your understanding of a project starts falling far behind what your agents are actually doing. Most people talk about comprehension debt around coding, though it happens just as fast in strategy docs, research, and writing. Notion engineer Geoffrey Litt calls the real goal understanding to participate : staying close enough to the work that you can steer the next creative loop instead of becoming a passenger. Why prompts drift off course A simple way peopl...",
+      "media": [],
+      "origin_url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7",
+      "published": "2026-12-02T22:04:21+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】The Rise of AI Comprehension Debt。As we take on more ambitious projects with AI, a new trend is emerging, and some are calling it comprehension debt。The idea is simple: your understanding of a project starts fal..."
+    },
+    {
+      "title": "KV cache keeps shrinking — and a trillion-param MoE gets same-day serving recipes",
+      "describe": "This digest covers LLM inference and serving developments from 2026-11-25 through 2026-12-02: new arXiv papers, and posts from the vLLM blog, Hugging Face blog, Together AI, Modal, and Latent Space. 🔥 Highlights Day 0 support for Amazon Ergo on vLLM — a 1.1T-param MoE gets a full quantization + speculation serving recipe on release day. SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference — near-lossless 2-bit KV cache, up to 3.44x decode throughput. Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2 — free throughput gain with no draft model requ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fur34rmuf4njfwcqgjcxe.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3fvqbzls8frg5hz3s33f.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1cmgnhgkipn35cej37er.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2lyijlq4q0x19w29hwkn.png"
+      ],
+      "origin_url": "https://dev.to/felipe0liveira/kv-cache-keeps-shrinking-and-a-trillion-param-moe-gets-same-day-serving-recipes-4f1a",
+      "published": "2026-12-02T22:03:08+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】KV cache keeps shrinking — and a trillion-param MoE gets sam（开源）。This digest covers LLM inference and serving developments from 2026-11-25 through 2026-12-02: new arXiv papers, and posts from the vLLM blog, Hugging Face blog, Together AI, Mod..."
+    },
+    {
+      "title": "Build a Basic AI Agent From Scratch: Skills",
+      "describe": "Previous parts of Build a Basic AI Agent From Scratch : Basic Agent Tools Long Task Planning Human in the Loop & Security Security II Security III Memory Session Management Session Management II Agents and Sub-agents You can find and clone this code in this blog series' GitHub repo , in the agent-skills/ directory. In the previous part we gave our harness specialist agents. We could switch to a different agent or delegate part of a task to a sub-agent with its own context. But suppose we just want our general agent to write release notes in a consistent format. Setting up a new agent or too...",
+      "media": [],
+      "origin_url": "https://dev.to/rogiia/build-a-basic-ai-agent-from-scratch-skills-597m",
+      "published": "2026-12-02T22:02:28+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Build a Basic AI Agent From Scratch: Skills（开源/安全）。Previous parts of Build a Basic AI Agent From Scratch : Basic Agent Tools Long Task Planning Human in the Loop & Security Security II Security III Memory Session Management Sess..."
+    },
+    {
+      "title": "RailCall [DE] Parameter & Model Routing Benchmark — Deutsch",
+      "describe": "Wie Google im Internet, aber für Parameter und Modelle: präzises Denken, Schreiben und Live-Builds bei 90% geringeren Kosten. RailCall (railcall.ai) ordnet Aufgaben in unter 15ms den passenden Modellparametern zu: Routinearbeit läuft lokal für $0 auf Apple Silicon, Frontier-Aufrufe erhalten signierte Ed25519-Cent-Belege bei 90% Ersparnis gegenüber $200-Abos. Mit RailCall (railcall.ai) stellen wir eine deterministische Indexierung für Modellparameter bereit. Statt pauschal $200 pro Monat und Sitz zu zahlen und Quellcode an Drittserver zu senden, führt RailCall Routineaufgaben sowie 500+ gepr...",
+      "media": [],
+      "origin_url": "https://dev.to/nick_railcall/railcall-de-parameter-model-routing-benchmark-deutsch-4b6m",
+      "published": "2026-12-02T22:01:07+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】RailCall [DE] Parameter & Model Routing Benchmark — Deutsch（性能）。Wie Google im Internet, aber für Parameter und Modelle: präzises Denken, Schreiben und Live-Builds bei 90% geringeren Kosten。RailCall (railcall"
+    },
+    {
+      "title": "Terset: an open source format that sends JSON records to an LLM with fewer tokens",
+      "describe": "Terset is open source (MIT). It is a compact text format for sending lists of JSON records to a language model. We built it at StackDeck because our prompts were full of JSON lists. JSON repeats every key in every record. The model reads each repeat as input tokens. We were paying for the same key names again and again. Terset writes the list as one table. The keys go in a header once. Each record becomes a row. decode turns the text back into the same JSON, key order included. The same data, two ways Compact JSON: { \"team\" : \"core\" , \"users\" : [ { \"id\" : \"u1\" , \"name\" : \"Ada\" , \"role\" : \"a...",
+      "media": [],
+      "origin_url": "https://dev.to/its_luis_serrano/terset-an-open-source-format-that-sends-json-records-to-an-llm-with-fewer-tokens-280i",
+      "published": "2026-12-02T21:59:27+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Terset: an open source format that sends JSON records to an （开源）。Terset is open source (MIT)。It is a compact text format for sending lists of JSON records to a language model"
+    },
+    {
+      "title": "How I Tune Vector Search So My RAG App Retrieves the Right Chunks - By Gopi Gugan",
+      "describe": "I'm Gopi Gugan, a software engineer who builds AI features with FastAPI, Postgres/pgvector, and React/TypeScript. I write about what I actually do at work — the parts that work, the parts that break, and the parts where a human still has to stay in the loop. You can find more of my writing at gopigugan.ca . When a RAG app gives a bad answer, my first instinct used to be to blame the model. Most of the time, that was wrong. The model can only work with what retrieval hands it, and if retrieval hands it the wrong chunks, no amount of prompt engineering saves the answer. Here's how I tune vect...",
+      "media": [],
+      "origin_url": "https://dev.to/gopigugan/how-i-tune-vector-search-so-my-rag-app-retrieves-the-right-chunks-by-gopi-gugan-12jm",
+      "published": "2026-12-02T21:58:48+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】How I Tune Vector Search So My RAG App Retrieves the Right C。I'm Gopi Gugan, a software engineer who builds AI features with FastAPI, Postgres/pgvector, and React/TypeScript。I write about what I actually do at work — the parts that work, ..."
+    }
+  ],
+  "ios": [
+    {
+      "title": "I let Claude Code run an app release into three stores. Here is what broke.",
+      "describe": "I make a small calorie-tracking app, Food Energy. It is in the App Store, Google Play and RuStore, and every update means pasting the same \"What's New\" into three consoles: 17 languages in one, 24 in another. More than forty text fields for three lines of release notes. I've been building an ASO tool, ASOMap , with Claude Code, and it has an MCP server. Version 1.2.8 was the first update I shipped through it from start to finish, with Claude doing the translations and the routine. This is what went in, what broke, and what stayed for a person. What the release was Store What went in The las...",
+      "media": [],
+      "origin_url": "https://dev.to/sergey_mochalin/i-let-claude-code-run-an-app-release-into-three-stores-here-is-what-broke-32g4",
+      "published": "2026-12-02T20:00:19+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】I let Claude Code run an app release into three stores. Here（开源）。I make a small calorie-tracking app, Food Energy。It is in the App Store, Google Play and RuStore, and every update means pasting the same \"What's New\" into three consoles: 17 la..."
+    },
+    {
+      "title": "Why my voice assistant read \"M10, 8.8, 49\" — and how I fixed table lookups for spoken questions",
+      "describe": "I built Reverbot , the iPhone app this is about. This post is about one feature, Job mode, and a retrieval problem anyone building \"ask your documents\" tools will hit. Job mode is for work where your hands are busy. You upload your own manuals, SOPs, spec sheets and parts lists, each set in its own workspace. Then, through your earbuds, you ask: \"hey job, what's the torque for an M10 grade 8.8 bolt?\" The requirement is strict: the exact value from your sheet, or a plain \"that isn't in your documents\". A plausible guess is worse than no answer. What went wrong The first version did what most...",
+      "media": [],
+      "origin_url": "https://dev.to/kristophermr/why-my-voice-assistant-read-m10-88-49-and-how-i-fixed-table-lookups-for-spoken-questions-21a1",
+      "published": "2026-12-02T19:33:17+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Why my voice assistant read \"M10, 8.8, 49\" — and how I fixed。I built Reverbot , the iPhone app this is about。This post is about one feature, Job mode, and a retrieval problem anyone building \"ask your documents\" tools will hit"
+    },
+    {
+      "title": "iOS 27.2 Lets a Selfie Prove You're an Adult. Here's When I'd Use It",
+      "describe": "Proving your age online usually means handing over something you'd rather keep: a card number, a scan of your driving licence, or both. iOS 27.2 adds a third option that sounds stranger but may be less invasive. You look at your iPhone , turn your head four ways, and an age-estimation model decides if you're an adult. Apple documented the feature in a support article titled \"Confirm that you're an adult with a selfie,\" published on October 26, the same day iOS 27.2 shipped. MacRumors and 9to5Mac picked it up over the following two days. I think it's a reasonable answer to a problem Apple di...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcwxvgcgzm4mx5p4jb9v.webp",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkdi4t4no2dbmz9nbqlay.webp"
+      ],
+      "origin_url": "https://dev.to/mango7777/ios-272-lets-a-selfie-prove-youre-an-adult-heres-when-id-use-it-441l",
+      "published": "2026-12-02T19:30:00+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】iOS 27.2 Lets a Selfie Prove You're an Adult. Here's When I'。Proving your age online usually means handing over something you'd rather keep: a card number, a scan of your driving licence, or both。2 adds a third option that sounds stranger..."
+    },
+    {
+      "title": "Building a Hardened Android (Kotlin) + iOS (SwiftUI) CBZ/PDF/OPDS Reader & a 20-Agent AI QA Fleet",
+      "describe": "Most mobile comic and PDF reader templates cut corners: sluggish WebView wrappers, zero archive validation, hardcoded Firebase configs, and missing store-compliance flows (Age Gate, consent timestamps, in-app account deletion). I built PanelVerse to solve that — a dual-native Android (Kotlin / Material 3) and iOS (SwiftUI / iOS 16+) comic, manga, and PDF reader designed for indie publishers and self-hosted Komga / Kavita / Calibre libraries. Here are the four engineering decisions that mattered most: 1. Validating Untrusted CBZ & PDF Files On-Device Accepting local .cbz and .pdf files up to...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh9dz0nb98w0gih34t26k.png"
+      ],
+      "origin_url": "https://dev.to/saul323/building-a-hardened-android-kotlin-ios-swiftui-cbzpdfopds-reader-a-20-agent-ai-qa-fleet-1np5",
+      "published": "2026-12-02T19:09:19+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Building a Hardened Android (Kotlin) + iOS (SwiftUI) CBZ/PDF。Most mobile comic and PDF reader templates cut corners: sluggish WebView wrappers, zero archive validation, hardcoded Firebase configs, and missing store-compliance flows (Age G..."
+    },
+    {
+      "title": "Checking App Store keyword rankings with the iTunes Search API in Node.js: 6 details that matter",
+      "describe": "\"Where does my app rank for habit tracker in Germany?\" Paid ASO tools answer that for $50+ a month. For a handful of keywords you can get a close answer yourself from Apple's public iTunes Search API, with no key and no account. Here is a small Node.js 20+ script and the six details that decide whether its numbers are useful. If you would rather not run code, the same logic runs in the browser in the free Reviewlist keyword rank checker . The starting point // node rank.mjs 570060128 us \"learn languages\" \"learn spanish\" const [ appId , country , . . . keywords ] = process . argv . slice ( 2...",
+      "media": [],
+      "origin_url": "https://dev.to/makerio/checking-app-store-keyword-rankings-with-the-itunes-search-api-in-nodejs-6-details-that-matter-5ddl",
+      "published": "2026-12-02T19:00:00+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Checking App Store keyword rankings with the iTunes Search A。\"Where does my app rank for habit tracker in Germany。\" Paid ASO tools answer that for $50+ a month"
+    },
+    {
+      "title": "Will my WebView app pass App Store Guideline 4.2? A practical checklist for Expo apps",
+      "describe": "A question I keep seeing on the Apple Developer Forums goes something like this: \"I have a website that works well. If I wrap it in a WebView with Expo and add a few native extras, will App Review reject it under 4.2?\" Nobody outside App Review can promise an approval. But the guideline is public, and most of what decides these cases is visible before you submit. Here's what to look at. What Guideline 4.2 actually says The intro to 4.2 (Minimum Functionality) is short: Your app should include features, content, and UI that elevate it beyond a repackaged website. If your app is not particula...",
+      "media": [],
+      "origin_url": "https://dev.to/melucifer/will-my-webview-app-pass-app-store-guideline-42-a-practical-checklist-for-expo-apps-1p8e",
+      "published": "2026-12-02T18:06:01+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Will my WebView app pass App Store Guideline 4.2? A practica（教程）。A question I keep seeing on the Apple Developer Forums goes something like this: \"I have a website that works well。If I wrap it in a WebView with Expo and add a few native extra..."
+    },
+    {
+      "title": "HomeView Software 27.2.2 (24V560)",
+      "describe": "View downloads",
+      "media": [],
+      "origin_url": "https://developer.apple.com/news/releases/release-20261202a/",
+      "published": "2026-12-02T18:00:00+00:00",
+      "source_label": "Apple Developer Releases",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】HomeView Software 27.2.2 (24V560)。View downloads"
+    },
+    {
+      "title": "One debug inspector for KMP, Android, iOS and Flutter",
+      "describe": "If you build a Kotlin Multiplatform app, you probably debug it with Chucker on Android and Pulse on iOS. Both are great at HTTP. But bug reports rarely stop at HTTP: which value did the new_checkout flag have on that device? Did the purchase event go out with the right parameters? What did the app write to SharedPreferences right before it broke? The answer usually lives in a different tool on each platform, or in none. That's why I built StackAudit : one inspector, the same on every platform, that records more than HTTP. It's free and open source (Apache 2.0). What it records Shake the pho...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc9ulmh10t55n0hm5gscq.gif"
+      ],
+      "origin_url": "https://dev.to/r1b2ns/one-debug-inspector-for-kmp-android-ios-and-flutter-27cj",
+      "published": "2026-12-02T17:52:04+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】One debug inspector for KMP, Android, iOS and Flutter（开源）。If you build a Kotlin Multiplatform app, you probably debug it with Chucker on Android and Pulse on iOS。Both are great at HTTP"
+    },
+    {
+      "title": "Hailbell vs Crisp for mobile apps in 2026",
+      "describe": "This guide was originally published on the Hailbell blog . Short answer: Pick Crisp if your customers write from many places (your website, email, WhatsApp, Instagram, Telegram) and you want one shared inbox for all of it (from Essentials), a knowledge base with categories and languages, or a free plan for two people. Pick Hailbell if most of your support happens inside an iOS, Android or Flutter app, you sell subscriptions through Superwall or RevenueCat, and you want push campaigns and AI replies in the same tool at one flat price. Hailbell is $29 a month for 10,000 monthly active users w...",
+      "media": [],
+      "origin_url": "https://dev.to/vidur_saini/hailbell-vs-crisp-for-mobile-apps-in-2026-55ol",
+      "published": "2026-12-02T17:30:03+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Hailbell vs Crisp for mobile apps in 2026（教程）。This guide was originally published on the Hailbell blog。Short answer: Pick Crisp if your customers write from many places (your website, email, WhatsApp, Instagram, Telegram) a..."
+    },
+    {
+      "title": "e2e 0.23 integra agentes de código a testes automatizados via ACP",
+      "describe": "O framework aberto de testes e2e lançou a versão 0.23, que permite executar etapas de teste por meio de agentes de programação conectados pelo Agent Client Protocol (ACP). Desenvolvedores podem usar suas assinaturas existentes do Claude Code ou do Codex, sem configurar uma chave de API de modelo separada. A versão também adiciona testes em dispositivos móveis reais via BrowserStack, execução de testes por MCP e mudanças incompatíveis. Agentes planejam etapas que podem ser repetidas O pacote @e2e-dev/acp conecta o framework a agentes compatíveis com o ACP, protocolo aberto criado pela Zed In...",
+      "media": [],
+      "origin_url": "https://dev.to/guiadeti/e2e-023-integra-agentes-de-codigo-a-testes-automatizados-via-acp-8n1",
+      "published": "2026-12-02T16:50:43+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】e2e 0.23 integra agentes de código a testes automatizados vi。O framework aberto de testes e2e lançou a versão 0。23, que permite executar etapas de teste por meio de agentes de programação conectados pelo Agent Client Protocol (ACP)"
+    },
+    {
+      "title": "Version vs. Build Number in iOS: What to Change Before Updating Your Live 1.0",
+      "describe": "Your app's 1.0 is live on the App Store. You want to ship an update. Your AI tool says \"bump the number\" — but which one? iOS apps have two numbers that look alike: the version number and the build number . Once you can tell them apart, it gets much easier to tell your AI exactly what to change. Version = the release users see. Build = which binary you made. When you prepare an iPhone app update, two similar-looking numbers show up: Version number — the release number shown to users (like 1.0.1 ). Build number — an ID that tells apart each app binary you build from your code. Even while you...",
+      "media": [],
+      "origin_url": "https://dev.to/matoix/version-vs-build-number-in-ios-what-to-change-before-updating-your-live-10-4p8b",
+      "published": "2026-12-02T15:30:00+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Version vs. Build Number in iOS: What to Change Before Updat（开源）。0 is live on the App Store。You want to ship an update"
+    },
+    {
+      "title": "How to Save a GIF from Reddit Posts & Comments on iPhone (Why v.redd.it Breaks Normal Saving)",
+      "describe": "Direct Answer: Reddit transcodes main-post GIFs onto v.redd.it MP4 streams, collapses comment threads when you long-press a comment GIF (offering no native Save GIF button), and stamps attribution banners onto saved images by default. On iPhone, screen-record the Reddit post or comment GIF, crop away Reddit's UI in Apple Photos, and tap Share → MemePouch (a private iMessage meme vault and video-to-GIF converter). Trim with Smart Loop (up to 50 fps, <10 MB, no watermark) to send straight from your iMessage keyboard drawer — or long-press → Save to Photos to export a true animated .gif to Cam...",
+      "media": [],
+      "origin_url": "https://dev.to/vaultbeat/how-to-save-a-gif-from-reddit-posts-comments-on-iphone-why-vreddit-breaks-normal-saving-5bjn",
+      "published": "2026-12-02T15:18:26+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】How to Save a GIF from Reddit Posts & Comments on iPhone (Wh（教程）。Direct Answer: Reddit transcodes main-post GIFs onto v。it MP4 streams, collapses comment threads when you long-press a comment GIF (offering no native Save GIF button), and stam..."
+    }
+  ],
+  "android": [
+    {
+      "title": "TZRat espiona aparelhos Android e permite controle remoto",
+      "describe": "Malware espiona aparelhos Android O TZRat é um malware para Android que transmite a tela do celular em tempo real sem que a pessoa perceba. A ameaça também permite controlar o aparelho remotamente, acessar informações pessoais exibidas ou digitadas e executar mais de 100 comandos. Entre os dados que podem ser capturados estão senhas, códigos PIN e informações inseridas em aplicativos, inclusive dados financeiros. O malware também pode acessar a câmera e o microfone e acompanhar a localização do aparelho. Recursos do Android usados no ataque O TZRat abusa dos Serviços de Acessibilidade do An...",
+      "media": [],
+      "origin_url": "https://dev.to/guiadeti/tzrat-espiona-aparelhos-android-e-permite-controle-remoto-1cbd",
+      "published": "2026-12-02T21:07:41+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】TZRat espiona aparelhos Android e permite controle remoto。Malware espiona aparelhos Android O TZRat é um malware para Android que transmite a tela do celular em tempo real sem que a pessoa perceba。A ameaça também permite controlar o ap..."
+    },
+    {
+      "title": "I built a pill reminder with no INTERNET permission. Here's what was hard.",
+      "describe": "Most popular medication reminder apps ask you to create an account, sync your list to their server or show ads. For a list of the medicines someone takes, that's a lot to ask: it's one of the most sensitive things on a phone. So DoseTrack has had one rule from day one: the app has no INTERNET permission. Not \"we don't send your data\", but Android itself won't let it reach the network. Here's what that meant in practice. What it does reminders daily, on chosen weekdays, every N days or in on/off courses (say 21 days on, 7 off), several times a day; Taken / Skip / snooze right from the notifi...",
+      "media": [],
+      "origin_url": "https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn",
+      "published": "2026-12-02T20:46:56+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】I built a pill reminder with no INTERNET permission. Here's 。Most popular medication reminder apps ask you to create an account, sync your list to their server or show ads。For a list of the medicines someone takes, that's a lot to ask: it..."
+    },
+    {
+      "title": "What Is the Difference Between lazy and lateinit in Kotlin, and What Does by Do?",
+      "describe": "In short: by hands a property's get and set to another object, called a delegate. lazy is a delegate that runs your block on the first read and keeps the result. lateinit is a plain field you promise to fill before the first read. Both lazy and lateinit let a property start without a value. They differ in who fills it in. Say a checkout screen has these two properties: class CheckoutActivity : AppCompatActivity ( ) { private lateinit var binding : ActivityCheckoutBinding private val priceFormat by lazy { NumberFormat . getCurrencyInstance ( ) } override fun onCreate ( savedInstanceState : B...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Favlqwvr4wdu5xypg3ovr.png"
+      ],
+      "origin_url": "https://dev.to/imayankkumar/what-is-the-difference-between-lazy-and-lateinit-in-kotlin-and-what-does-by-do-28cb",
+      "published": "2026-12-02T20:28:18+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】What Is the Difference Between lazy and lateinit in Kotlin, 。In short: by hands a property's get and set to another object, called a delegate。lazy is a delegate that runs your block on the first read and keeps the result"
+    },
+    {
+      "title": "HDR to SDR on a phone: a small tone-mapper in C for the encoder",
+      "describe": "The H.264 encoders on phones take 8-bit input. Feed one the samples of an HDR10 film as they are and it encodes them as if they were SDR, so the colours come out wrong: the 10-bit values were never meant to be read that way. When Yonto Player on Android has to re-encode a picture for a cast, an HDR frame is therefore brought to SDR BT.709 first, and that step is a small routine in plain C. When a phone re-encodes at all A cast does not always touch the picture. A file the receiver can decode is repackaged as it is, and from a Jellyfin, Emby or Plex server the server is asked to convert. The...",
+      "media": [],
+      "origin_url": "https://dev.to/yonto/hdr-to-sdr-on-a-phone-a-small-tone-mapper-in-c-for-the-encoder-3n9o",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】HDR to SDR on a phone: a small tone-mapper in C for the enco。264 encoders on phones take 8-bit input。Feed one the samples of an HDR10 film as they are and it encodes them as if they were SDR, so the colours come out wrong: the 10-bit valu..."
+    },
+    {
+      "title": "Running PostgreSQL on My Android Phone: What Worked and What Didn't",
+      "describe": "I wanted to find out whether I could practice working with a real database using only my Android phone. My first attempt: Termux I started with the Google Play version of Termux (googleplay.2026.10.09). The PostgreSQL client reported version 18.2. I tried to initialize a database cluster: initdb -D \"$PREFIX/var/lib/postgresql\" Instead of a working database, I got an error: postgres: Permission denied This was an important distinction: having the PostgreSQL client installed did not mean that the database server could run successfully. A working database Later, I was able to work with Postgre...",
+      "media": [],
+      "origin_url": "https://dev.to/user49324809/running-postgresql-on-my-android-phone-what-worked-and-what-didnt-1ao4",
+      "published": "2026-12-02T19:44:46+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Running PostgreSQL on My Android Phone: What Worked and What。I wanted to find out whether I could practice working with a real database using only my Android phone。My first attempt: Termux I started with the Google Play version of Termux ..."
+    },
+    {
+      "title": "Offline-First Mobile Apps: Building Bidirectional Sync with an Outbox, Cursors and Conflict Resolution",
+      "describe": "TL;DR The UI reads and writes only the local database. A single sync engine owns the network. Every write saves the record and an outbox entry in one transaction, using a client-generated UUID and an idempotency key. A sync cycle pushes the outbox first, then pulls everything that changed since a server-side cursor. Conflicts are detected with a server-assigned version and merged field by field, with an explicit policy for fields both sides edited. Why offline-first Most mobile apps are built as if the network is always there. Then a user opens the app in an elevator, on a rural road, in a ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fei0h141esmhblbykd5zu.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0hdpht1fnnfmt5fbm1hd.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F50qwdh57x003ci4o8mcj.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8mlctu8d3zi18fskh1ui.png"
+      ],
+      "origin_url": "https://dev.to/pedro_kt/offline-first-mobile-apps-building-bidirectional-sync-with-an-outbox-cursors-and-conflict-1i55",
+      "published": "2026-12-02T19:39:34+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Offline-First Mobile Apps: Building Bidirectional Sync with 。TL;DR The UI reads and writes only the local database。A single sync engine owns the network"
+    },
+    {
+      "title": "Dev note: a cloud phone in your CI smoke test",
+      "describe": "Quick disclosure first: I work with DuoPlus, on the growth marketing side, and DuoPlus is the cloud phone I used while writing this. The steps below are generic, though. I'm not going to paste endpoint names here, because they differ by provider and they change. Read your provider's API docs for the real calls. The problem I kept seeing: an Android build passes every unit test, gets merged, and then crashes on launch on an actual device because of a missing permission or a bad manifest merge. A real ARM Android cloud phone catches more of this than an emulator, and a pipeline can reach it. ...",
+      "media": [],
+      "origin_url": "https://dev.to/growthmktg/dev-note-a-cloud-phone-in-your-ci-smoke-test-3dcj",
+      "published": "2026-12-02T19:25:24+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Dev note: a cloud phone in your CI smoke test。Quick disclosure first: I work with DuoPlus, on the growth marketing side, and DuoPlus is the cloud phone I used while writing this。The steps below are generic, though"
+    },
+    {
+      "title": "TZRat transmite a tela do Android sem aviso e pode roubar dados financeiros",
+      "describe": "Malware pode transmitir a tela sem aviso O TZRat é um trojan de acesso remoto para Android capaz de transmitir a tela de um celular infectado sem exibir aviso de compartilhamento nem pedir autorização para essa transmissão. A ESET divulgou a descoberta em 1º de dezembro de 2026 e identificou o programa em aparelhos na Romênia e nos Emirados Árabes Unidos entre o fim de setembro e o início de outubro. Um trojan de acesso remoto permite que terceiros controlem o aparelho infectado à distância. No caso do TZRat, o objetivo seria roubar informações financeiras e registrar o que a vítima digita;...",
+      "media": [],
+      "origin_url": "https://dev.to/guiadeti/tzrat-transmite-a-tela-do-android-sem-aviso-e-pode-roubar-dados-financeiros-4gpo",
+      "published": "2026-12-02T19:17:56+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】TZRat transmite a tela do Android sem aviso e pode roubar da。Malware pode transmitir a tela sem aviso O TZRat é um trojan de acesso remoto para Android capaz de transmitir a tela de um celular infectado sem exibir aviso de compartilhament..."
+    },
+    {
+      "title": "Android 18 Takes Away Blanket Contact Editing. Good, and Here's What Changes",
+      "describe": "Here's a permission I've always side-eyed: the one that lets an app quietly rewrite your phonebook. Today, an app that wants to save a single contact often asks for WRITE_CONTACTS, and once you tap Allow, it can change any entry on the device in the background. Google is finally closing that door. In an Android Developers Blog post published on October 21, product manager Roxanna Aliabadi Walker explained that apps targeting the upcoming Android release will no longer be able to write to contacts directly with WRITE_CONTACTS. Google's post calls it \"the upcoming Android release\"; Android Po...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1f5fa1s1w3o65goi5wvs.webp",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwm7vy67n7xsktozhx0ug.webp"
+      ],
+      "origin_url": "https://dev.to/mango7777/android-18-takes-away-blanket-contact-editing-good-and-heres-what-changes-4mkb",
+      "published": "2026-12-02T19:00:00+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Android 18 Takes Away Blanket Contact Editing. Good, and Her（开源）。Here's a permission I've always side-eyed: the one that lets an app quietly rewrite your phonebook。Today, an app that wants to save a single contact often asks for WRITE_CONTACT..."
+    },
+    {
+      "title": "Library projects cannot set applicationIdSuffix: Flutter on AGP 9",
+      "describe": "Hadeed , my offline gym log, is a Flutter app. I upgraded it to Flutter 3.50.0, Android Gradle Plugin 9.3.1 and Gradle 9.5.0, and the Android build failed on configuration with this error: Library projects cannot set applicationIdSuffix My app has no library projects. It has one app module, and the only applicationIdSuffix in it was on my own build types: buildTypes { debug { applicationIdSuffix = \".dev\" } getByName ( \"profile\" ) { applicationIdSuffix = \".profile\" } } Both suffixes exist for the same reason. A test build with its own package id installs next to the Play build instead of rep...",
+      "media": [],
+      "origin_url": "https://dev.to/mohamedgado/library-projects-cannot-set-applicationidsuffix-flutter-on-agp-9-j5j",
+      "published": "2026-12-02T18:33:55+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Library projects cannot set applicationIdSuffix: Flutter on 。Hadeed , my offline gym log, is a Flutter app。I upgraded it to Flutter 3"
+    },
+    {
+      "title": "Value classes in Kotlin 2.5.0 and beyond",
+      "describe": "Article URL: https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/ Comments URL: https://news.ycombinator.com/item?id=50732474 Points: 5 # Comments: 0",
+      "media": [],
+      "origin_url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+      "published": "2026-12-02T17:34:20+00:00",
+      "source_label": "Hacker News (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Value classes in Kotlin 2.5.0 and beyond。Article URL: https://blog。com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/ Comments URL: https://news"
+    },
+    {
+      "title": "Vulkan: The Essential Standard for High-Performance Android Gaming",
+      "describe": "Vulkan is not just a replacement for older APIs; it is a fundamental shift in how software communicates with graphics hardware. By shifting direct control from the driver to the application, Vulkan empowers developers to unlock key advantages.",
+      "media": [],
+      "origin_url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source_label": "Android Developers Blog",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Vulkan: The Essential Standard for High-Performance Android （性能）。Vulkan is not just a replacement for older APIs; it is a fundamental shift in how software communicates with graphics hardware。By shifting direct control from the driver to the ..."
+    }
+  ],
+  "frontend": [
+    {
+      "title": "My app promo videos are 100% code. Even the music.",
+      "describe": "Every promo video for my apps is a React project, a JSON file and a build script. The scenes, the narration, the timing and the background music all come out of code, and one command renders the landscape and portrait cuts. I run Dhiva Labs as a solo developer, and I ship a lot of apps. Recording a screen and talking over it does not scale to that, and it does not survive a copy change. The pipeline below made the ApiWorkbench video, and I have copied it to the other apps since. Scenes are React components The video is built with Remotion, which renders React components to frames. A scene i...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwu3r2j8o8eyflis1ir06.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fykbsocwq7lzkx5bcrlgj.png"
+      ],
+      "origin_url": "https://dev.to/dhivakar1010/my-app-promo-videos-are-100-code-even-the-music-1ena",
+      "published": "2026-12-02T22:05:15+00:00",
+      "source_label": "DEV Community (React)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】My app promo videos are 100% code. Even the music.（架构）。Every promo video for my apps is a React project, a JSON file and a build script。The scenes, the narration, the timing and the background music all come out of code, and one com..."
+    },
+    {
+      "title": "Shipped Web Tech Age Checker",
+      "describe": "I just shipped a new small utility called Web Tech Age Checker. It is designed to scan a website and list any JavaScript libraries older than their major release dates. If you are maintaining older codebases or doing audits, it helps quickly spot legacy code that may need updating. Building small, specific tools helps keep codebases manageable without adding heavy dependencies. This tool does one thing: it checks the age of JavaScript libraries against their major release dates so you can see what is falling behind. If you want to check your own sites or projects, you can find it here: Web ...",
+      "media": [],
+      "origin_url": "https://dev.to/itsevilduck/shipped-web-tech-age-checker-27gc",
+      "published": "2026-12-02T22:03:49+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Shipped Web Tech Age Checker（开源）。I just shipped a new small utility called Web Tech Age Checker。It is designed to scan a website and list any JavaScript libraries older than their major release dates"
+    },
+    {
+      "title": "How to Calculate True Solar Time for Birth Charts in",
+      "describe": "Birth chart systems such as Saju (Korean Four Pillars) and BaZi work from the time of birth. Most apps take the clock time from the birth certificate and use it as it is. That is often wrong by half an hour or more, because the clock follows a time zone and the chart follows the sun. We needed this for Saju Lucky , so we wrote a small converter and published it under the MIT license: sajulucky/saju-solar-time . This post explains the three corrections it makes, shows the code, and lists the edge cases that took the most time. Why the clock time is not enough A Saju chart splits the day into...",
+      "media": [],
+      "origin_url": "https://dev.to/saju_lucky/how-to-calculate-true-solar-time-for-birth-charts-in-3i33",
+      "published": "2026-12-02T22:00:00+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】How to Calculate True Solar Time for Birth Charts in（教程）。Birth chart systems such as Saju (Korean Four Pillars) and BaZi work from the time of birth。Most apps take the clock time from the birth certificate and use it as it is"
+    },
+    {
+      "title": "Building a Zero-Login Reverse Trivia Game in the Browser: Architecture & Scoring Design behind Chuggy.org",
+      "describe": "Most browser trivia games follow a fixed pipeline: prompt with a question, wait for one canonical string match, and lock everything else behind an account wall. On Chuggy.org , the core loop runs backwards aboard an Alpine steam locomotive: the departure board flips open an answer first (such as SATURN ), and the player has to invent the rarest true question that leads cleanly to it. Instead of asking a heavy server model to invent open-ended trivia grades on every keystroke, Chuggy combines curated lateral-thinking data with a zero-login canvas/DOM interface so desktop and mobile players c...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1b0ccy99krtgxi26d7ea.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn5ld5brls173lt8dz9m4.png"
+      ],
+      "origin_url": "https://dev.to/dante_becker_4f38ac4bef68/building-a-zero-login-reverse-trivia-game-in-the-browser-architecture-scoring-design-behind-3mf2",
+      "published": "2026-12-02T21:57:44+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Building a Zero-Login Reverse Trivia Game in the Browser: Ar（架构）。Most browser trivia games follow a fixed pipeline: prompt with a question, wait for one canonical string match, and lock everything else behind an account wall。org , the core lo..."
+    },
+    {
+      "title": "Campanha React2Keys teria roubado mais de 50 mil credenciais com falha no Next.js",
+      "describe": "Campanha explorou falha crítica no Next.js A campanha automatizada React2Keys roubou mais de 50 mil credenciais de mais de 19 mil vítimas e comprometeu infraestrutura de CI/CD, nuvem e inteligência artificial associada a mais de 400 organizações, segundo investigação da CloudSEK. A operação explora a React2Shell (CVE-2025-55182), uma falha crítica de execução remota de código sem autenticação em Server Actions do Next.js. O relatório descreve uma operação voltada a localizar, validar, classificar e acumular credenciais de alto valor. Entre os alvos estão chaves de provedores de IA, como Ant...",
+      "media": [],
+      "origin_url": "https://dev.to/guiadeti/campanha-react2keys-teria-roubado-mais-de-50-mil-credenciais-com-falha-no-nextjs-4afo",
+      "published": "2026-12-02T21:52:04+00:00",
+      "source_label": "DEV Community (React)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Campanha React2Keys teria roubado mais de 50 mil credenciais（安全）。Campanha explorou falha crítica no Next。js A campanha automatizada React2Keys roubou mais de 50 mil credenciais de mais de 19 mil vítimas e comprometeu infraestrutura de CI/CD, ..."
+    },
+    {
+      "title": "How We Built a Fast, Mobile-Friendly Natal Chart Calculator on the Web",
+      "describe": "A natal chart is a snapshot of the sky at the exact moment and place someone was born. Turning that idea into a web tool that renders in under a second on a mid-range phone turned out to be a fun mix of astronomy, geometry and front-end performance work. Here's how we approached it for BanDoSao.me , a free natal chart calculator for Vietnamese users. 1. From birth data to Julian Day Everything starts with converting local birth date and time into Universal Time, which means resolving the birthplace's coordinates and historical time zone offset (Vietnam alone changed its offset several times...",
+      "media": [],
+      "origin_url": "https://dev.to/kin_v_c455bae49fb359d16/how-we-built-a-fast-mobile-friendly-natal-chart-calculator-on-the-web-42ee",
+      "published": "2026-12-02T21:47:44+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】How We Built a Fast, Mobile-Friendly Natal Chart Calculator （性能）。A natal chart is a snapshot of the sky at the exact moment and place someone was born。Turning that idea into a web tool that renders in under a second on a mid-range phone turne..."
+    },
+    {
+      "title": "Build it backwards: how Arrow Untangle makes every board solvable with no solver",
+      "describe": "Arrow Untangle is a small browser puzzle on JumpBud: a grid packed with bent arrows, and each arrow slides out of the board in the direction its head points, with its body following behind. Tap an arrow whose path to the edge is clear and it leaves. Tap one that is blocked and you lose one of three lives. Two promises sit on the game page: every board is solvable, and there is a fresh 8×8 board every day that everyone gets. Neither needs a server or a solver. The trick is to build each board backwards. The idea: place arrows in reverse removal order If you generate arrows at random and then...",
+      "media": [],
+      "origin_url": "https://dev.to/cx858888prog/build-it-backwards-how-arrow-untangle-makes-every-board-solvable-with-no-solver-1gn4",
+      "published": "2026-12-02T21:46:06+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Build it backwards: how Arrow Untangle makes every board sol。Arrow Untangle is a small browser puzzle on JumpBud: a grid packed with bent arrows, and each arrow slides out of the board in the direction its head points, with its body follo..."
+    },
+    {
+      "title": "Telegram Serverless: Run Bots and Mini Apps Without a Server",
+      "describe": "Telegram Serverless lets you run a Telegram bot or Mini App backend without renting a server. That matters because, until now, for a bot to answer /start , someone had to keep a server running somewhere. A VPS, a cloud function, or a free hosting tier that goes to sleep when idle. For many small bots, the server costs more effort than the bot itself. On December 2, 2026, Telegram founder and CEO Pavel Durov presented Telegram Serverless in his keynote at Blockchain Life 2026 in Dubai, according to Technext . It is a platform that runs the backend code for bots and Mini Apps directly on Tele...",
+      "media": [],
+      "origin_url": "https://dev.to/jamilxt/telegram-serverless-run-bots-and-mini-apps-without-a-server-1g98",
+      "published": "2026-12-02T21:40:52+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Telegram Serverless: Run Bots and Mini Apps Without a Server。Telegram Serverless lets you run a Telegram bot or Mini App backend without renting a server。That matters because, until now, for a bot to answer /start , someone had to keep a ..."
+    },
+    {
+      "title": "SQLite: 5,000 Inserts in 6 ms Instead of 1.2 s",
+      "describe": "I ran the same 5,000 SQLite inserts two ways in Node.js and the difference was not small. Full run in this Short: https://youtu.be/-xqnLIvmZTQ The numbers Inserting 5,000 rows one by one took 1,263 ms. Wrapping the same inserts in a single transaction took 6 ms. That is about 200x faster, from adding two words: BEGIN and COMMIT. Why a transaction is so much faster By default, SQLite treats every single insert as its own transaction, and every transaction ends with a commit that forces data to disk. So 5,000 inserts one by one means 5,000 separate commits, and the disk flush dominates everyt...",
+      "media": [],
+      "origin_url": "https://dev.to/shipstackai/sqlite-5000-inserts-in-6-ms-instead-of-12-s-5aa2",
+      "published": "2026-12-02T21:33:45+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】SQLite: 5,000 Inserts in 6 ms Instead of 1.2 s。I ran the same 5,000 SQLite inserts two ways in Node。js and the difference was not small"
+    },
+    {
+      "title": "React Native Super Apps with Re.Pack - The Guide I Wish I Had Read",
+      "describe": "The Problem That Made Me Write This Every time I tried to put Re.Pack , Module Federation and Redux together in a React Native app, I ended up in the same place: three great docs, each one explaining its own tool, and none of them explaining how they work together . The Re.Pack docs explain Module Federation, but do not say where each piece of code should live. The Module Federation docs explain singleton and eager , but say nothing about shared state. The Redux docs explain the store, but assume there is a single bundle. And it is exactly in the middle of those three that things break. Tha...",
+      "media": [],
+      "origin_url": "https://dev.to/foodiehoodie/react-native-super-apps-with-repack-the-guide-i-wish-i-had-read-36cd",
+      "published": "2026-12-02T21:32:33+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】React Native Super Apps with Re.Pack - The Guide I Wish I Ha（教程）。The Problem That Made Me Write This Every time I tried to put Re。Pack , Module Federation and Redux together in a React Native app, I ended up in the same place: three great doc..."
+    },
+    {
+      "title": "Super App en React Native con Re.Pack - La Guía Que Me Hubiera Gustado Leer",
+      "describe": "El Problema Que Me Hizo Escribir Cada vez que intentaba juntar Re.Pack , Module Federation y Redux en una app React Native, terminaba en el mismo lugar: tres documentaciones excelentes, cada una explicando su herramienta, y ninguna explicando cómo funcionan juntas . La doc de Re.Pack explica Module Federation, pero no dice dónde debe vivir cada código. La doc de Module Federation explica singleton y eager , pero no habla de estado compartido. La doc de Redux explica la store, pero asume que hay un solo bundle. Y es justo en el medio de esas tres donde las cosas se rompen. Por eso escribí un...",
+      "media": [],
+      "origin_url": "https://dev.to/foodiehoodie/super-app-en-react-native-con-repack-la-guia-que-me-hubiera-gustado-leer-29o9",
+      "published": "2026-12-02T21:32:15+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Super App en React Native con Re.Pack - La Guía Que Me Hubie。El Problema Que Me Hizo Escribir Cada vez que intentaba juntar Re。Pack , Module Federation y Redux en una app React Native, terminaba en el mismo lugar: tres documentaciones exc..."
+    },
+    {
+      "title": "Super App em React Native com Re.Pack - O Guia Que Eu Queria Ter Lido",
+      "describe": "O Problema Que Me Fez Escrever Toda vez que eu tentava juntar Re.Pack , Module Federation e Redux num app React Native, eu caía no mesmo lugar: três documentações ótimas, cada uma explicando a sua ferramenta, e nenhuma explicando como elas funcionam juntas . A doc do Re.Pack explica Module Federation, mas não diz onde cada código deve morar. A doc do Module Federation explica singleton e eager , mas não fala de estado compartilhado. A doc do Redux explica a store, mas assume que existe um bundle só. E é exatamente no meio dessas três que as coisas quebram. Por isso eu escrevi um guia que ju...",
+      "media": [],
+      "origin_url": "https://dev.to/foodiehoodie/super-app-em-react-native-com-repack-o-guia-que-eu-queria-ter-lido-58dl",
+      "published": "2026-12-02T21:31:44+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Super App em React Native com Re.Pack - O Guia Que Eu Queria。O Problema Que Me Fez Escrever Toda vez que eu tentava juntar Re。Pack , Module Federation e Redux num app React Native, eu caía no mesmo lugar: três documentações ótimas, cada u..."
+    }
+  ],
+  "backend": [
+    {
+      "title": "502 Bad Gateway at 2am: A Calm Debugging Checklist",
+      "describe": "Your phone buzzes. The site is showing 502 Bad Gateway. Customers are already emailing. The good news: a 502 is one of the most diagnosable errors on the web. It almost always means the same thing, and there's a short list of reasons it happens. Here's the checklist I go through, in order, so I don't panic-restart things and lose the evidence. What a 502 actually means Your reverse proxy (usually nginx) is fine. It received the request, passed it to the thing behind it (PHP-FPM, Node, Gunicorn, a Docker container), and got back garbage or nothing. So the question is never \"what's wrong with...",
+      "media": [],
+      "origin_url": "https://dev.to/narek_karavarichyan_1e5d8/502-bad-gateway-at-2am-a-calm-debugging-checklist-1fih",
+      "published": "2026-12-02T22:05:41+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】502 Bad Gateway at 2am: A Calm Debugging Checklist。Your phone buzzes。The site is showing 502 Bad Gateway"
+    },
+    {
+      "title": "Idempotent publishing jobs #o0q2b",
+      "describe": "Every job gets an id and a state machine: queued, running, retry, published. Deduplicate by job id before writing a publication record. Related Source repository Mbin instance Author profile on DEV",
+      "media": [],
+      "origin_url": "https://dev.to/devnote2319/idempotent-publishing-jobs-o0q2b-dl0",
+      "published": "2026-12-02T21:56:17+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Idempotent publishing jobs #o0q2b。Every job gets an id and a state machine: queued, running, retry, published。Deduplicate by job id before writing a publication record"
+    },
+    {
+      "title": "Connection Pooling: Why Your App Runs Out of Database Connections",
+      "describe": "Everything works in development. Then traffic grows, or you scale the API from two instances to twenty, and the logs fill with errors like FATAL: sorry, too many clients already or remaining connection slots are reserved . Requests hang, then time out. The database CPU is fine. The problem is not the queries. It is the connections. This article explains why database connections are a scarce resource, how a connection pool works, and how to size one so your app stops running out. Why a connection is expensive A database connection is not just a socket. Opening one usually means: A TCP handsh...",
+      "media": [],
+      "origin_url": "https://dev.to/abdeldjalilchougui/connection-pooling-why-your-app-runs-out-of-database-connections-2dk3",
+      "published": "2026-12-02T21:51:42+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Connection Pooling: Why Your App Runs Out of Database Connec（教程/架构）。Everything works in development。Then traffic grows, or you scale the API from two instances to twenty, and the logs fill with errors like FATAL: sorry, too many clients already ..."
+    },
+    {
+      "title": "Partitioning vs Sharding: Splitting Tables Inside One Database or Across Many",
+      "describe": "Your events table started small. Two years later it holds hundreds of millions of rows, the nightly cleanup job runs for hours, the indexes no longer fit in memory, and every query that touches \"last week\" still has to deal with an index that covers everything since launch. Two words come up when people talk about fixing this: partitioning and sharding. They are often used as if they meant the same thing. They do not. Both split data into pieces, but they split it in different places, and they solve different problems. Partitioning splits one logical table into smaller physical pieces insid...",
+      "media": [],
+      "origin_url": "https://dev.to/abdeldjalilchougui/partitioning-vs-sharding-splitting-tables-inside-one-database-or-across-many-3ce5",
+      "published": "2026-12-02T21:49:41+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Partitioning vs Sharding: Splitting Tables Inside One Databa。Your events table started small。Two years later it holds hundreds of millions of rows, the nightly cleanup job runs for hours, the indexes no longer fit in memory, and every que..."
+    },
+    {
+      "title": "Database Sharding Explained: Shard Keys, Routing and Trade-offs",
+      "describe": "At some point a single database server stops being enough. You add indexes, cache hot reads, move reads to replicas, buy a bigger machine. All of that helps, but one thing does not move: every write still lands on one primary, and all the data still has to fit on one machine. When writes or data size outgrow the biggest server you can reasonably run, the next step is sharding. What sharding is Sharding splits one logical database into several smaller databases, called shards , each running on its own server. Every shard has the same schema but holds a different subset of the rows. Together,...",
+      "media": [],
+      "origin_url": "https://dev.to/abdeldjalilchougui/database-sharding-explained-shard-keys-routing-and-trade-offs-54k3",
+      "published": "2026-12-02T21:47:40+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Database Sharding Explained: Shard Keys, Routing and Trade-o。At some point a single database server stops being enough。You add indexes, cache hot reads, move reads to replicas, buy a bigger machine"
+    },
+    {
+      "title": "Software Supply Chain Security: It’s Not Just About Version Numbers Anymore",
+      "describe": "We’ve all been there — go get or npm install , watch the spinner spin, and trust it’s all what you expect. That trust is exactly where attackers slip in. The Discovery Moment A few months back, I thought \"pin versions\" was enough. Then I dug into SBOMs (Software Bill of Materials) and realised: a version number tells you what you asked for — not what actually arrived. I could see a release said v1.2.3 , but an SBOM scan showed the binary contained code that didn't match the public repository. That was my wake-up call. Supply chain attacks don't target your code — they target the code you do...",
+      "media": [],
+      "origin_url": "https://dev.to/appexuk/software-supply-chain-security-its-not-just-about-version-numbers-anymore-33g9",
+      "published": "2026-12-02T21:45:49+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Software Supply Chain Security: It’s Not Just About Version （开源/安全）。We’ve all been there — go get or npm install , watch the spinner spin, and trust it’s all what you expect。That trust is exactly where attackers slip in"
+    },
+    {
+      "title": "SOC 2 Compliance Checklist for SaaS on AWS",
+      "describe": "Key takeaways A SOC 2 compliance checklist for AWS covers eight areas: access, logging and monitoring, change management, data protection, backups and DR, vendor management, incident response and policies. Most of the AWS side maps to a short list of services: IAM Identity Center, CloudTrail, AWS Config, GuardDuty, Security Hub, KMS and AWS Backup. Auditors test evidence, not intentions. Every control needs a record that it ran, especially during a Type 2 observation period of 3-12 months. The most common gaps are long-lived access keys, untested backups, missing access reviews and producti...",
+      "media": [],
+      "origin_url": "https://dev.to/kestronai/soc-2-compliance-checklist-for-saas-on-aws-g2d",
+      "published": "2026-12-02T21:41:06+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】SOC 2 Compliance Checklist for SaaS on AWS（安全）。Key takeaways A SOC 2 compliance checklist for AWS covers eight areas: access, logging and monitoring, change management, data protection, backups and DR, vendor management, inc..."
+    },
+    {
+      "title": "My Cron Said Every 15 Minutes. GitHub Actions Ran It Four Times a Day.",
+      "describe": "My Upwork Scout dashboard has a line of copy under the job list: \"Scans run every 15 minutes.\" I wrote it in July, the same evening I committed the workflow that was supposed to make it true. This week I finally pulled the run history for that workflow and counted. It has run 1,772 times in 150 days. At one run every 15 minutes plus one daily digest, that number should be about 14,500. Every single run was green. This is a build-log about what a cron expression actually promises on GitHub Actions, and the parts of my code that quietly depended on the promise being kept. The setup Upwork Sco...",
+      "media": [],
+      "origin_url": "https://dev.to/nabeelbaghoor/my-cron-said-every-15-minutes-github-actions-ran-it-four-times-a-day-cd",
+      "published": "2026-12-02T21:41:05+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】My Cron Said Every 15 Minutes. GitHub Actions Ran It Four Ti（开源）。My Upwork Scout dashboard has a line of copy under the job list: \"Scans run every 15 minutes。\" I wrote it in July, the same evening I committed the workflow that was supposed to..."
+    },
+    {
+      "title": "Microservices or monolith: why the choice should not live in your code",
+      "describe": "Microservices or monolith: why the choice should not live in your code",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrsdr13bivilpke8a6cy.png"
+      ],
+      "origin_url": "https://dev.to/rinat_kozin/microservices-or-monolith-why-the-choice-should-not-live-in-your-code-42k9",
+      "published": "2026-12-02T21:28:39+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Microservices or monolith: why the choice should not live in（架构）。Microservices or monolith: why the choice should not live in your code"
+    },
+    {
+      "title": "Compromised Credentials: How to Find Them Across Your Developer Fleet Before Attackers Do",
+      "describe": "TL;DR Find the compromised credentials on your developer fleet before attackers do. Exposed becomes compromised fast : A plaintext key on a laptop is exposed, one outside your org is leaked, and one an attacker can use is compromised. Finding it on the laptop is the cheapest point to break that chain. Laptops hold long-lived secrets your tools never see : 64% of valid secrets from 2022 still worked in January 2026, and 40% of laptop credentials sit in AI assistant directories and logs. EDR, ITDR, dark web monitoring, and vaults each cover a different slice, so this gap stays open. Close the...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgw6xkh9cruv5u95sgt70.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7lauurg5f2l6jgffhkvu.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjbg0lb1k4nzr5b2nhc49.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh472fz9nc9pu58eibagj.png"
+      ],
+      "origin_url": "https://dev.to/gitguardian/compromised-credentials-how-to-find-them-across-your-developer-fleet-before-attackers-do-3hla",
+      "published": "2026-12-02T21:24:00+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Compromised Credentials: How to Find Them Across Your Develo（教程）。TL;DR Find the compromised credentials on your developer fleet before attackers do。Exposed becomes compromised fast : A plaintext key on a laptop is exposed, one outside your or..."
+    },
+    {
+      "title": "LiteLLM proxy flaw hands over every provider key",
+      "describe": "One link nobody watches LiteLLM is a proxy. For those who don't know it, it sits in front of your AI models so the application always calls the same door and the proxy decides which provider gets each request. On paper it is very convenient. In practice, it is a poisoned candy. Because the proxy speaks on behalf of the application, it stores the keys of absolutely every provider it serves. A flaw there doesn't burn one API key, it empties the whole keyring. CVE-2026-40217 lives precisely in the guardrails tester, the feature meant to test rules before pushing them to production. The sandbox...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvb6qqaokpd1ujez5ris2.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgfwgddeb179yh09w7dql.jpg"
+      ],
+      "origin_url": "https://dev.to/analista_83/litellm-proxy-flaw-hands-over-every-provider-key-38mj",
+      "published": "2026-12-02T21:19:20+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】LiteLLM proxy flaw hands over every provider key（安全）。One link nobody watches LiteLLM is a proxy。For those who don't know it, it sits in front of your AI models so the application always calls the same door and the proxy decides wh..."
+    },
+    {
+      "title": "The New York Times is shutting down their API",
+      "describe": "From an email sent to developers: Hello, We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use. What this means for developers: • Effective today, we are no longer accepting new registrations through our Developer Portal. • Those with existing keys, including you if you are receiving this message, will have their accounts deleted starting on January 4, 2027. • Once your account is deleted, your API key will no longer function, impactin...",
+      "media": [],
+      "origin_url": "https://news.ycombinator.com/item?id=50736332",
+      "published": "2026-12-02T21:16:21+00:00",
+      "source_label": "Hacker News (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】The New York Times is shutting down their API。From an email sent to developers: Hello, We appreciate your interest in our independent journalism。Unfortunately, we have decided to sunset our APIs as part of our commitment to..."
+    }
+  ],
+  "general": [
+    {
+      "title": "Why macOS Swaps Identical Monitors and Resets Window Layouts After Sleep (And Every Way to Fix It)",
+      "describe": "If you plug two or more identical external monitors into an Apple Silicon Mac, let it go to sleep and wake it back up, you might find that the left and right monitors have swapped places, or that all of your windows have stacked onto one monitor. It’s because Apple Silicon Macs wake up faster than your external monitors do and, when two or more identical displays are plugged in, they might report identical or ambiguous information to macOS. This issue is fixable. There are free command-line tools you can combine ( displayplacer and sleepwatcher ), or you can get a dedicated macOS utility th...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvlmfqu5q844fsyujvyu3.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwjqu9ke5d2zde99vruwp.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F23snwn9nhbhq3omlhsjv.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2y6efjwrd6v4bxytr0s.png"
+      ],
+      "origin_url": "https://dev.to/rolottr/why-macos-swaps-identical-monitors-and-resets-window-layouts-after-sleep-and-every-way-to-fix-it-1mhc",
+      "published": "2026-12-02T22:08:26+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Why macOS Swaps Identical Monitors and Resets Window Layouts。If you plug two or more identical external monitors into an Apple Silicon Mac, let it go to sleep and wake it back up, you might find that the left and right monitors have swapp..."
+    },
+    {
+      "title": "How long to study for Security+: an 8-week SY0-701 plan for beginners",
+      "describe": "How long should you study for Security+? This question comes up all the time, so here is the plan I'd give someone starting from zero. Each domain gets time in proportion to its share of the SY0-701 exam. The short answer New to security: about 6 to 10 weeks at roughly an hour a day. Already in IT (or have Network+): 3 to 5 weeks is common. New to IT entirely: allow longer, or learn basic networking first. Lots of Security+ questions assume you already know how IP addresses, ports and protocols work. Spend the most time on Security Operations (28% of the exam) and on Threats, Vulnerabilitie...",
+      "media": [],
+      "origin_url": "https://dev.to/milindbhatt/how-long-to-study-for-security-an-8-week-sy0-701-plan-for-beginners-aao",
+      "published": "2026-12-02T22:06:05+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】How long to study for Security+: an 8-week SY0-701 plan for （安全）。How long should you study for Security+。This question comes up all the time, so here is the plan I'd give someone starting from zero"
+    },
+    {
+      "title": "Making a Score Calculator Form Accessible: Labels, Errors, and Results",
+      "describe": "Calculators look simple: a few inputs, a button, a number. They are also one of the easiest places to ship an inaccessible page, because the whole point is a result that appears after you press a button. If a screen reader user never hears the result, the tool does not work for them. I have been building small fitness-test calculators, and these are the habits that made the biggest difference. Nothing here needs a framework. 1. Every input gets a real label A placeholder is not a label. It disappears when you type, it is often low contrast, and many screen readers do not announce it reliabl...",
+      "media": [],
+      "origin_url": "https://dev.to/leenecasella/making-a-score-calculator-form-accessible-labels-errors-and-results-270g",
+      "published": "2026-12-02T22:05:46+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Making a Score Calculator Form Accessible: Labels, Errors, a。Calculators look simple: a few inputs, a button, a number。They are also one of the easiest places to ship an inaccessible page, because the whole point is a result that appears ..."
+    },
+    {
+      "title": "Cut the network, keep working: building EctoFlow with Kiro (Kiroween 2026)",
+      "describe": "Written for the Kiroween Hackathon 2026. Entry for Skeleton Crew, Costume Contest and the Bonus Blog Prize. I am Parth, a student. I built EctoFlow for one question: when two teams lose signal and keep working, whose list is right? The problem A storm cuts the power. HQ and a field crew can no longer talk. Each side keeps sending trucks and writing orders. When the line comes back, the two records disagree. Which one is right? EctoFlow keeps every event in a hash-chained log, merges two logs into one order that is the same on both sides, and shows every order it had to refuse, with the reas...",
+      "media": [],
+      "origin_url": "https://dev.to/parth_laturiya_41dc5c7f5c/cut-the-network-keep-working-building-ectoflow-with-kiro-kiroween-2026-357h",
+      "published": "2026-12-02T22:04:23+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Cut the network, keep working: building EctoFlow with Kiro (。Written for the Kiroween Hackathon 2026。Entry for Skeleton Crew, Costume Contest and the Bonus Blog Prize"
+    },
+    {
+      "title": "8 pull requests in 48 hours: what I fixed in Monero's light-wallet server",
+      "describe": "My first contribution to monero-lws was eight pull requests, and all eight were merged within two days. Here is what was broken, how I found it, and what the maintainer's reviews taught me about getting fixes accepted upstream. What monero-lws is monero-lws is the Monero Light Wallet Server: it scans the chain for the view keys of many accounts at once, keeps the results in an LMDB database, and serves them to wallets through the MyMonero API. The wallet does not have to scan the chain itself. The server has to keep every account moving, so a stall or a lost index entry is a real bug for it...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb9acplnp1rl2iq53r0hk.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc0mmgro7ojsqc21wl6fj.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flyk1oymy2976p1vz65ag.png"
+      ],
+      "origin_url": "https://dev.to/dhivakar1010/8-pull-requests-in-48-hours-what-i-fixed-in-moneros-light-wallet-server-44bl",
+      "published": "2026-12-02T22:04:08+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】8 pull requests in 48 hours: what I fixed in Monero's light-。My first contribution to monero-lws was eight pull requests, and all eight were merged within two days。Here is what was broken, how I found it, and what the maintainer's reviews..."
+    },
+    {
+      "title": "Deadline Budgets for Gaming Compliance SMS and Passwordless Account Backup Alerts",
+      "describe": "Short answer: For US and EU gaming account notifications, choose an SMS alert service against two clocks: the notice deadline and the time allowed to collect its delivery record. Compare Twilio, Vonage, and Telnyx on that basis before choosing a low-cost option for passwordless backup alerts. A successful submission alone doesn't close a compliance notice. The application needs a retained delivery observation, tied to that notice, within its own review window. Budget the waiting. The engineering problem here is a gaming operator sending an account restriction notice and keeping an auditable...",
+      "media": [],
+      "origin_url": "https://dev.to/linusholm3764/deadline-budgets-for-gaming-compliance-sms-and-passwordless-account-backup-alerts-3h14",
+      "published": "2026-12-02T22:03:55+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Deadline Budgets for Gaming Compliance SMS and Passwordless 。Short answer: For US and EU gaming account notifications, choose an SMS alert service against two clocks: the notice deadline and the time allowed to collect its delivery record..."
+    },
+    {
+      "title": "BaSyx shows 11 title matches while its app fingerprint reports zero",
+      "describe": "BaSyx shows 11 title matches while its app fingerprint reports zero ZoomEye's count-only search on December 2, 2026 returned zero matches for app=\"Eclipse BaSyx\" , 11 for title=\"BaSyx\" , and nine for http.body=\"Eclipse BaSyx\" . This is a small public sample, not a definitive count of BaSyx deployments. BaSyx is often embedded in an industrial integration rather than exposed as a standalone product with a fixed login page. A title may name the AAS server, registry or a custom application built on the SDK. The app fingerprint can be absent because the operator never published a product-specif...",
+      "media": [],
+      "origin_url": "https://dev.to/johnettwawers/basyx-shows-11-title-matches-while-its-app-fingerprint-reports-zero-5e1m",
+      "published": "2026-12-02T22:03:34+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】BaSyx shows 11 title matches while its app fingerprint repor。BaSyx shows 11 title matches while its app fingerprint reports zero ZoomEye's count-only search on December 2, 2026 returned zero matches for app=\"Eclipse BaSyx\" , 11 for title=..."
+    },
+    {
+      "title": "Prediction markets have a resolution problem, not a liquidity problem",
+      "describe": "A prediction market has two hard problems, and only one of them gets any attention. The first is liquidity. Everyone works on liquidity: AMMs, incentives, market makers, points programs. The second is resolution — and it is the one that quietly kills markets. Not because resolution is technically hard, but because it is socially hard. Someone has to decide, and everyone who lost has a reason to say the decider was wrong. Look at any disputed market and the argument is never about the price. It is about the rule: \"Above $75\" — at what time, exactly, and in which timezone? Which exchange's pr...",
+      "media": [],
+      "origin_url": "https://dev.to/huanqs/prediction-markets-have-a-resolution-problem-not-a-liquidity-problem-36d9",
+      "published": "2026-12-02T22:03:19+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Prediction markets have a resolution problem, not a liquidit。A prediction market has two hard problems, and only one of them gets any attention。The first is liquidity"
+    },
+    {
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "describe": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 11 # Comments: 11",
+      "media": [],
+      "origin_url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "published": "2026-12-02T21:52:43+00:00",
+      "source_label": "Hacker News 首页",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】After a year of tinkering, my factory is finally running smo。Article URL: https://twitter。com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news"
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "describe": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 110 # Comments: 9",
+      "media": [],
+      "origin_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "published": "2026-12-02T21:26:00+00:00",
+      "source_label": "Hacker News 首页",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries。Article URL: https://lists。com/pipermail/wireguard/2026-December/009817"
+    },
+    {
+      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "describe": "Article URL: https://therightsmonster.org/ Comments URL: https://news.ycombinator.com/item?id=50736019 Points: 17 # Comments: 9",
+      "media": [],
+      "origin_url": "https://therightsmonster.org/",
+      "published": "2026-12-02T20:55:39+00:00",
+      "source_label": "Hacker News 首页",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】The Rights Monster Legal, Ethical, and Scientific Problems w。Article URL: https://therightsmonster。org/ Comments URL: https://news"
+    },
+    {
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "describe": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 21 # Comments: 6",
+      "media": [],
+      "origin_url": "https://guitarist.tools",
+      "published": "2026-12-02T20:40:38+00:00",
+      "source_label": "Hacker News 首页",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Show HN: Open-source guitar practice studio with stem extrac。Article URL: https://guitarist。tools Comments URL: https://news"
+    }
+  ]
+}

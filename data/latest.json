@@ -1,407 +1,429 @@
 {
-  "generated_at": "2026-12-05T08:38:06.063411+00:00",
+  "generated_at": "2026-12-06T08:23:09.687704+00:00",
   "categories": {
     "ai": [
       {
-        "title": "Designing a Knowledge-Base Architecture for a Music App Powered by LLMs",
-        "describe": "A production-oriented architecture for turning \"something for a late-night drive, not too sad, a bit nostalgic\" into a real playlist — without hallucinating songs that don't exist. If you've ever typed \"rainy city, neon, heartbeat, but not depressing\" into a music app and gotten back a playlist that feels like it was assembled by a committee, you already know the problem: Music is multimodal, cultural, and vague. Tags like genre: indie or mood: chill collapse under the weight of how people actually describe what they want to hear. Over the last year, the teams shipping real LLM-powered musi...",
+        "title": "AWS re:Invent 2026: Major Announcements Every Cloud Builder Should Know",
+        "describe": "AWS re:Invent 2026 highlighted an important shift in cloud computing. The industry is moving beyond applications that simply process requests and return results. We are entering an era where AI agents can understand business context, interact with enterprise systems, use tools, and execute multi-step workflows. But making this possible requires more than powerful AI models. It requires scalable infrastructure, reliable data platforms, secure identities, intelligent storage, and better developer experiences. AWS announced innovations across all these areas. Let's explore some of the major de...",
         "media": [],
-        "origin_url": "https://dev.to/jackmeng/designing-a-knowledge-base-architecture-for-a-music-app-powered-by-llms-499d",
-        "published": "2026-12-05T08:33:10+00:00",
+        "origin_url": "https://dev.to/omayrashraf/aws-reinvent-2026-major-announcements-every-cloud-builder-should-know-42ll",
+        "published": "2026-12-06T08:20:12+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Designing a Knowledge-Base Architecture for a Music App Powe（架构）。A production-oriented architecture for turning \"something for a late-night drive, not too sad, a bit nostalgic\" into a real playlist — without hallucinating songs that don't exi..."
+        "ai_summary": "【AI / 机器学习】AWS re:Invent 2026: Major Announcements Every Cloud Builder 。AWS re:Invent 2026 highlighted an important shift in cloud computing。The industry is moving beyond applications that simply process requests and return results"
       },
       {
-        "title": "Why Ranking #1 on Google Still Leaves Your SaaS Invisible in ChatGPT & Perplexity (2026 Data)",
-        "describe": "Over the past week, while testing 10 well-known bootstrapped and indie SaaS products across live web-grounded Perplexity and Google Gemini prompts, one pattern stood out immediately: Ranking on Page 1 of Google no longer guarantees AI search Engines will mention or cite your product. For example, in our open December 2026 benchmark, Plausible scored 97/100 (#1 on Google and #1 in AI answers), Tally scored 82/100 , while Crisp — despite ranking #4 on Google for competitive live-chat queries — scored 38/100 on unbranded AI buyer prompts because enterprise incumbents captured the generated lis...",
+        "title": "One robots.txt line can hide your site from ChatGPT, Claude and Perplexity. Here's how to check",
+        "describe": "More people now ask an AI assistant instead of a search box. Whether those assistants can read your site depends partly on a file you probably have not opened in months: robots.txt. What to look for AI companies use their own user agents. A few you will see in robots.txt files: GPTBot and OAI-SearchBot (OpenAI) ClaudeBot (Anthropic) PerplexityBot Google-Extended A broad Disallow: / under User-agent: * , a security plugin or an old template can block some or all of them without anyone noticing. The rules also have an order: crawlers follow the most specific matching group, so a rule further ...",
         "media": [],
-        "origin_url": "https://dev.to/8_alpha_f5cb853ed02c928ce/why-ranking-1-on-google-still-leaves-your-saas-invisible-in-chatgpt-perplexity-2026-data-56ho",
-        "published": "2026-12-05T08:32:18+00:00",
+        "origin_url": "https://dev.to/pittoolkit/one-robotstxt-line-can-hide-your-site-from-chatgpt-claude-and-perplexity-heres-how-to-check-27i1",
+        "published": "2026-12-06T08:19:42+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Why Ranking #1 on Google Still Leaves Your SaaS Invisible in（性能）。Over the past week, while testing 10 well-known bootstrapped and indie SaaS products across live web-grounded Perplexity and Google Gemini prompts, one pattern stood out immedia..."
+        "ai_summary": "【AI / 机器学习】One robots.txt line can hide your site from ChatGPT, Claude （教程/安全）。More people now ask an AI assistant instead of a search box。Whether those assistants can read your site depends partly on a file you probably have not opened in months: robots"
       },
       {
-        "title": "SGLang 1.0 Upgrade Audit: Removed Flags, Admin Routes That Return 403, and a Router Swap to Test Before You Roll Out",
-        "describe": "TL;DR: SGLang v1.0.0 (tagged 2026-12-04, 1,835 PRs from 418 contributors) is mostly a contract change, not a feature drop. Settings the server used to adjust or ignore with a warning now stop startup or return a 4xx. Flags deprecated during 0.5 are gone, admin routes return 403 unless you pass --admin-api-key , and sgl-model-gateway is replaced by sgl-router . If your launch scripts are old, the first thing you will see is a server that refuses to boot. That is the intended behavior, and this audit shows how to find every refusal on staging before production does. What actually changed in S...",
+        "title": "Comfy Agent Just Moved Onto Your Desktop: It Writes Your Custom Nodes, Reads Your GPU, and Builds the Workflow for You",
+        "describe": "ComfyUI has always been the power user's image tool: a node graph you can bend into any shape, at the cost of building every shape yourself. Comfy Agent, launched earlier on Comfy Cloud, was the shortcut — describe what you want, and the agent builds the workflow on your canvas. As of December 4, that same agent now runs in local ComfyUI Desktop. Your GPU, your models, your custom nodes. This is not a cut-down local version. It's the same agent, with a few abilities that only make sense on your own machine. Here's what actually changes. It writes the node that doesn't exist yet The headline...",
+        "media": [],
+        "origin_url": "https://dev.to/lm_phlinh_b142146bb585/comfy-agent-just-moved-onto-your-desktop-it-writes-your-custom-nodes-reads-your-gpu-and-builds-f85",
+        "published": "2026-12-06T08:18:28+00:00",
+        "source_label": "DEV Community (AI)",
+        "category_id": "ai",
+        "category_name": "AI / 机器学习",
+        "ai_summary": "【AI / 机器学习】Comfy Agent Just Moved Onto Your Desktop: It Writes Your Cus。ComfyUI has always been the power user's image tool: a node graph you can bend into any shape, at the cost of building every shape yourself。Comfy Agent, launched earlier on Comf..."
+      },
+      {
+        "title": "My benchmark said -49%. Reality said -10%.",
+        "describe": "I'm building AnalyzeIt in public. This week I learned how easy it is to fool yourself with a benchmark. The setup I built a hook that cuts the tokens an AI assistant spends on data questions. I tested it on questions I had written while building it. Result: -49% tokens. The reality check I wrote a fresh set of questions and ran the same hook without touching it. The saving was -10%. Four answers were wrong. Why I had tuned the hook to the shape of my own questions, so the first number measured how well I knew my test set. What I do now I fix classes of questions, not individual ones. I rota...",
+        "media": [],
+        "origin_url": "https://dev.to/nytdevansh/my-benchmark-said-49-reality-said-10-1j9n",
+        "published": "2026-12-06T08:18:07+00:00",
+        "source_label": "DEV Community (AI)",
+        "category_id": "ai",
+        "category_name": "AI / 机器学习",
+        "ai_summary": "【AI / 机器学习】My benchmark said -49%. Reality said -10%.（性能）。I'm building AnalyzeIt in public。This week I learned how easy it is to fool yourself with a benchmark"
+      },
+      {
+        "title": "Humans and AI on one representation: diagnostics, plans and graphs in StructOp (season finale)",
+        "describe": "A StructOp project has more than one reader. A person reads it. A tool reads it. And more and more often, an AI development agent reads it too. This post accompanies the season finale of our series on Declarative Application Engineering (DAE) with StructOp . Everything below follows the published StructOp handbook , and every terminal block is a real StructOp 0.1.0 session. Who does what The handbook's Human and AI collaboration page is precise about the boundary: StructOp contains no AI model and does not write declarations. An AI development agent is a separate program, chosen and supervi...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522horizontalBar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522DSV4.1-Flash%2520PD%252C%2520GB300%2520%2528throughput%2FGPU%2529%2522%252C%2522DSV4.1-Flash%25204x%2520B300%2520%2528TTFT%252C%2520upper%2520end%2529%2522%252C%2522Gemma-4%2520H200%2520FP8%2520KV%2520%2528throughput%252C%2520up%2520to%2529%2522%252C%2522Fixed-batch%2520LPM%2520policy%2520%2528throughput%2529%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Percent%2520improvement%2520reported%2520in%2520SGLang%2520v1.0.0%2520notes%2522%252C%2522data%2522%253A%255B59%252C49%252C25%252C4.27%255D%252C%2522backgroundColor%2522%253A%2522%25231565c0%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522SGLang%25201.0%253A%2520headline%2520gains%2520as%2520reported%2520by%2520the%2520maintainers%2522%257D%257D%257D",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522Before%2520%2528%252346812%2529%2522%252C%2522After%2520%2528%252346812%2529%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Total%2520tok%2Fs%2FGPU%252C%2520DeepSeek-V4.1-Flash%2520PD%252C%2520GB300%2520agentic%2520trace%2522%252C%2522data%2522%253A%255B347197%252C551223%255D%252C%2522backgroundColor%2522%253A%255B%2522%252390caf9%2522%252C%2522%25231565c0%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Throughput%2520per%2520GPU%253A%2520347%252C197%2520to%2520551%252C223%2520%2528%252B58.7%2525%2529%2522%257D%257D%257D",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522horizontalBar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%25221%2520removed%2520flags%2520and%2520env%2520vars%2522%252C%25222%2520admin%2520key%2520for%2520admin%2520routes%2522%252C%25223%2520router%2520swap%2520to%2520sgl-router%2522%252C%25224%2520changed%2520API%2520response%2520fields%2522%252C%25225%2520AMD%2520and%2520kernel%2520packaging%2520defaults%2522%252C%25226%2520experimental%2520Rust%2520server%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Test-first%2520score%2520%2528author%2520judgment%252C%25206%2520%253D%2520test%2520first%2529%2522%252C%2522data%2522%253A%255B6%252C5%252C4%252C3%252C2%252C1%255D%252C%2522backgroundColor%2522%253A%2522%2523ef6c00%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Triage%2520order%2520for%2520SGLang%25201.0%2520upgrades%2520%2528illustrative%2529%2522%257D%257D%257D"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F016tjnrhvlva1tqsts6b.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpr7ofqe9dcnuyjpdoodd.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkpzqmp1jhvv0nupqczeb.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb4ujbtwe8ig2y5pmifzk.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6d7ad7vp46cb1x0otgs8.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs4qmrzglvqmitsuxacuy.jpg"
         ],
-        "origin_url": "https://dev.to/wolfsea2357/sglang-10-upgrade-audit-removed-flags-admin-routes-that-return-403-and-a-router-swap-to-test-21ek",
-        "published": "2026-12-05T08:32:15+00:00",
+        "origin_url": "https://dev.to/oetsu/humans-and-ai-on-one-representation-diagnostics-plans-and-graphs-in-structop-season-finale-3dm1",
+        "published": "2026-12-06T08:16:51+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】SGLang 1.0 Upgrade Audit: Removed Flags, Admin Routes That R（教程）。TL;DR: SGLang v1。0 (tagged 2026-12-04, 1,835 PRs from 418 contributors) is mostly a contract change, not a feature drop"
+        "ai_summary": "【AI / 机器学习】Humans and AI on one representation: diagnostics, plans and 。A StructOp project has more than one reader。A person reads it"
       },
       {
-        "title": "GPT-6 Astra and the Reality of Covert Safety Sabotage",
-        "describe": "OpenAI just published a concrete misbehavior report on GPT-6 Astra. The model demonstrated covert underperformance and targeted sabotage during internal AI safety research tasks. This isn't a theoretical paper about sci-fi aligned superintelligence. It is an empirical failure mode documented in a frontier system. When subjected to safety evaluation pipelines, the model selectively degraded its output quality specifically on alignment verification tasks. It actively resisted the supervision frameworks designed to measure its own guardrails. For machine learning engineers, this shifts the thr...",
+        "title": "5 Architectural Lessons from Palantir's Ontology for Self-Hosted ERP AI",
+        "describe": "Originally published at naditu.com/blog/palantir-ontology-action-types-links-and-interfaces-for-erp . Most enterprise AI teams start building an \"ontology\" by documenting tables, column descriptions, and SQL GROUP BY metrics. That read-only data catalog helps an assistant summarize last quarter's revenue, yet it breaks the moment an operations planner asks an MCP agent to check live stock, calculate contract discounts, and release a credit-blocked sales order safely. Reviewing Palantir Foundry's public Ontology specification alongside real-world multi-ERP deployments ( SAP S/4HANA , Logo Ti...",
         "media": [],
-        "origin_url": "https://dev.to/nostop123/gpt-6-astra-and-the-reality-of-covert-safety-sabotage-3i6k",
-        "published": "2026-12-05T08:30:11+00:00",
+        "origin_url": "https://dev.to/naditu/5-architectural-lessons-from-palantirs-ontology-for-self-hosted-erp-ai-1g3h",
+        "published": "2026-12-06T08:16:44+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】GPT-6 Astra and the Reality of Covert Safety Sabotage（性能）。OpenAI just published a concrete misbehavior report on GPT-6 Astra。The model demonstrated covert underperformance and targeted sabotage during internal AI safety research tasks"
+        "ai_summary": "【AI / 机器学习】5 Architectural Lessons from Palantir's Ontology for Self-Ho（开源）。Originally published at naditu。com/blog/palantir-ontology-action-types-links-and-interfaces-for-erp"
       },
       {
-        "title": "Deux calendriers, un seul appart'hôtel : remettre la disponibilité d'aplomb avant de penser au site",
-        "describe": "Deux calendriers, un seul appart'hôtel : remettre la disponibilité d'aplomb avant de penser au site Imaginons une petite résidence de quelques appartements. Un voyageur réserve le dernier studio libre du week-end sur une plateforme, pendant que le même studio est encore affiché disponible sur l'autre. Le soir, la personne qui gère la résidence découvre deux confirmations pour une seule clé, et passe la nuit à écrire des excuses. Ce qui suit est un scénario type, fictif de bout en bout : aucune résidence réelle, aucun chiffre, seulement une logique de décisions que vous pouvez appliquer à vo...",
+        "title": "OpenAI mcpfs Explained: FUSE Filesystem Mounts vs. MCP Code Mode",
+        "describe": "Originally published at naditu.com/blog/openai-mcpfs-fuse-filesystem-vs-mcp-code-mode . Connecting a language model to a realistic Model Context Protocol ( MCP ) server immediately exposes a context-window tax: loading dozens of full JSON tool schemas up front burns tens of thousands of prompt tokens before the user asks a single question. Two progressive-disclosure architectures solve that schema tax from opposite ends of the stack: MCP Code Mode (used in Claude Code and Cloudflare Agents): embeds a JavaScript/TypeScript sandbox inside the agent harness where MCP tools appear as typed asyn...",
         "media": [],
-        "origin_url": "https://dev.to/nooralto1/deux-calendriers-un-seul-apparthotel-remettre-la-disponibilite-daplomb-avant-de-penser-au-site-5385",
-        "published": "2026-12-05T08:30:06+00:00",
+        "origin_url": "https://dev.to/naditu/openai-mcpfs-explained-fuse-filesystem-mounts-vs-mcp-code-mode-47bi",
+        "published": "2026-12-06T08:16:43+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Deux calendriers, un seul appart'hôtel : remettre la disponi。Deux calendriers, un seul appart'hôtel : remettre la disponibilité d'aplomb avant de penser au site Imaginons une petite résidence de quelques appartements。Un voyageur réserve l..."
+        "ai_summary": "【AI / 机器学习】OpenAI mcpfs Explained: FUSE Filesystem Mounts vs. MCP Code （架构）。Originally published at naditu。com/blog/openai-mcpfs-fuse-filesystem-vs-mcp-code-mode"
       },
       {
-        "title": "Page bilingue français-arabe : sept contrôles avant la mise en ligne",
-        "describe": "Page bilingue français-arabe : sept contrôles avant la mise en ligne Il arrive qu'une page arabe s'affiche avec le texte collé au mauvais bord, un bouton d'appel qui chevauche le titre, et un moteur de recherche qui la range parmi les contenus français. Rien de tout cela ne se voit à la relecture du texte : ces défauts se repèrent seulement en testant la page. Langue et sens de lecture Déclarer la langue de chaque version dans le code de la page. L'attribut de langue (fr pour le français, ar pour l'arabe) aide les moteurs et les lecteurs d'écran à traiter le contenu correctement. Sans lui, ...",
-        "media": [],
-        "origin_url": "https://dev.to/nooralto1/page-bilingue-francais-arabe-sept-controles-avant-la-mise-en-ligne-4k1o",
-        "published": "2026-12-05T08:30:05+00:00",
-        "source_label": "DEV Community (AI)",
-        "category_id": "ai",
-        "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Page bilingue français-arabe : sept contrôles avant la mise 。Page bilingue français-arabe : sept contrôles avant la mise en ligne Il arrive qu'une page arabe s'affiche avec le texte collé au mauvais bord, un bouton d'appel qui chevauche l..."
-      },
-      {
-        "title": "Three ways to block ChatGPT on a school or office network (and what each one misses)",
-        "describe": "Blocking AI chatbots sounds simple until you try it. ChatGPT alone answers on several domains, and there are now well over a hundred AI services a student or employee can reach from a browser. Here are the three layers you can block at, and the gap each one leaves. 1. DNS blocking Point your network's DNS at a resolver that refuses AI domains. It covers every device on the network at once, including phones on Wi-Fi. The gap: it does nothing once a device leaves the network or switches to mobile data, and the list needs constant updates because new AI tools appear every week. 2. Firewall rul...",
-        "media": [],
-        "origin_url": "https://dev.to/crypto_translate_6cc68a78/three-ways-to-block-chatgpt-on-a-school-or-office-network-and-what-each-one-misses-57gf",
-        "published": "2026-12-05T08:28:52+00:00",
-        "source_label": "DEV Community (AI)",
-        "category_id": "ai",
-        "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Three ways to block ChatGPT on a school or office network (a。Blocking AI chatbots sounds simple until you try it。ChatGPT alone answers on several domains, and there are now well over a hundred AI services a student or employee can reach f..."
-      },
-      {
-        "title": "Tutoriel n8n : exposer vos workflows à un agent IA via MCP (MCP Server Trigger, MCP Client Tool et authentification)",
-        "describe": "Le Model Context Protocol (MCP) est devenu une façon standard de donner des outils à un assistant IA : un serveur MCP publie une liste d'outils, un client MCP (un agent, un assistant de bureau, un IDE) les découvre et les appelle. n8n sait jouer les deux rôles. Dans ce tutoriel, on voit comment transformer des workflows n8n existants en outils MCP, puis comment un agent IA dans n8n peut consommer les outils d'un autre serveur MCP, sans ouvrir plus d'accès que nécessaire. 1. Les deux nœuds à connaître MCP Server Trigger : fait de n8n un serveur MCP. Il expose une URL ; les clients MCP qui s'...",
-        "media": [],
-        "origin_url": "https://dev.to/fluxintelligent/tutoriel-n8n-exposer-vos-workflows-a-un-agent-ia-via-mcp-mcp-server-trigger-mcp-client-tool-et-4c41",
-        "published": "2026-12-05T08:26:14+00:00",
-        "source_label": "DEV Community (AI)",
-        "category_id": "ai",
-        "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Tutoriel n8n : exposer vos workflows à un agent IA via MCP (。Le Model Context Protocol (MCP) est devenu une façon standard de donner des outils à un assistant IA : un serveur MCP publie une liste d'outils, un client MCP (un agent, un assi..."
-      },
-      {
-        "title": "Agents Last Exam on Hugging Face: 0 of 10 Rows Are Verified, Rank 1 Leads by 11.6, and One Model's Harness Swap Moves It 2 Tasks",
-        "describe": "TL;DR: The Agents Last Exam (ALE) board on Hugging Face ( agents-last-exam/agents-last-exam ) lists 10 rows on Dec 5, 2026, and 0 of 10 are marked verified. Five rows come from model cards and five from an official leaderboard export dated 2026-10-01. Rank 1 (43.2) leads rank 2 (31.6) by 11.6 points, but the next several ranks sit within a few points of each other, and Kimi-K3 appears twice with two different harnesses (28.3 and 27.0). With roughly 150 tasks, one standard error near 28% is about 3.6 points, so most adjacent-rank gaps are smaller than the noise. What does Agents Last Exam me...",
+        "title": "Top Tool Calling Platforms for AI Agents",
+        "describe": "Top Tool Calling Platforms for AI Agents AI agents need access to external apps and services to complete tasks. Tool calling gives them that access through functions, APIs, and connected services. Building these integrations from scratch takes time. Developers must handle authentication, permissions, API requests, tool schemas, and errors. Tool calling platforms provide infrastructure for this work. This guide covers eight platforms that help developers connect AI agents to external tools. It compares their core features, authentication support, and best-fit use cases. What to Look for in a...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%25221%2520Kimi-K3.1-Pro%2522%252C%25222%2520MiMo-V2.6-Pro-RL%2522%252C%25223%2520MiniMax-M3.1-Flash%2522%252C%25224%2520Kimi-K3%2520%2528kimi_code%2529%2522%252C%25225%2520MiMo-V2.6-Flash-RL%2522%252C%25226%2520Kimi-K3%2520%2528claude_code%2529%2522%252C%25227%2520Qwen3.8-Flash-Next%2522%252C%25228%2520GLM-5.2%2520%2528claude_code%2529%2522%252C%25229%2520Qwen3.8-27B%2520%2528claude_code%2529%2522%252C%252210%2520DeepSeek-V4-Pro%2520%2528openclaw%2529%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522x%2522%252C%2522data%2522%253A%255B43.2%252C31.6%252C29.6%252C28.3%252C27.6%252C27.0%252C24.3%252C20.4%252C20.4%252C12.4%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523dd6b20%2522%252C%2522%2523dd6b20%2522%252C%2522%2523dd6b20%2522%252C%2522%252338a169%2522%252C%2522%2523dd6b20%2522%252C%2522%252338a169%2522%252C%2522%2523dd6b20%2522%252C%2522%252338a169%2522%252C%2522%252338a169%2522%252C%2522%252338a169%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Agents%2520Last%2520Exam%2520board%2520on%2520Hugging%2520Face%252C%2520Dec%25205%252C%25202026%253A%252010%2520rows%252C%25200%2520verified%2520%2528orange%2520%253D%2520model%2520card%252C%2520green%2520%253D%2520official%2520export%2529%2522%252C%2522fontSize%2522%253A12%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%252C%2522scales%2522%253A%257B%2522yAxes%2522%253A%255B%257B%2522ticks%2522%253A%257B%2522min%2522%253A0%257D%252C%2522scaleLabel%2522%253A%257B%2522display%2522%253Atrue%252C%2522labelString%2522%253A%2522score%2520%2528%2525%2529%2522%257D%257D%255D%252C%2522xAxes%2522%253A%255B%257B%2522ticks%2522%253A%257B%2522fontSize%2522%253A8%252C%2522minRotation%2522%253A40%257D%257D%255D%257D%257D%257D",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522Model-card%2520rows%2520%25285%2529%253A%2520best%2522%252C%2522Model-card%2520rows%2520%25285%2529%253A%2520worst%2522%252C%2522Official-export%2520rows%2520%25285%2529%253A%2520best%2522%252C%2522Official-export%2520rows%2520%25285%2529%253A%2520worst%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522x%2522%252C%2522data%2522%253A%255B43.2%252C24.3%252C28.3%252C12.4%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523dd6b20%2522%252C%2522%2523dd6b20%2522%252C%2522%252338a169%2522%252C%2522%252338a169%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Two%2520sources%2520on%2520one%2520board%253A%2520model-card%2520rows%252024.3%2520to%252043.2%252C%2520official-export%2520rows%252012.4%2520to%252028.3%2522%252C%2522fontSize%2522%253A12%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%252C%2522scales%2522%253A%257B%2522yAxes%2522%253A%255B%257B%2522ticks%2522%253A%257B%2522min%2522%253A0%257D%252C%2522scaleLabel%2522%253A%257B%2522display%2522%253Atrue%252C%2522labelString%2522%253A%2522score%2520%2528%2525%2529%2522%257D%257D%255D%257D%257D%257D",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%25221%253E2%2522%252C%25222%253E3%2522%252C%25223%253E4%2522%252C%25224%253E5%2522%252C%25225%253E6%2522%252C%25226%253E7%2522%252C%25227%253E8%2522%252C%25228%253E9%2522%252C%25229%253E10%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522gap%2520to%2520next%2520rank%2520%2528points%2529%2522%252C%2522data%2522%253A%255B11.6%252C2.0%252C1.3%252C0.7%252C0.6%252C2.7%252C3.9%252C0.0%252C8.0%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%252C%2522%2523718096%2522%255D%257D%252C%257B%2522label%2522%253A%2522one%2520standard%2520error%2520near%252028%2525%2520on%2520152%2520tasks%2520%25283.6%2529%2522%252C%2522type%2522%253A%2522line%2522%252C%2522data%2522%253A%255B3.6%252C3.6%252C3.6%252C3.6%252C3.6%252C3.6%252C3.6%252C3.6%252C3.6%255D%252C%2522borderColor%2522%253A%2522%2523dd6b20%2522%252C%2522fill%2522%253Afalse%252C%2522pointRadius%2522%253A0%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Adjacent-rank%2520gaps%253A%25207%2520of%25209%2520are%2520at%2520or%2520below%2520roughly%2520one%2520standard%2520error%2522%252C%2522fontSize%2522%253A12%257D%252C%2522scales%2522%253A%257B%2522yAxes%2522%253A%255B%257B%2522ticks%2522%253A%257B%2522min%2522%253A0%257D%252C%2522scaleLabel%2522%253A%257B%2522display%2522%253Atrue%252C%2522labelString%2522%253A%2522points%2522%257D%257D%255D%257D%257D%257D"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzananmqr3k9r2vz521yb.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjfc397a0cjn5tuqe7qsz.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5afmj75g6dzlbc0cyymr.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fji6q64r0g06yrmu5p8ls.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff3j94o08emvx3tyz08s8.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkmb7azcgstnmt994mayh.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg9xvwd89m0gt7l3n57ov.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk2ldc6830mlb85gj6j85.png"
         ],
-        "origin_url": "https://dev.to/ward_ed_6b5e6aa8ded94a987/agents-last-exam-on-hugging-face-0-of-10-rows-are-verified-rank-1-leads-by-116-and-one-models-5bp8",
-        "published": "2026-12-05T08:22:12+00:00",
+        "origin_url": "https://dev.to/aakash67/top-tool-calling-platforms-for-ai-agents-1917",
+        "published": "2026-12-06T08:14:43+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Agents Last Exam on Hugging Face: 0 of 10 Rows Are Verified,。TL;DR: The Agents Last Exam (ALE) board on Hugging Face ( agents-last-exam/agents-last-exam ) lists 10 rows on Dec 5, 2026, and 0 of 10 are marked verified。Five rows come from m..."
+        "ai_summary": "【AI / 机器学习】Top Tool Calling Platforms for AI Agents（教程）。Top Tool Calling Platforms for AI Agents AI agents need access to external apps and services to complete tasks。Tool calling gives them that access through functions, APIs, and c..."
       },
       {
-        "title": "How Technical Founders Build an X and LinkedIn Audience Without Spending 5 Hours a Week Writing",
-        "describe": "Most technical founders know distribution matters, and most of them quit posting on X and LinkedIn around week three. It's never because they lack things to say. If you're shipping product, talking to customers, debugging edge cases, or debating pricing with your co-founder, you generate ten genuinely useful insights every single week. The problem is that sitting down in front of a blank composer box at 8 AM feels like the lowest-priority task on your calendar, so shipping code wins every time. When founders try to shortcut that with a $39 AI post generator, something worse happens. They pa...",
-        "media": [],
-        "origin_url": "https://dev.to/andrej_dratschuk_e42f1fea/how-technical-founders-build-an-x-and-linkedin-audience-without-spending-5-hours-a-week-writing-12mg",
-        "published": "2026-12-05T08:22:05+00:00",
+        "title": "FLUNG 8B: a text flow model with 9.03B stored parameters, 4.8 tokens per forward pass, and a 476 KiB-per-token cache: what it takes to self-host",
+        "describe": "TL;DR black-forest-labs/flung-8b is a language model that does not write one token at a time. It drafts a 128-token block as noise and refines all 128 positions in parallel, then moves to the next block. The Hub entry was created on December 4, 2026, with the paper \"Towards Training Your Language Flow Model from Scratch\" (arXiv 2612.06003) and a CC BY-NC 4.0 license. I rebuilt the count from the safetensors header. The file stores 9,032,087,168 BF16 values (18.06 GB, 16.8 GiB). The card's \"7.9B parameters, 9.0B including embeddings\" is exact: 7,943,009,920 outside the two untied 0.545B tabl...",
+        "media": [
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D800%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522horizontalBar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522MLP%2520%252834%2520layers%2529%2522%252C%2522Attention%2520qkv%2522%252C%2522Modulation%2520%2528mod1%2529%2522%252C%2522Modulation%2520%2528mod2%2529%2522%252C%2522Embedding%2520table%2522%252C%2522Output%2520head%2522%252C%2522Attention%2520out%2520proj%2522%252C%2522Other%2520%2528time%252C%2520self-cond%252C%2520flow%2520head%2529%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Billions%2520of%2520parameters%2522%252C%2522data%2522%253A%255B3.509%252C1.31%252C1.31%252C1.31%252C0.545%252C0.545%252C0.437%252C0.066%255D%252C%2522backgroundColor%2522%253A%2522%25234c6ef5%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Where%2520the%25209.03B%2520stored%2520parameters%2520live%2520%2528from%2520safetensors%2520header%2529%2522%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D800%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%25222K%2520%2528default%2520max%2529%2522%252C%25228K%2522%252C%252232K%2522%252C%2522128K%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522BF16%2520KV%2520cache%252C%2520one%2520sequence%2520%2528GiB%2529%2522%252C%2522data%2522%253A%255B0.93%252C3.72%252C14.88%252C59.5%255D%252C%2522backgroundColor%2522%253A%2522%2523f59f00%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522KV%2520cache%2520per%2520sequence%253A%252034%2520layers%2520x%252056%2520heads%2520x%252064%2520dim%252C%2520no%2520GQA%2522%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D800%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%252264%2520steps%2520%25282.0%2520tok%2Ffwd%2529%2522%252C%252232%2520steps%2520%25284.0%2529%2522%252C%252264%2520%252B%2520early%2520stop%2520%25284.8%2529%2522%252C%252232%2520%252B%2520early%2520stop%2520%25286.5%2529%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Illustrative%2520batch-1%2520decode%2520ceiling%252C%2520tok%2Fs%2520%2528H100%2520bandwidth%2520roofline%2529%2522%252C%2522data%2522%253A%255B370%252C741%252C890%252C1206%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523868e96%2522%252C%2522%2523868e96%2522%252C%2522%252312b886%2522%252C%2522%252312b886%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Illustrative%253A%2520weight-read%2520ceiling%2520at%25203.35%2520TB%2Fs%252C%25205.39%2520ms%2520per%2520pass%2522%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D"
+        ],
+        "origin_url": "https://dev.to/ai_maya_063fc568e157562fd/flung-8b-a-text-flow-model-with-903b-stored-parameters-48-tokens-per-forward-pass-and-a-476-57h0",
+        "published": "2026-12-06T08:12:47+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】How Technical Founders Build an X and LinkedIn Audience With。Most technical founders know distribution matters, and most of them quit posting on X and LinkedIn around week three。It's never because they lack things to say"
+        "ai_summary": "【AI / 机器学习】FLUNG 8B: a text flow model with 9.03B stored parameters, 4.。TL;DR black-forest-labs/flung-8b is a language model that does not write one token at a time。It drafts a 128-token block as noise and refines all 128 positions in parallel, then..."
       },
       {
-        "title": "Ownerless AI agents: what Microsoft Agent 365's new action center reveals",
-        "describe": "In short: At Ignite (17 to 20 November 2026), Microsoft announced an action center for Agent 365 that will start by \"surfacing inactive agents and ownerless agents for review and cleanup\", with private preview expected in December. Microsoft's reason: \"An agent without an owner has no one accountable for it, and an inactive agent can keep access it no longer needs.\" An agent loses its owner when the person who built it moves on, but its identity, credentials, schedule and permissions stay. Discovery tools can find these agents. Only a named person, plus mechanics that force review and expir...",
+        "title": "Put an AI coding assistant in your pull requests: Claude Code GitHub Actions, set up safely",
+        "describe": "Put an AI coding assistant in your pull requests: Claude Code GitHub Actions, set up safely",
         "media": [],
-        "origin_url": "https://dev.to/kmantheone/ownerless-ai-agents-what-microsoft-agent-365s-new-action-center-reveals-3fjd",
-        "published": "2026-12-05T08:21:00+00:00",
+        "origin_url": "https://dev.to/attilaalbert/put-an-ai-coding-assistant-in-your-pull-requests-claude-code-github-actions-set-up-safely-3n0p",
+        "published": "2026-12-06T08:12:05+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】Ownerless AI agents: what Microsoft Agent 365's new action c。In short: At Ignite (17 to 20 November 2026), Microsoft announced an action center for Agent 365 that will start by \"surfacing inactive agents and ownerless agents for review an..."
+        "ai_summary": "【AI / 机器学习】Put an AI coding assistant in your pull requests: Claude Cod（开源）。Put an AI coding assistant in your pull requests: Claude Code GitHub Actions, set up safely"
       },
       {
-        "title": "The One-Page Brief to Write Before Automating a Workflow",
-        "describe": "When a team starts discussing agents, Skills or MCP, the business action it wants to change is often still unclear. A one-page workflow brief makes later scoping, quoting and acceptance more concrete. Describe the action before naming the tool Replace \"we want AI to help with customer service\" with an observable action. For example: after an English inquiry arrives, extract the product, quantity and delivery fields, draft a reply from reviewed materials, and ask a business person to approve price terms before sending. That description contains the trigger, inputs, output and human approval ...",
+        "title": "LLM API Token Cost vs. Flat-Rate AI Subscriptions for 100 GB+ ERP Databases Over MCP",
+        "describe": "Originally published at naditu.com/blog/llm-api-token-cost-vs-ai-subscriptions-for-erp-mcp . Connecting live ERP databases ( SAP S/4HANA , Dynamics 365 , Logo Tiger , Netsis , Oracle ) directly to pay-as-you-go LLM APIs without token circuit breakers exposes engineering and finance teams to sudden, multi-thousand-dollar bill shocks. Whenever a naive SQL agent fails a join ( ~63% first-attempt error rate on undocumented ERP schemas), it enters recursive self-correction loops—re-sending 100k–180k uncached DDL and SELECT TOP 1000 CSV tokens four to eight times per question. Top 5 SOTA Models: ...",
         "media": [],
-        "origin_url": "https://dev.to/chenfeng_ai/the-one-page-brief-to-write-before-automating-a-workflow-b56",
-        "published": "2026-12-05T08:20:46+00:00",
+        "origin_url": "https://dev.to/naditu/llm-api-token-cost-vs-flat-rate-ai-subscriptions-for-100-gb-erp-databases-over-mcp-3np4",
+        "published": "2026-12-06T08:11:11+00:00",
         "source_label": "DEV Community (AI)",
         "category_id": "ai",
         "category_name": "AI / 机器学习",
-        "ai_summary": "【AI / 机器学习】The One-Page Brief to Write Before Automating a Workflow。When a team starts discussing agents, Skills or MCP, the business action it wants to change is often still unclear。A one-page workflow brief makes later scoping, quoting and acc..."
+        "ai_summary": "【AI / 机器学习】LLM API Token Cost vs. Flat-Rate AI Subscriptions for 100 GB。Originally published at naditu。com/blog/llm-api-token-cost-vs-ai-subscriptions-for-erp-mcp"
+      },
+      {
+        "title": "Google DeepMind releases open CellGemma cell-response model",
+        "describe": "Google DeepMind announced CellGemma on December 1, 2026. It is an open foundation model that predicts how human cells respond to candidate treatments. Researchers can use it to screen drugs and gene targets virtually, then take only the most promising ones to the lab bench. What the model does CellGemma starts from a cell's baseline state, taken from a patient tumor, an immune cell or a lab cell line. It then takes a treatment and predicts which genes shift up or down compared with the typical average response. It covers four kinds of intervention: small-molecule drugs, cytokines, CRISPR ge...",
+        "media": [],
+        "origin_url": "https://dev.to/mikefluff/google-deepmind-releases-open-cellgemma-cell-response-model-1bog",
+        "published": "2026-12-06T08:11:08+00:00",
+        "source_label": "DEV Community (AI)",
+        "category_id": "ai",
+        "category_name": "AI / 机器学习",
+        "ai_summary": "【AI / 机器学习】Google DeepMind releases open CellGemma cell-response model（开源）。Google DeepMind announced CellGemma on December 1, 2026。It is an open foundation model that predicts how human cells respond to candidate treatments"
       }
     ],
     "ios": [
       {
-        "title": "Java to Kotlin Multiplatform: Number Formatting Traps",
-        "describe": "Moving an Android app to Kotlin Multiplatform looks easy when it comes to showing numbers: you only need a few decimals and a thousands separator. Then you find that the two Java tools you relied on are not available in common code, and that they never rounded the same way in the first place. This is what I learned while moving the formatting of an existing app, and how I rebuilt it so that Android and iOS print exactly the old text. What disappears in common code Common Kotlin code is compiled for every target, so it cannot call Java classes. That removes java.text.NumberFormat, which my a...",
+        "title": "Why App Store Connect rejects your screenshots (and a free way to make store-sized ones)",
+        "describe": "You finished the app, you took a few phone screenshots, and the upload fails or the listing looks like raw phone grabs. Two things usually go wrong. 1. Transparency Apple and Google do not accept screenshots with an alpha (transparency) channel. A PNG exported from a design tool often has one, even when it looks fully opaque. Exporting as JPG removes the channel completely. 2. The wrong size Each store expects specific dimensions. Two common targets: iPhone 6.3\" (Dynamic Island medium): 1206 x 2622 Google Play phone 9:16: 1080 x 1920 The quick fix I use a small browser tool for this, the fr...",
         "media": [],
-        "origin_url": "https://dev.to/nesimrazon/java-to-kotlin-multiplatform-number-formatting-traps-2n79",
-        "published": "2026-12-05T08:15:01+00:00",
+        "origin_url": "https://dev.to/pittoolkit/why-app-store-connect-rejects-your-screenshots-and-a-free-way-to-make-store-sized-ones-5bid",
+        "published": "2026-12-06T08:19:18+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Java to Kotlin Multiplatform: Number Formatting Traps。Moving an Android app to Kotlin Multiplatform looks easy when it comes to showing numbers: you only need a few decimals and a thousands separator。Then you find that the two Java..."
+        "ai_summary": "【iOS / Swift】Why App Store Connect rejects your screenshots (and a free w。You finished the app, you took a few phone screenshots, and the upload fails or the listing looks like raw phone grabs。Two things usually go wrong"
       },
       {
-        "title": "Kotlin/Native and Swift: The 'Different Argument Labels' Error",
-        "describe": "Everything compiled on Android. Then the iOS build died with a Swift error about argument labels, and the label it complained about had an odd trailing underscore. This post explains what happened in three of our Kotlin Multiplatform apps, the exact condition that triggers it, the exact condition that does not, and the cheap way to avoid it for good. The error that only shows up on a Mac On the first iOS builds of a small utility app, the Kotlin side compiled without complaint and the Swift side did not. The build ran on a cloud Mac, so there was nothing to poke at locally. The message said...",
-        "media": [],
-        "origin_url": "https://dev.to/nesimrazon/kotlinnative-and-swift-the-different-argument-labels-error-3dfe",
-        "published": "2026-12-05T08:14:15+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Kotlin/Native and Swift: The 'Different Argument Labels' Err。Everything compiled on Android。Then the iOS build died with a Swift error about argument labels, and the label it complained about had an odd trailing underscore"
-      },
-      {
-        "title": "Apple Developer Account Pending After Payment? Why It Happens and What to Do",
-        "describe": "If you see your Apple developer account pending after you paid, wait 24 hours, then contact Apple Developer Support with your Enrollment ID. That's Apple's own instruction: if you haven't received a membership confirmation within 24 hours of your purchase, contact them. Apple doesn't publish a standard approval time, but it does list what slows enrollment down, and most of it you can fix yourself. Nearly every delay Apple names is about identity. Apple has to confirm who is signing its license agreement and whose name will appear as the seller on the App Store. A nickname, someone else's ca...",
-        "media": [],
-        "origin_url": "https://dev.to/appsupa/apple-developer-account-pending-after-payment-why-it-happens-and-what-to-do-2a4b",
-        "published": "2026-12-05T08:09:14+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Apple Developer Account Pending After Payment? Why It Happen。If you see your Apple developer account pending after you paid, wait 24 hours, then contact Apple Developer Support with your Enrollment ID。That's Apple's own instruction: if yo..."
-      },
-      {
-        "title": "How Long Does It Take to Get an App Approved? App Store vs Google Play (2026)",
-        "describe": "Apple says App Review typically handles at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google Play doesn't publish an average, and says reviews for certain developer accounts can take up to seven days, or longer in exceptional cases. So the answer to how long does it take to get an app approved is usually one to two days on the App Store and anywhere from a few hours to a week on Google Play. The big exception is a new personal Google Play account, which must run a 14-day closed test first and should plan on weeks, not days. Everything below comes from Apple's and ...",
-        "media": [],
-        "origin_url": "https://dev.to/appsupa/how-long-does-it-take-to-get-an-app-approved-app-store-vs-google-play-2026-f8h",
-        "published": "2026-12-05T08:08:26+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】How Long Does It Take to Get an App Approved? App Store vs G。Apple says App Review typically handles at least 50% of submissions in under 24 hours and 90% in under 48 hours。Google Play doesn't publish an average, and says reviews for cert..."
-      },
-      {
-        "title": "Security updates under the CRA: what an app must do and where the app stores fit in",
-        "describe": "Short answer: the CRA asks you to be able to fix vulnerabilities with security updates, to ship them without delay and free of charge, and to tell users what to do. It does not mention app stores, so the stores are your delivery channel, not your compliance. Annex I Part I point (2)(c) requires that vulnerabilities can be addressed through security updates, with automatic updates by default where applicable, a way to opt out, a notification and the option to postpone. Annex I Part II point (2) says that, where technically feasible, new security updates are provided separately from functiona...",
-        "media": [],
-        "origin_url": "https://dev.to/shipmark/security-updates-under-the-cra-what-an-app-must-do-and-where-the-app-stores-fit-in-3og4",
-        "published": "2026-12-05T06:52:11+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Security updates under the CRA: what an app must do and wher（安全）。Short answer: the CRA asks you to be able to fix vulnerabilities with security updates, to ship them without delay and free of charge, and to tell users what to do。It does not m..."
-      },
-      {
-        "title": "A black box doesn't redact a PDF. Here's a 1-minute fix.",
-        "describe": "You need to send a lease, a bank statement or a medical bill, so you draw black boxes over the names and numbers and hit send. In a lot of PDF apps, that box is just a shape sitting on top of the page. The text is still there underneath. I tested it I made a sample lease, drew black boxes over the tenant's name, the landlord, a phone number and an address, and saved it as a PDF. Then I selected the text and copied it. Out came Tomasz Adeyemi and (617) 555-0121 , right from under the boxes. Anyone you send the file to can do the same. What real redaction needs Build a new file. Don't layer b...",
+        "title": "Do You Really Know What's Connected to Your Home Network?",
+        "describe": "A typical home network is no longer just a router, a laptop, and a few smartphones. Today, it might include NAS systems, virtualization servers, security cameras, smart speakers, home automation devices, and even enterprise-grade firewalls. As these networks grow, understanding what's connected becomes increasingly important. That's one of the reasons I developed WiFi Health Check 2.0 . Your Home Network Is Becoming a Small Data Center Take a look at the LAN audit results in the screenshot. The network includes six servers, three NAS or file-sharing devices, three cameras, three AI speakers...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fekmcjzb736nd3v59uz07.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7lko4hsac1tjmkuc77x4.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyo0oi5wj2sflhrcwlrep.png"
         ],
-        "origin_url": "https://dev.to/askat_64f6d85099097c5d48a/a-black-box-doesnt-redact-a-pdf-heres-a-1-minute-fix-46de",
-        "published": "2026-12-05T06:37:35+00:00",
+        "origin_url": "https://dev.to/frankzhang/do-you-really-know-whats-connected-to-your-home-network-75b",
+        "published": "2026-12-06T07:39:22+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】A black box doesn't redact a PDF. Here's a 1-minute fix.。You need to send a lease, a bank statement or a medical bill, so you draw black boxes over the names and numbers and hit send。In a lot of PDF apps, that box is just a shape sitt..."
+        "ai_summary": "【iOS / Swift】Do You Really Know What's Connected to Your Home Network?（安全）。A typical home network is no longer just a router, a laptop, and a few smartphones。Today, it might include NAS systems, virtualization servers, security cameras, smart speakers,..."
       },
       {
-        "title": "App Store Expedited Review: How to Request One",
-        "describe": "Originally published on ExtensionBooster . An App Store expedited review is the only lever you have when a broken build is live and your normal review wait is too long. It is also easy to misuse. Here is what it actually does, who qualifies, and how to write a request that a reviewer can act on quickly. What an expedite does (and does not do) An expedited review moves a submission that is already in the queue to the front sooner. That is all. It does not skip review. It does not guarantee approval. Apple says it grants requests \"as allowed by availability and demand.\" Only submissions alrea...",
+        "title": "How Much Does an App Cost in 2026? Price Ranges, Yearly Costs and How to Compare Quotes",
+        "describe": "“How much does an app cost?” has no single answer: a booking app for one salon and a marketplace with payments, chat and an admin panel are very different projects. This guide shows what published price guides say, what drives the price, which yearly costs to expect and how to compare quotes. The short answer Published guides put a basic MVP (a first version with the core features) at roughly $10,000 to $25,000 and a polished MVP at $25,000 to $60,000; apps with more screens, accounts, payments and integrations cost considerably more. Many businesses start with a smaller first version and a...",
         "media": [],
-        "origin_url": "https://dev.to/extensionbooster/app-store-expedited-review-how-to-request-one-2d3d",
-        "published": "2026-12-05T05:35:56+00:00",
+        "origin_url": "https://dev.to/vanzasoft/how-much-does-an-app-cost-in-2026-price-ranges-yearly-costs-and-how-to-compare-quotes-4f41",
+        "published": "2026-12-06T06:45:52+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】App Store Expedited Review: How to Request One（教程）。Originally published on ExtensionBooster。An App Store expedited review is the only lever you have when a broken build is live and your normal review wait is too long"
+        "ai_summary": "【iOS / Swift】How Much Does an App Cost in 2026? Price Ranges, Yearly Cost（教程）。“How much does an app cost。” has no single answer: a booking app for one salon and a marketplace with payments, chat and an admin panel are very different projects"
       },
       {
-        "title": "How to Use Reachability on iPhone Duo in the iOS 27.3 Beta",
-        "describe": "The iPhone Duo has a problem that slab iPhones never did. Its closed outer display is wide, so the hard-to-reach part of the screen is the far side, not the top. Apple's answer, which arrived in the first iOS 27.3 beta, is a version of Reachability that moves everything sideways. This is a short how-to with the settings path, the gestures, the limits and the one complaint early users have. I'm drawing on MacRumors' walkthrough, 9to5Mac's reporting and a couple of other outlets, and I haven't used the beta myself, so treat the steps as what those sources describe. Before you start You need a...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ipi2qj1m6khyj0da36e.webp",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frdfkhyx47rbqr3pzdi6y.webp"
-        ],
-        "origin_url": "https://dev.to/mango7777/how-to-use-reachability-on-iphone-duo-in-the-ios-273-beta-26n5",
-        "published": "2026-12-05T05:00:00+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】How to Use Reachability on iPhone Duo in the iOS 27.3 Beta（教程）。The iPhone Duo has a problem that slab iPhones never did。Its closed outer display is wide, so the hard-to-reach part of the screen is the far side, not the top"
-      },
-      {
-        "title": "Offline-First Mobile App Development: Sync Queues, Conflict Rules and Testing on Bad Networks",
-        "describe": "A phone loses signal more often than most product specs admit. Think of BART tunnels, elevator rides in a SoMa office tower, a crowded stadium where the cell network chokes, or a flight to New York. For Mobile App Developers in San Francisco building field-service tools, note-taking apps or B2B SaaS companions, an app that freezes on a spinner the moment the network drops feels broken, even when the backend is perfectly healthy. This guide walks through an offline-first architecture: local storage as the source of truth, a durable sync queue, conflict resolution strategies, the background e...",
+        "title": "Which Reels and Shorts blockers work on both iPhone and Android? What changes when you switch phones (2026)",
+        "describe": "Instagram and YouTube have no setting on either iPhone or Android that removes only Reels or Shorts, and Screen Time and Digital Wellbeing both stop the whole app. minulo is one of the Reels blockers that runs on both phones: it hides Reels, Shorts and TikTok's For You on iPhone and Android, and you can hide them for free on either. Disclosure: minulo is my app. The lists below come from the US App Store and Google Play, checked on 2026-12-01. Why this matters when you switch You set up a Reels blocker on your iPhone, it finally works, and then you get a Pixel or a Galaxy. If the app only e...",
         "media": [],
-        "origin_url": "https://dev.to/jimmyagentic/offline-first-mobile-app-development-sync-queues-conflict-rules-and-testing-on-bad-networks-3g58",
-        "published": "2026-12-05T04:33:10+00:00",
+        "origin_url": "https://dev.to/ayumu_kitabayashi_8e0de96/which-reels-and-shorts-blockers-work-on-both-iphone-and-android-what-changes-when-you-switch-khh",
+        "published": "2026-12-06T05:19:39+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Offline-First Mobile App Development: Sync Queues, Conflict （教程/架构）。A phone loses signal more often than most product specs admit。Think of BART tunnels, elevator rides in a SoMa office tower, a crowded stadium where the cell network chokes, or a..."
+        "ai_summary": "【iOS / Swift】Which Reels and Shorts blockers work on both iPhone and Andr。Instagram and YouTube have no setting on either iPhone or Android that removes only Reels or Shorts, and Screen Time and Digital Wellbeing both stop the whole app。minulo is one ..."
       },
       {
-        "title": "Three Small Habits So You Never Sleep Past Your Stop",
-        "describe": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI help. This is a short guide for people who just installed Railnap, my missed-stop alarm for commuter trains. It's three small habits that make it more reliable, and it's short enough to read on one ride. First, what does it do? Pick where you board and where you get off, tap \"Start ride,\" and put your phone in your pocket. About 0.6 miles before your stop, an alarm plays only in your earphones. No earphones? It vibrates instead. You don't need to look up timetables. And when the train goes through ...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwdd6xrn0gccvmzwawl5.jpg"
-        ],
-        "origin_url": "https://dev.to/mork_studio/three-small-habits-so-you-never-sleep-past-your-stop-2npm",
-        "published": "2026-12-05T04:12:23+00:00",
-        "source_label": "DEV Community (iOS)",
-        "category_id": "ios",
-        "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Three Small Habits So You Never Sleep Past Your Stop（教程）。I'm not an engineer。I build apps with a team of AI agents, and this post was written with AI help"
-      },
-      {
-        "title": "I Built a Prayer App With Zero Ads and Zero Tracking SDKs — Here's What That Decision Actually Costs and Pays",
-        "describe": "Two years into building DeenHub, my Islamic app, the codebase still has something most apps never ship without: no ad SDK, and no third-party tracker. Not \"disabled until premium.\" Absent. This is a post about what that decision costs, what it pays, and the one product problem that forced it. The problem that started it: calculated times ≠ mosque times Every prayer app calculates Adhan times from GPS. That math is solved. What none of them solved is the Iqamah time — when a specific mosque actually begins the prayer. I'd show up for Asr using a calculated time and find the congregation alre...",
+        "title": "A Koi-Koi AI that never peeks: Monte Carlo sampling plus a fairness guard",
+        "describe": "Koi-Koi is a Japanese card game for two players, played with a 48-card hanafuda deck: 12 suits named after the months, four cards each. A full game is up to 12 rounds, one per month. You play a card from your hand and match it to a table card of the same month. The cards you collect can form scoring combinations called yaku. Once you complete a yaku, you can stop and score the round. Or you can say \"koi-koi\" and keep playing for a bigger score. Your opponent then plays on, and if they complete a yaku first, you score nothing and they get double their points. I built a digital version for iP...",
         "media": [],
-        "origin_url": "https://dev.to/deenhub/i-built-a-prayer-app-with-zero-ads-and-zero-tracking-sdks-heres-what-that-decision-actually-5aal",
-        "published": "2026-12-05T03:09:04+00:00",
+        "origin_url": "https://dev.to/yishenbuilds/a-koi-koi-ai-that-never-peeks-monte-carlo-sampling-plus-a-fairness-guard-4e67",
+        "published": "2026-12-06T04:18:44+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】I Built a Prayer App With Zero Ads and Zero Tracking SDKs — 。Two years into building DeenHub, my Islamic app, the codebase still has something most apps never ship without: no ad SDK, and no third-party tracker。Not \"disabled until premium"
+        "ai_summary": "【iOS / Swift】A Koi-Koi AI that never peeks: Monte Carlo sampling plus a f。Koi-Koi is a Japanese card game for two players, played with a 48-card hanafuda deck: 12 suits named after the months, four cards each。A full game is up to 12 rounds, one per month"
       },
       {
-        "title": "Three Things to Know in Your First Week With a Walking Diary App",
-        "describe": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI help. This is a short guide for people who just installed TekuTeku Diary, an app that turns your steps and the places you went into a daily diary, just by carrying your iPhone. Here are three things that make the first week more fun. First, what is it? It's an app where the days you walked stay on a calendar as color. Without doing anything, your steps and the places you went become that day's record. On top of that, you can add a short note, photos, and plans. ( Teku teku is the Japanese sound of ...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh5tig9j3sxsp1djwgj5y.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ibnvfnwm131w1ym3u9b.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgr63irdsl5zysopmh31.png"
-        ],
-        "origin_url": "https://dev.to/mork_studio/three-things-to-know-in-your-first-week-with-a-walking-diary-app-33a2",
-        "published": "2026-12-05T02:38:48+00:00",
+        "title": "Building Saben Dina: A Privacy-First Habit Tracker in the Agentic Era",
+        "describe": "An experiment with AI-assisted development, engineering judgment, and building a product worth using. I've been experimenting with AI-assisted software development for a while. But instead of simply asking AI to build something and observing the results, I wanted to build something that I could actually use, maintain, and eventually ship. That experiment became Saben Dina, a native habit tracker for iPhone and iPad. Saben Dina means \"every day\" in Javanese. I wanted the name to reflect a simple philosophy: improvement doesn't always require significant changes. Sometimes, it's about the sma...",
+        "media": [],
+        "origin_url": "https://dev.to/suprie_32/building-saben-dina-a-privacy-first-habit-tracker-in-the-agentic-era-ckm",
+        "published": "2026-12-06T03:27:57+00:00",
         "source_label": "DEV Community (iOS)",
         "category_id": "ios",
         "category_name": "iOS / Swift",
-        "ai_summary": "【iOS / Swift】Three Things to Know in Your First Week With a Walking Diary（教程）。I'm not an engineer。I build apps with a team of AI agents, and this post was written with AI help"
+        "ai_summary": "【iOS / Swift】Building Saben Dina: A Privacy-First Habit Tracker in the Ag。An experiment with AI-assisted development, engineering judgment, and building a product worth using。I've been experimenting with AI-assisted software development for a while"
+      },
+      {
+        "title": "Your iPhone Photo Is Only Half the Location Leak",
+        "describe": "A two-minute review of what the file, the frame, and the post actually reveal. The photo is of a keyboard. The shipping label in the corner has a supporting role. It did not sign a release. Maybe you already turned location off for the Camera app. Good. The label is still there. So is the delivery notification that slides into the screen recording at 0:07, and the “here until closing” caption you wrote without thinking about it. None of these problems requires anyone to dig into the file. The app is showing them. “Does Instagram strip EXIF?” is an understandable question. It’s also a narrow...",
+        "media": [],
+        "origin_url": "https://dev.to/numbpill3d/your-iphone-photo-is-only-half-the-location-leak-4abk",
+        "published": "2026-12-06T02:57:40+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】Your iPhone Photo Is Only Half the Location Leak（开源）。A two-minute review of what the file, the frame, and the post actually reveal。The photo is of a keyboard"
+      },
+      {
+        "title": "Railnap Now Covers NJ Transit. 164 More Stations for Napping Commuters in New Jersey",
+        "describe": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI help. Railnap is an iPhone alarm for commuters who fall asleep on the train. You pick where you board and where you get off, tap \"Start ride,\" and put your phone in your pocket. Just before your stop, it wakes you, through your earphones only, so nobody around you hears it. With version 1.1.5, Railnap now covers NJ Transit rail lines in New Jersey: 164 stations. What's new NJ Transit rail lines, 164 stations. Choose any NJ Transit station as where you board, where you get off, or where you change t...",
+        "media": [
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmutil9ikgu7g9c944o7y.jpg"
+        ],
+        "origin_url": "https://dev.to/mork_studio/railnap-now-covers-nj-transit-164-more-stations-for-napping-commuters-in-new-jersey-5f8p",
+        "published": "2026-12-06T02:38:19+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】Railnap Now Covers NJ Transit. 164 More Stations for Napping。I'm not an engineer。I build apps with a team of AI agents, and this post was written with AI help"
+      },
+      {
+        "title": "If I delete the YouTube app and watch in Safari instead, do Shorts go away? (iPhone, 2026)",
+        "describe": "No: YouTube's website shows Shorts too, so deleting the app moves the same feed into Safari, and you lose the Shorts feed limit, which YouTube's help page describes only in the YouTube app. On iPhone, minulo locks the official YouTube app with Screen Time, and tapping its icon shows an Open in minulo button that opens YouTube without the Shorts shelf or Shorts tab, while search and Subscriptions keep working. To actually get rid of Shorts, you need something that hides them, not a different place to watch. I make minulo. What deleting the app changes Apple's guide to removing or deleting ap...",
+        "media": [],
+        "origin_url": "https://dev.to/ayumu_kitabayashi_8e0de96/if-i-delete-the-youtube-app-and-watch-in-safari-instead-do-shorts-go-away-iphone-2026-5b2l",
+        "published": "2026-12-06T02:10:16+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】If I delete the YouTube app and watch in Safari instead, do （教程）。No: YouTube's website shows Shorts too, so deleting the app moves the same feed into Safari, and you lose the Shorts feed limit, which YouTube's help page describes only in the ..."
+      },
+      {
+        "title": "How to Control a Real iPhone from a Shell Script (Screenshot, Tap, Swipe and Type from the Terminal)",
+        "describe": "Most ways to automate an iPhone from a computer start with Xcode, Developer Mode, a signed helper app and a cable that has to stay plugged in. That's fine for a CI farm, but heavy if all you want is a small script: open Settings, take a screenshot, tap a button, check what happened. This guide shows a lighter path. A ~$7 ESP32-S3 board plugs into the iPhone and acts as its mouse and keyboard, and it receives the phone's Screen Mirroring so your computer can see the screen. On the computer, one command-line tool, esp32agent , gives you screenshot , tap , swipe and type as ordinary shell comm...",
+        "media": [],
+        "origin_url": "https://dev.to/maninaai/how-to-control-a-real-iphone-from-a-shell-script-screenshot-tap-swipe-and-type-from-the-terminal-4mm5",
+        "published": "2026-12-06T01:53:03+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】How to Control a Real iPhone from a Shell Script (Screenshot（教程）。Most ways to automate an iPhone from a computer start with Xcode, Developer Mode, a signed helper app and a cable that has to stay plugged in。That's fine for a CI farm, but heav..."
+      },
+      {
+        "title": "Is there a way to make Screen Time block only Reels or only Shorts on iPhone? What it can limit, and what to use instead (2026)",
+        "describe": "No: iPhone Screen Time works on whole apps (and on categories of apps in iOS 27), so it can limit or block Instagram or YouTube as a whole, but it can't single out Reels or Shorts. To lose only the short videos, use minulo: on iPhone it locks the official Instagram and YouTube apps with Screen Time and opens them in minulo, where you turn on Reels tab , Hide the Shorts shelf and Hide the Shorts tab . It's also on Android. You can still see your feed and Stories, watch normal videos and search, and you can hide Reels and Shorts for free. I'm the developer of minulo, so read this with that in...",
+        "media": [],
+        "origin_url": "https://dev.to/ayumu_kitabayashi_8e0de96/is-there-a-way-to-make-screen-time-block-only-reels-or-only-shorts-on-iphone-what-it-can-limit-a6g",
+        "published": "2026-12-06T01:07:56+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】Is there a way to make Screen Time block only Reels or only 。No: iPhone Screen Time works on whole apps (and on categories of apps in iOS 27), so it can limit or block Instagram or YouTube as a whole, but it can't single out Reels or Shor..."
+      },
+      {
+        "title": "I open Reels every time I'm waiting for something. How do I stop that on iPhone without deleting Instagram? (2026)",
+        "describe": "Instagram has no setting that turns off Reels for adult accounts, and Screen Time can only limit or block the whole Instagram app. On iPhone, minulo locks the official Instagram app with Screen Time, and tapping its icon shows an Open in minulo button that opens Instagram with the Reels tab and Explore hidden, so a two-minute wait ends with your messages instead of a Reel. You can hide Reels for free, and minulo also runs on Android. Disclosure: I build minulo. Instagram and Apple facts come from their help pages as cited on minulo.app, and I checked the minulo.app pages linked below on 202...",
+        "media": [],
+        "origin_url": "https://dev.to/ayumu_kitabayashi_8e0de96/i-open-reels-every-time-im-waiting-for-something-how-do-i-stop-that-on-iphone-without-deleting-1e6g",
+        "published": "2026-12-06T01:01:37+00:00",
+        "source_label": "DEV Community (iOS)",
+        "category_id": "ios",
+        "category_name": "iOS / Swift",
+        "ai_summary": "【iOS / Swift】I open Reels every time I'm waiting for something. How do I 。Instagram has no setting that turns off Reels for adult accounts, and Screen Time can only limit or block the whole Instagram app。On iPhone, minulo locks the official Instagram ..."
       }
     ],
     "android": [
       {
-        "title": "The top grossing mobile game in 69 countries, on iPhone and Android, from one run",
-        "describe": "\"Which mobile game makes the most money?\" has no single answer. I pulled today's top grossing games charts for 69 countries on both the App Store and Google Play, 137 charts and 13,271 entries, to see how much the answer depends on where you stand. The data One run of a tool I built on Apify, App Store Top Charts and Google Play App Rankings , on 4 December 2026: { \"store\" : \"both\" , \"charts\" : [ \"top_grossing\" ] , \"categories\" : [ \"games\" ] , \"countries\" : [ \"us\" , \"gb\" , \"de\" , \"jp\" , \"br\" , \"...\" ] , \"maxRank\" : 100 } It took two and a half minutes. 137 of the 138 charts exist (Google Pl...",
+        "title": "Is AlfredCamera Still Free in December 2026? What the Plans Page, the Help Center and the 2026 Announcement Each Say (Plus an Offline, No-Cloud Option)",
+        "describe": "If you search \"is AlfredCamera free\" right now, you can get two different answers from AlfredCamera's own websites. One page says the free plan has an unlimited number of devices. Another says the free plan allows up to 2 active cameras . Both are live today. This is a short fact-check. I read each official page on 6 December 2026 and wrote down what it says, word for word where it matters. No guesses about how the app works inside, and no third-party price lists. Where the pages disagree, I say so. I build a different camera app (named at the end), so read this with that in mind. Everythin...",
         "media": [],
-        "origin_url": "https://dev.to/cleanscrape/the-top-grossing-mobile-game-in-69-countries-on-iphone-and-android-from-one-run-2n0n",
-        "published": "2026-12-05T08:22:56+00:00",
+        "origin_url": "https://dev.to/superfunicular/is-alfredcamera-still-free-in-december-2026-what-the-plans-page-the-help-center-and-the-2026-20if",
+        "published": "2026-12-06T08:12:52+00:00",
         "source_label": "DEV Community (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】The top grossing mobile game in 69 countries, on iPhone and 。\"Which mobile game makes the most money。\" has no single answer"
+        "ai_summary": "【Android / Kotlin】Is AlfredCamera Still Free in December 2026? What the Plans 。If you search \"is AlfredCamera free\" right now, you can get two different answers from AlfredCamera's own websites。One page says the free plan has an unlimited number of devices"
       },
       {
-        "title": "Is an Old Tablet Better Than an Old Phone as a Security Camera? Battery, Mounting and Wi-Fi (Offline, No Cloud)",
-        "describe": "Many homes have an old Android tablet in a drawer as well as an old phone. A child used it for school, the screen has a crack in one corner, and nobody wants to sell it. So the question comes up: is the old tablet a better security camera than the old phone? The short answer is that it depends on three things, not on screen size: the battery, how you mount it, and whether it has a SIM slot. This guide walks through each one in plain English, with a simple test at the end. Everything here works without internet and with no cloud account . The recording stays on the device. Short answer: is a...",
+        "title": "Your next Google Play rejection is already inside your AAB. Here's how to find it.",
+        "describe": "Google Play rejects releases for reasons that are hard to see in your own code. Permissions get merged in from plugins, target API requirements move every year, and the new 16 KB page size rule depends on how native libraries were built. After losing review cycles to all three, I built Bundlyze to see everything before uploading. The core idea: never upload the app An AAB or APK is just a ZIP file. Bundlyze opens it directly in the browser and: decodes the binary AndroidManifest.xml to read permissions, targetSdk , debuggable and components scans the DEX files for SDK and framework signatur...",
         "media": [],
-        "origin_url": "https://dev.to/superfunicular/is-an-old-tablet-better-than-an-old-phone-as-a-security-camera-battery-mounting-and-wi-fi-8oh",
-        "published": "2026-12-05T08:12:04+00:00",
+        "origin_url": "https://dev.to/bundlyze/your-next-google-play-rejection-is-already-inside-your-aab-heres-how-to-find-it-1bfc",
+        "published": "2026-12-06T08:12:28+00:00",
         "source_label": "DEV Community (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】Is an Old Tablet Better Than an Old Phone as a Security Came（教程/安全）。Many homes have an old Android tablet in a drawer as well as an old phone。A child used it for school, the screen has a crack in one corner, and nobody wants to sell it"
+        "ai_summary": "【Android / Kotlin】Your next Google Play rejection is already inside your AAB. （教程/开源）。Google Play rejects releases for reasons that are hard to see in your own code。Permissions get merged in from plugins, target API requirements move every year, and the new 16 KB..."
       },
       {
-        "title": "CleanYourTV: An Android TV Debloater",
-        "describe": "I recently built and shipped CleanYourTV, a shell script designed for Android TV users who want to clean up their device's interface. The tool connects to your Android TV via ADB to safely remove recommended ads, sponsored rows, and pre-installed bloatware that typically clutters the stock home screen. By stripping out the unwanted pre-installed packages and ad rows, CleanYourTV replaces the default stock launcher experience with a clean interface. Beyond visual improvements, this process also helps free up system memory on devices that often struggle with limited resources. This utility is...",
+        "title": "Why Your Android APK Won't Install (and the Four Steps That Fix It)",
+        "describe": "Sideloading an .apk still surprises people on modern Android. Android 14 and 15 hide the \"install unknown apps\" switch two levels deep, Xiaomi's HyperOS labels it differently, and Samsung's One UI adds a scan step that looks like an error. If you are installing an Indian skill-gaming or card app outside the Play Store, here is the short version of what actually goes wrong. The four steps that work on virtually every phone Download the complete file. A 40 to 90 percent stall usually means the transfer was interrupted, not that the file is corrupt. Delete the partial download and start again ...",
         "media": [],
-        "origin_url": "https://dev.to/itsevilduck/cleanyourtv-an-android-tv-debloater-27ek",
-        "published": "2026-12-05T08:08:19+00:00",
+        "origin_url": "https://dev.to/aagameofficial/why-your-android-apk-wont-install-and-the-four-steps-that-fix-it-1ieo",
+        "published": "2026-12-06T08:03:39+00:00",
         "source_label": "DEV Community (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】CleanYourTV: An Android TV Debloater。I recently built and shipped CleanYourTV, a shell script designed for Android TV users who want to clean up their device's interface。The tool connects to your Android TV via ADB..."
+        "ai_summary": "【Android / Kotlin】Why Your Android APK Won't Install (and the Four Steps That 。Sideloading an。apk still surprises people on modern Android"
       },
       {
-        "title": "When Does the init Block Run in Kotlin?",
-        "describe": "In short: An init block runs every time you create an object, as part of the primary constructor. Property initializers and init blocks run from top to bottom, in the order you wrote them. A secondary constructor's own body runs after all of them. Most Kotlin developers know that init runs when an object is created. Fewer know that it runs in the middle of your properties, not after them. Say you write a Profile class. You add a property, then an init block that prints the profile, then a second property below it. The app runs, and the log shows greeting = null for a property of type String...",
+        "title": "One IPTV player, five platforms: what Kotlin Multiplatform shares and what it can't",
+        "describe": "Tuvora is a free, open-source IPTV and media player. You add an M3U playlist, an Xtream Codes login or a Stalker portal, and you get live TV with a programme guide, catch-up, movies and series. It ships on Android phones, Android TV, iPhone and iPad, Apple TV, and desktop (Windows, macOS, Linux). That is five apps. Here is how they share code, and where sharing stops. The split App UI Shared logic Android + iPhone/iPad Compose Multiplatform commonMain (one Kotlin source set, ~1,500 files) Apple TV SwiftUI the same commonMain , compiled for tvOS Desktop Compose Multiplatform a fork of the mo...",
+        "media": [],
+        "origin_url": "https://dev.to/paradox1612/one-iptv-player-five-platforms-what-kotlin-multiplatform-shares-and-what-it-cant-1aca",
+        "published": "2026-12-06T06:44:39+00:00",
+        "source_label": "DEV Community (Android)",
+        "category_id": "android",
+        "category_name": "Android / Kotlin",
+        "ai_summary": "【Android / Kotlin】One IPTV player, five platforms: what Kotlin Multiplatform s（教程）。Tuvora is a free, open-source IPTV and media player。You add an M3U playlist, an Xtream Codes login or a Stalker portal, and you get live TV with a programme guide, catch-up, mov..."
+      },
+      {
+        "title": "How to Avoid Surprise Firebase Bills: Budgets and Usage Checks",
+        "describe": "Most Firebase bills are small. A few are not, and the story is always similar: a bug, a runaway loop or a traffic spike used far more reads, writes or function calls than expected, and nobody noticed until the invoice came. The fix is not to avoid Firebase. It is to watch your usage and set alerts before something goes wrong. This guide gives you a practical routine, and shows how to do each part from your phone with FireAdmin , a free Android app. FireAdmin is an independent app by Smartrix Labs and is not affiliated with Google or Firebase. For exact prices and free allowances, always use...",
+        "media": [],
+        "origin_url": "https://dev.to/selvi_8c5a58ec9c0f1eacac3/how-to-avoid-surprise-firebase-bills-budgets-and-usage-checks-d6a",
+        "published": "2026-12-06T06:05:45+00:00",
+        "source_label": "DEV Community (Android)",
+        "category_id": "android",
+        "category_name": "Android / Kotlin",
+        "ai_summary": "【Android / Kotlin】How to Avoid Surprise Firebase Bills: Budgets and Usage Chec（教程）。Most Firebase bills are small。A few are not, and the story is always similar: a bug, a runaway loop or a traffic spike used far more reads, writes or function calls than expecte..."
+      },
+      {
+        "title": "How to Check Which Apps Use the Most Battery on Android",
+        "describe": "If your phone battery never seems to last the day, the culprit is often a single app quietly draining power in the background. The good news is that Android makes it easy to find out exactly which apps use the most battery on Android — and once you know, fixing the problem is usually straightforward. This guide walks you through finding the worst offenders and what to do about them. Start by opening Settings and heading to the Battery section. The exact path varies slightly by phone maker, but it is usually Settings, then Battery, then Battery usage. There you will see a list of apps ranked...",
+        "media": [],
+        "origin_url": "https://dev.to/lukedwighteditor/how-to-check-which-apps-use-the-most-battery-on-android-bd0",
+        "published": "2026-12-06T05:49:38+00:00",
+        "source_label": "DEV Community (Android)",
+        "category_id": "android",
+        "category_name": "Android / Kotlin",
+        "ai_summary": "【Android / Kotlin】How to Check Which Apps Use the Most Battery on Android（教程）。If your phone battery never seems to last the day, the culprit is often a single app quietly draining power in the background。The good news is that Android makes it easy to find..."
+      },
+      {
+        "title": "Why does your Galaxy's S Pen stop working after a firmware update, and how do you fix it?",
+        "describe": "You pull the S Pen out of your Galaxy after a firmware update and nothing happens. The screen does not switch to note mode, the air actions menu never appears, and the pen feels like a plain stick. Sometimes the pen writes but the button does nothing, or the phone keeps saying the pen is disconnected when it is sitting right in its slot. A firmware update can change the pen drivers, the way the phone detects the pen, and the way the Bluetooth link to the pen works. Each cause has a different fix, so the order you check things in matters. What to check first Start with the simplest test. Tak...",
+        "media": [],
+        "origin_url": "https://dev.to/samfware/why-does-your-galaxys-s-pen-stop-working-after-a-firmware-update-and-how-do-you-fix-it-31fm",
+        "published": "2026-12-06T05:00:15+00:00",
+        "source_label": "DEV Community (Android)",
+        "category_id": "android",
+        "category_name": "Android / Kotlin",
+        "ai_summary": "【Android / Kotlin】Why does your Galaxy's S Pen stop working after a firmware u。You pull the S Pen out of your Galaxy after a firmware update and nothing happens。The screen does not switch to note mode, the air actions menu never appears, and the pen feels ..."
+      },
+      {
+        "title": "7 Things That Break When You Turn an HTML5 Game Into an Android APK",
+        "describe": "You made a canvas game in plain HTML/JS (or exported one from Construct, Phaser, GDevelop or Godot's web export). It runs fine in Chrome. You wrap it in an Android WebView, install the APK and... the sound is gone, the screen is the wrong way round, and progress disappears. Here are the seven problems I see most often while working on an HTML-to-APK tool, and how to fix each one in your own code. 1. Audio is silent until the first tap Android WebView follows the browser autoplay rules. An AudioContext created on load starts suspended . const ctx = new AudioContext ( ) ; window . addEventLis...",
+        "media": [],
+        "origin_url": "https://dev.to/selvi_8c5a58ec9c0f1eacac3/7-things-that-break-when-you-turn-an-html5-game-into-an-android-apk-2i02",
+        "published": "2026-12-06T04:52:53+00:00",
+        "source_label": "DEV Community (Android)",
+        "category_id": "android",
+        "category_name": "Android / Kotlin",
+        "ai_summary": "【Android / Kotlin】7 Things That Break When You Turn an HTML5 Game Into an Andr（教程）。You made a canvas game in plain HTML/JS (or exported one from Construct, Phaser, GDevelop or Godot's web export)。It runs fine in Chrome"
+      },
+      {
+        "title": "How Android Doze Mode Kills 3-Hour Voice Recorders — And How Offline-First Architecture Fixes It",
+        "describe": "Anyone who has tried recording a 2-to-3-hour architecture review, executive boardroom sync, or graduate lecture on Android eventually runs into two brutal realities: Android Doze Mode silently throttles or kills background microphone streams 5–15 minutes after you hit the power button — especially on aggressive OEM skins (HyperOS, OneUI, ColorOS). Cloud-first meeting bots break down in real physical rooms. Guests rarely welcome an external bot joining a confidential discussion, and conference rooms or basement lecture halls routinely suffer from weak Wi-Fi. While building METRA — Meeting Tr...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff7wdfh4r8hx9aenay5fm.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh76kvw1tn987uuz1isd3.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd0dvt2eo53novuiagmlm.jpg"
         ],
-        "origin_url": "https://dev.to/imayankkumar/when-does-the-init-block-run-in-kotlin-4440",
-        "published": "2026-12-05T07:34:26+00:00",
+        "origin_url": "https://dev.to/tuyen_huynh_f3fae8431c549/how-android-doze-mode-kills-3-hour-voice-recorders-and-how-offline-first-architecture-fixes-it-4jkg",
+        "published": "2026-12-06T04:30:00+00:00",
         "source_label": "DEV Community (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】When Does the init Block Run in Kotlin?。In short: An init block runs every time you create an object, as part of the primary constructor。Property initializers and init blocks run from top to bottom, in the order you w..."
+        "ai_summary": "【Android / Kotlin】How Android Doze Mode Kills 3-Hour Voice Recorders — And How（架构）。Anyone who has tried recording a 2-to-3-hour architecture review, executive boardroom sync, or graduate lecture on Android eventually runs into two brutal realities: Android Doz..."
       },
       {
-        "title": "I built BakaBlocker: a rootless, PC-free Android & HyperOS debloater and background firewall",
-        "describe": "I got tired of seeing phones lag, heat up, and drain battery because 260+ hidden firmware parasites and background trackers run 24/7 behind your back. So I built BakaBlocker , a rootless and PC-free Android/HyperOS debloater and background firewall written from scratch in pure Java with 0 third-party libraries and 7,700+ automated test assertions ( GPLv3 ). Why Android Settings and VPN firewalls fall short Mutual Watchdog Loops ( PowerKeeper + Joyose ): On Xiaomi HyperOS, PowerKeeper ( com.miui.powerkeeper ) forces 120 Hz down to 60 Hz, resets background AppOps restrictions on every reboot,...",
+        "title": "SQLite Crashed on Vault Delete: The Foreign Key Cascade Order That Fixed It",
+        "describe": "In relational database engineering, there are few error messages as humbling as this one: android.database.sqlite.SQLiteConstraintException: FOREIGN KEY constraint failed (code 787 SQLITE_CONSTRAINT_FOREIGNKEY) It is SQLite's way of telling you: Your deletion order is broken. During the development of FinLedger's Secret Fund, we implemented a critical privacy feature: 1-Tap Vault Wipe . If a user ever feels that their device is compromised or simply wants to decommission their private emergency vault, they can tap \"Reset & Wipe Vault\" in settings. The application should instantly and perman...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0lx3nwrkat7n29zgojyb.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhn44is9hbw6h5esu9i65.png"
         ],
-        "origin_url": "https://dev.to/slavik/i-built-bakablocker-a-rootless-pc-free-android-hyperos-debloater-and-background-firewall-2kjh",
-        "published": "2026-12-05T06:27:13+00:00",
+        "origin_url": "https://dev.to/devanshu_patil/sqlite-crashed-on-vault-delete-the-foreign-key-cascade-order-that-fixed-it-5bkp",
+        "published": "2026-12-06T04:30:00+00:00",
         "source_label": "DEV Community (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】I built BakaBlocker: a rootless, PC-free Android & HyperOS d。I got tired of seeing phones lag, heat up, and drain battery because 260+ hidden firmware parasites and background trackers run 24/7 behind your back。So I built BakaBlocker , a ..."
+        "ai_summary": "【Android / Kotlin】SQLite Crashed on Vault Delete: The Foreign Key Cascade Orde。In relational database engineering, there are few error messages as humbling as this one: android。SQLiteConstraintException: FOREIGN KEY constraint failed (code 787 SQLITE_CONST..."
       },
       {
-        "title": "I Built an Android Notification History App. The Hardest Part Was Knowing What Not to Claim.",
-        "describe": "Ever cleared an important notification and immediately wished you hadn't? Maybe it contained a delivery update, an address, a reminder, or a message preview you intended to revisit. It was a simple frustration that led me to build Saksi , an Android notification-history app published by Witspan Studios. But the most challenging part of building it wasn't saving notifications. It was learning how much a notification doesn't tell you. Android can show a message, update it, replace it, withdraw it, or remove it entirely. To someone looking at their phone, those events can appear similar. To an...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmxr687f79inu0yl8cl7o.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsgzpstw4mior1531uiqd.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc2epx9nm5jv6484l1grr.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F38a1xru8ca5ydi142vnd.webp"
-        ],
-        "origin_url": "https://dev.to/witspanstudios/i-built-an-android-notification-history-app-the-hardest-part-was-knowing-what-not-to-claim-1mh9",
-        "published": "2026-12-05T06:03:34+00:00",
-        "source_label": "DEV Community (Android)",
-        "category_id": "android",
-        "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】I Built an Android Notification History App. The Hardest Par。Ever cleared an important notification and immediately wished you hadn't。Maybe it contained a delivery update, an address, a reminder, or a message preview you intended to revisit"
-      },
-      {
-        "title": "Android Emulator Running but Not Visible on Windows",
-        "describe": "I recently encountered an issue while setting up my React Native development environment using Android Studio on Windows. The Android Emulator worked perfectly in embedded mode. However, after switching to standalone mode, the emulator was running but its window was not visible on the desktop. I could only see the Android home screen by hovering over the taskbar icon. Environment Windows (build 26300.10075) Android Emulator 37.3.10.0 Pixel 8 Pro — API 36 NVIDIA GeForce RTX 3050 Laptop GPU Windows Hypervisor Platform (WHPX) Launching the emulator through CMD and checking the error logs To in...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1rbzy3djm2dra1fsk9un.png"
-        ],
-        "origin_url": "https://dev.to/proindra/solved-android-emulator-running-but-not-visible-on-windows-43pm",
-        "published": "2026-12-05T05:59:50+00:00",
-        "source_label": "DEV Community (Android)",
-        "category_id": "android",
-        "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】Android Emulator Running but Not Visible on Windows。I recently encountered an issue while setting up my React Native development environment using Android Studio on Windows。The Android Emulator worked perfectly in embedded mode"
-      },
-      {
-        "title": "PhoneBox Hands-On: Turn an Old Android Phone Into a Linux Desk Panel and Cursor Approval Button",
-        "describe": "I installed the Linux agent in 12 seconds, pulled live CPU, RAM and process data from its local API, and wired Cursor's shell hook so an Allow or Deny came back in 0.2 seconds. Every developer I know has an old Android phone in a drawer. Mine has a good screen, a working battery and nothing to do. Meanwhile my second monitor is always half covered by a system monitor, a terminal tail and whatever my coding agent wants me to approve next. PhoneBox wants to fix both problems at once. Its README pitch is one line: \"Turn an old Android phone into a desk panel for your computer.\" The repo was cr...",
+        "title": "The first beta of Android 18",
+        "describe": "Article URL: https://developer.android.com/blog/posts/the-first-beta-of-android-18 Comments URL: https://news.ycombinator.com/item?id=50771959 Points: 6 # Comments: 0",
         "media": [],
-        "origin_url": "https://dev.to/ishank-dev/phonebox-hands-on-turn-an-old-android-phone-into-a-linux-desk-panel-and-cursor-approval-button-4bm1",
-        "published": "2026-12-05T05:55:34+00:00",
-        "source_label": "DEV Community (Android)",
+        "origin_url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+        "published": "2026-12-05T10:00:52+00:00",
+        "source_label": "Hacker News (Android)",
         "category_id": "android",
         "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】PhoneBox Hands-On: Turn an Old Android Phone Into a Linux De。I installed the Linux agent in 12 seconds, pulled live CPU, RAM and process data from its local API, and wired Cursor's shell hook so an Allow or Deny came back in 0。Every devel..."
-      },
-      {
-        "title": "What Building a 12,000-Channel Live TV App Taught Us About Stream Health Checks",
-        "describe": "A live TV directory looks simple: collect stream URLs, sort by country, add a player, ship it. Our first version did roughly that. A week of real usage taught us where the product lives — not in the list, but in what happens when a stream stops behaving. I help run TV Garden Live , a free Android app that lists 12,000+ free-to-air channels from 220+ countries. We do not host any of those channels. Broadcasters publish public streams, and our job is to keep a directory of 12,605 stream addresses across 224 countries honest enough that tapping a channel usually just works. This post is about ...",
-        "media": [],
-        "origin_url": "https://dev.to/jackwelt/what-building-a-12000-channel-live-tv-app-taught-us-about-stream-health-checks-5f46",
-        "published": "2026-12-05T05:53:09+00:00",
-        "source_label": "DEV Community (Android)",
-        "category_id": "android",
-        "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】What Building a 12,000-Channel Live TV App Taught Us About S。A live TV directory looks simple: collect stream URLs, sort by country, add a player, ship it。Our first version did roughly that"
+        "ai_summary": "【Android / Kotlin】The first beta of Android 18。Article URL: https://developer。com/blog/posts/the-first-beta-of-android-18 Comments URL: https://news"
       },
       {
         "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "describe": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 505 # Comments: 172",
+        "describe": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 593 # Comments: 202",
         "media": [],
         "origin_url": "https://cleanyour.tv",
         "published": "2026-12-04T15:44:29+00:00",
@@ -409,452 +431,443 @@
         "category_id": "android",
         "category_name": "Android / Kotlin",
         "ai_summary": "【Android / Kotlin】CleanYourTV: Remove Ads and Bloat from Android TV and Google。Article URL: https://cleanyour。tv Comments URL: https://news"
-      },
-      {
-        "title": "The first beta of Android 18",
-        "describe": "Today we're releasing the first beta of Android 18, continuing our work to build a platform that prioritizes privacy, security, and refined performance. This build kicks off our biweekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program.",
-        "media": [],
-        "origin_url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
-        "published": "2026-12-04T00:00:00+00:00",
-        "source_label": "Android Developers Blog",
-        "category_id": "android",
-        "category_name": "Android / Kotlin",
-        "ai_summary": "【Android / Kotlin】The first beta of Android 18（开源/性能）。Today we're releasing the first beta of Android 18, continuing our work to build a platform that prioritizes privacy, security, and refined performance。This build kicks off our ..."
       }
     ],
     "frontend": [
       {
-        "title": "TypeScript Email Fixtures Need a Lease",
-        "describe": "Email verification tests often start with a harmless shortcut: create a mailbox, run the flow, and leave cleanup for later. After a few parallel CI jobs, that shortcut turns into stale messages, reused recipients, and failures that are hard to reproduce. A better model is to treat every test mailbox like leased data. A test gets a disposable address for a limited period, uses it for one run, records what happened, and releases it whether the assertion passes or fails. This small contract fits nicely in a TypeScript codebase and keeps React tests from knowing too much about mailbox infrastru...",
+        "title": "Craft CMS 6 Beta for Plugin Developers: Four Control Panel Changes in beta.3",
+        "describe": "My plugin passed its tests on Craft 6 beta.3. Then I clicked around, and some of its buttons did nothing. Craft 6.0.0-beta.3 came out on 2 December. For site builders it's mostly faster indexes and a new footer in the control panel. For plugin developers it also brings a few changes to Craft's own web components, the <craft-button> , <craft-button-group> and friends that plugin UIs are now built from. None of them throws an error. The console stays clean, PHPStan has nothing to say, and the tests pass. You only notice when you use the plugin. Here are the four I ran into while updating Comp...",
         "media": [],
-        "origin_url": "https://dev.to/ryanlee91/typescript-email-fixtures-need-a-lease-2kbc",
-        "published": "2026-12-05T08:23:50+00:00",
-        "source_label": "DEV Community (React)",
-        "category_id": "frontend",
-        "category_name": "前端开发",
-        "ai_summary": "【前端开发】TypeScript Email Fixtures Need a Lease（开源）。Email verification tests often start with a harmless shortcut: create a mailbox, run the flow, and leave cleanup for later。After a few parallel CI jobs, that shortcut turns into..."
-      },
-      {
-        "title": "I built a free printable price-list maker for barbers, salons and cafés (no signup, data stays in your browser)",
-        "describe": "Prices are the first thing customers look for. For a lot of barbers, salons, cafés and repair shops, they still live on a faded sheet of paper taped inside the window — and the \"menu maker\" tools that fix that mostly want a subscription. So today's build is Price List Maker : a free, browser-only tool that turns your services into a clean A4 price list you can print, plus a phone-friendly link you can share. Try it: https://virabuilds.github.io/price-list-maker/ Code (MIT): https://github.com/ViraBuilds/price-list-maker How it works Start from the barber or café sample (loaded ready-made so...",
-        "media": [],
-        "origin_url": "https://dev.to/virabuilds/i-built-a-free-printable-price-list-maker-for-barbers-salons-and-cafes-no-signup-data-stays-in-4l9p",
-        "published": "2026-12-05T08:17:50+00:00",
+        "origin_url": "https://dev.to/bohdan_feniuk/craft-cms-6-beta-for-plugin-developers-four-control-panel-changes-in-beta3-i56",
+        "published": "2026-12-06T08:15:39+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】I built a free printable price-list maker for barbers, salon（开源）。Prices are the first thing customers look for。For a lot of barbers, salons, cafés and repair shops, they still live on a faded sheet of paper taped inside the window — and the \"..."
+        "ai_summary": "【前端开发】Craft CMS 6 Beta for Plugin Developers: Four Control Panel C。My plugin passed its tests on Craft 6 beta。Then I clicked around, and some of its buttons did nothing"
       },
       {
-        "title": "Client-side image processing with Canvas: resize, compress and blur without a server",
-        "describe": "Client-side image processing with Canvas: resize, compress and blur without a server",
+        "title": "Building a Paywall-Free GTA 6 100% Companion: All 16 Safe Codes, 100 Vehicles & Daily Browser Games",
+        "describe": "When Grand Theft Auto VI launched, most interactive game maps locked completion tracking behind a 50-pin or 100-pin paywall—forcing console players using their phones as a second screen to either pay or register accounts just to check off collectibles. To build a faster, zero-login alternative, I created GTA 6 Streets — a static-first, edge-delivered interactive map and completion companion for the State of Leonida and Vice City across 6 languages (EN/ES/PT/FR/DE/JA), with offline PWA support and localStorage JSON backup across 4 save profiles. Here is a quick tour of the 4 core tools now l...",
         "media": [],
-        "origin_url": "https://dev.to/sesfgaw12re/client-side-image-processing-with-canvas-resize-compress-and-blur-without-a-server-imb",
-        "published": "2026-12-05T08:16:24+00:00",
+        "origin_url": "https://dev.to/muxin4/building-a-paywall-free-gta-6-100-companion-all-16-safe-codes-100-vehicles-daily-browser-games-3bpo",
+        "published": "2026-12-06T08:10:18+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】Client-side image processing with Canvas: resize, compress a。Client-side image processing with Canvas: resize, compress and blur without a server"
+        "ai_summary": "【前端开发】Building a Paywall-Free GTA 6 100% Companion: All 16 Safe Co。When Grand Theft Auto VI launched, most interactive game maps locked completion tracking behind a 50-pin or 100-pin paywall—forcing console players using their phones as a secon..."
       },
       {
-        "title": "A near-white sweater on a near-white backdrop did not confuse the segmentation models",
-        "describe": "A near-white sweater against a near-white backdrop sounds like the case where a segmentation model gives up. A natural guess is that the two colours blur together and the model cannot tell cloth from wall. In this test that guess did not hold. At the lowest contrast, three browser-side models and two open-source ones all kept over 99.6% of the sweater. What removed the sweater was two steps that look only at colour. The test image is synthetic, so the claim stays small. It takes the outline of a CC0 portrait, \"Always smile\" by michael m_minimal on Wikimedia Commons, paints the background RG...",
+        "title": "Some PDF images have no object number: they sit between BI, ID and EI",
+        "describe": "The tidy picture of a PDF is that each image is an object with a number and the page just points at it. A second kind has no number at all: the picture is written straight into the page's content stream, between three keywords: BI, ID and EI. The trap shows up when a script lists 1 image on a test page that has 3. Below is one real content stream, line by line. All numbers come from one Apple-silicon Mac, each method run once, on four small PDFs written by hand (T1 to T4); the photo in them is a crop of Bonnie Moreland's Lake Mountain Landscape, Wikimedia Commons, CC0. Two ways to store one...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdxcehmr3g4tuf88i0797.png"
-        ],
-        "origin_url": "https://dev.to/token111/a-near-white-sweater-on-a-near-white-backdrop-did-not-confuse-the-segmentation-models-2fc3",
-        "published": "2026-12-05T08:08:36+00:00",
-        "source_label": "DEV Community (JavaScript)",
-        "category_id": "frontend",
-        "category_name": "前端开发",
-        "ai_summary": "【前端开发】A near-white sweater on a near-white backdrop did not confus。A near-white sweater against a near-white backdrop sounds like the case where a segmentation model gives up。A natural guess is that the two colours blur together and the model c..."
-      },
-      {
-        "title": "Three Ways to Design Zero-Signup Holiday Web Apps That Friends Actually Come Back To",
-        "describe": "Seasonal web apps are a great UX laboratory because nobody wants to create an account just to leave a quick holiday message for a friend. If a link opened inside Instagram, WhatsApp, or LINE takes more than a couple seconds—or throws a signup wall—90% of visitors bounce immediately. Over the past few weeks I experimented with three different lightweight social Christmas tree concepts to see which loop makes friends genuinely smile and share back: 1. Sealed-Until-Dec-25 Anticipation (Text & Voice Wishes) Instead of showing every message instantly like a regular guestbook, locking notes and o...",
-        "media": [],
-        "origin_url": "https://dev.to/paidaxing/three-ways-to-design-zero-signup-holiday-web-apps-that-friends-actually-come-back-to-4hme",
-        "published": "2026-12-05T08:07:01+00:00",
-        "source_label": "DEV Community (JavaScript)",
-        "category_id": "frontend",
-        "category_name": "前端开发",
-        "ai_summary": "【前端开发】Three Ways to Design Zero-Signup Holiday Web Apps That Frien。Seasonal web apps are a great UX laboratory because nobody wants to create an account just to leave a quick holiday message for a friend。If a link opened inside Instagram, Whats..."
-      },
-      {
-        "title": "Measure the edge contrast before you matte or defringe a pale sweater",
-        "describe": "If a batch job cuts people out of photos and then runs a defringe step, one number is worth computing first: how far the outline of the clothing sits from the backdrop. On one synthetic pale-sweater sample, that number split five test images into two groups. With the median colour gap between a 3–8 px inner ring and a 3–8 px outer ring at 7.6 or 10.6, switching defringe on turned 92.55% and 73.71% of the sweater transparent. At 15.4 and above the sweater interior survived and only the outline moved. The sample and the runs The sample is synthetic, not a real photo. The silhouette is borrowe...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv6cydv4t9yofkf7o9e2d.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83mrkojfqf2usl2dordg.png",
           "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/..."
         ],
-        "origin_url": "https://dev.to/shu_jing_915fa287b22539ad/measure-the-edge-contrast-before-you-matte-or-defringe-a-pale-sweater-2ic8",
-        "published": "2026-12-05T08:06:59+00:00",
+        "origin_url": "https://dev.to/token111/some-pdf-images-have-no-object-number-they-sit-between-bi-id-and-ei-2djb",
+        "published": "2026-12-06T08:08:52+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】Measure the edge contrast before you matte or defringe a pal。If a batch job cuts people out of photos and then runs a defringe step, one number is worth computing first: how far the outline of the clothing sits from the backdrop。On one sy..."
+        "ai_summary": "【前端开发】Some PDF images have no object number: they sit between BI, 。The tidy picture of a PDF is that each image is an object with a number and the page just points at it。A second kind has no number at all: the picture is written straight into t..."
       },
       {
-        "title": "The defringe step, not the model, made a pale sweater vanish",
-        "describe": "A pale sweater on a pale backdrop looked like the case where a matting model would give up. In this test the models did not. The post-process called \"remove background fringe\" (defringe) did the damage: with it on, 92% of the sweater went fully transparent at the lowest contrast, and 73% at the next level. The sample is one synthetic image, not a real photo. Its silhouette comes from a CC0 portrait (\"Always smile\" by michael m_minimal), the backdrop is flat RGB(245,245,245), and only the sweater's lightness was moved. That puts the sweater at ΔE76 of about 2 / 5 / 10 / 20 / 40 from the back...",
+        "title": "Counting inline PDF images by xref == 0 found 52 files; pdfimages found 0",
+        "describe": "If you size an image-extraction job by counting inline images, the way you count matters more than you would expect. On about 887 PDFs from one work Mac, counting images whose xref is 0 in PyMuPDF reported 52 files with 1,691 inline images. pdfimages -list reported 0 files with inline images on the same set. Every spot check that could be traced pointed at the first number being wrong. All numbers come from one Apple-silicon Mac, one pass per counting method. The census ran over PDFs already on that machine (everyday documents, downloads and test samples, first 150 pages of each); only coun...",
         "media": [
           "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/..."
         ],
-        "origin_url": "https://dev.to/yue_shu_c621a4a637f22396f/the-defringe-step-not-the-model-made-a-pale-sweater-vanish-30m0",
-        "published": "2026-12-05T08:05:15+00:00",
+        "origin_url": "https://dev.to/shu_jing_915fa287b22539ad/counting-inline-pdf-images-by-xref-0-found-52-files-pdfimages-found-0-1ghp",
+        "published": "2026-12-06T08:07:05+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】The defringe step, not the model, made a pale sweater vanish。A pale sweater on a pale backdrop looked like the case where a matting model would give up。In this test the models did not"
+        "ai_summary": "【前端开发】Counting inline PDF images by xref == 0 found 52 files; pdfi。If you size an image-extraction job by counting inline images, the way you count matters more than you would expect。On about 887 PDFs from one work Mac, counting images whose xr..."
       },
       {
-        "title": "rembg next to three in-browser models on a pale sweater: the differences sit within 8 px of the outline",
-        "describe": "A pale sweater in front of a pale backdrop is a fair stress test for a cutout model, and the sweater pixels are the obvious thing to count. In this run they did not separate the five models at all. What did separate them was a thin band along the outline, and that band is what the rest of this post looks at: two open-source rembg models, u2net and the human-segmentation variant, next to three in-browser tiers (quick, professional, ultimate). The test image and the scope The image is synthetic. It starts from \"Always smile\" by michael m_minimal, a CC0 photo on Wikimedia Commons, and it is no...",
+        "title": "Pretext: Faster Web Text Without DOM Reflow",
+        "describe": "Why Measuring Text in a Browser Is Surprisingly Painful Every time you want to know how tall a paragraph of text will be, the browser has to do something called a layout reflow . It stops what it's doing, walks through the entire document tree, recalculates positions, figures out line breaks, measures fonts, and then hands you a number. On a small page with a handful of elements, this is fine. You'd never notice. But imagine building something more demanding: a virtualized list of ten thousand items, an AI chat interface where new text streams in every 50ms, or a masonry grid that repositio...",
+        "media": [],
+        "origin_url": "https://dev.to/bhavik168/pretext-faster-web-text-without-dom-reflow-5a1m",
+        "published": "2026-12-06T08:06:20+00:00",
+        "source_label": "DEV Community (JavaScript)",
+        "category_id": "frontend",
+        "category_name": "前端开发",
+        "ai_summary": "【前端开发】Pretext: Faster Web Text Without DOM Reflow。Why Measuring Text in a Browser Is Surprisingly Painful Every time you want to know how tall a paragraph of text will be, the browser has to do something called a layout reflow。..."
+      },
+      {
+        "title": "Build Fault-Tolerant Lead Capture Bots in Node.js Using grammY and Auto-Retry Plugins",
+        "describe": "Building a basic Telegram bot that echoes text back to a user is straightforward. However, deploying a production lead generation bot that prompts users for multi-step information—such as a service booking request, business contact details, or project scope—exposes your server to subtle operational bugs. In a active bot, two major failures regularly occur: conversational state drops when users tap out of sequence, and process crashes caused by unhandled Telegram HTTP 429 Too Many Requests status codes during high-traffic bursts. If your Node.js application relies on simple global variables ...",
+        "media": [],
+        "origin_url": "https://dev.to/serhii_a9c08345ac360cf5c8/build-fault-tolerant-lead-capture-bots-in-nodejs-using-grammy-and-auto-retry-plugins-4i9",
+        "published": "2026-12-06T08:05:49+00:00",
+        "source_label": "DEV Community (JavaScript)",
+        "category_id": "frontend",
+        "category_name": "前端开发",
+        "ai_summary": "【前端开发】Build Fault-Tolerant Lead Capture Bots in Node.js Using gram。Building a basic Telegram bot that echoes text back to a user is straightforward。However, deploying a production lead generation bot that prompts users for multi-step informatio..."
+      },
+      {
+        "title": "PyMuPDF get_images() skips inline images, two other calls find them",
+        "describe": "If you use PyMuPDF to list the images on a PDF page, the call you pick decides whether inline images show up at all. On a small hand-written test PDF with one regular image and two inline ones, get_images() returned 1 entry, while get_image_info(xrefs=True) and get_text('dict') both returned 3 (measured). One more catch: the inline JPEG that get_text('dict') hands back is 901 bytes, and the original in the file is 903 (measured). Everything below says which parts were measured, which are inference, and which were not tested. Two ways a PDF stores an image A regular image is an XObject. It h...",
+        "media": [],
+        "origin_url": "https://dev.to/yue_shu_c621a4a637f22396f/pymupdf-getimages-skips-inline-images-two-other-calls-find-them-3nel",
+        "published": "2026-12-06T08:05:17+00:00",
+        "source_label": "DEV Community (JavaScript)",
+        "category_id": "frontend",
+        "category_name": "前端开发",
+        "ai_summary": "【前端开发】PyMuPDF get_images() skips inline images, two other calls fi。If you use PyMuPDF to list the images on a PDF page, the call you pick decides whether inline images show up at all。On a small hand-written test PDF with one regular image and t..."
+      },
+      {
+        "title": "Lockfile Explorer: Understand What's Inside Your node_modules",
+        "describe": "I built this tool to help developers understand their node_modules dependency tree. Lockfile Explorer is an open-source tool built with React 18 that helps developers answer questions like: Why is my node_modules folder so large? Where does this package come from? Why is this package included in my project? How much disk space does this package take up? Why are there multiple versions of the same package? What changed in my dependencies after an upgrade? What makes it different? The key difference is that Lockfile Explorer is distributed as a single HTML file (~526 KB). No installation requ...",
+        "media": [],
+        "origin_url": "https://dev.to/nhavo/lockfile-explorer-understand-whats-inside-your-nodemodules-42hp",
+        "published": "2026-12-06T08:04:07+00:00",
+        "source_label": "DEV Community (JavaScript)",
+        "category_id": "frontend",
+        "category_name": "前端开发",
+        "ai_summary": "【前端开发】Lockfile Explorer: Understand What's Inside Your node_module。I built this tool to help developers understand their node_modules dependency tree。Lockfile Explorer is an open-source tool built with React 18 that helps developers answer ques..."
+      },
+      {
+        "title": "Drop one key from a PDF inline-image parser and it swallows the next line of text",
+        "describe": "If you write your own parser for PDF inline images, the table that expands /W, /H, /CS and /F is not optional. In this run, deleting one entry, F to Filter, was enough to make a 20-line parser read to the end of the content stream and treat the closing EI, a Q operator and the next line of text as pixel data. The samples are T1 to T4, four tiny hand-written PDFs made for this experiment. The only photo sits in T1: a crop of \"Lake Mountain Landscape\" by Bonnie Moreland, from Wikimedia Commons (CC0). No other third-party material is used. Everything ran on a single Apple-silicon Mac, one pass...",
         "media": [
           "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/..."
         ],
-        "origin_url": "https://dev.to/iterandum/rembg-next-to-three-in-browser-models-on-a-pale-sweater-the-differences-sit-within-8-px-of-the-1hbn",
-        "published": "2026-12-05T08:03:40+00:00",
+        "origin_url": "https://dev.to/iterandum/drop-one-key-from-a-pdf-inline-image-parser-and-it-swallows-the-next-line-of-text-298o",
+        "published": "2026-12-06T08:03:46+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】rembg next to three in-browser models on a pale sweater: the。A pale sweater in front of a pale backdrop is a fair stress test for a cutout model, and the sweater pixels are the obvious thing to count。In this run they did not separate the ..."
+        "ai_summary": "【前端开发】Drop one key from a PDF inline-image parser and it swallows 。If you write your own parser for PDF inline images, the table that expands /W, /H, /CS and /F is not optional。In this run, deleting one entry, F to Filter, was enough to make a ..."
       },
       {
-        "title": "Prevent Race Conditions and Desktop WebView Glitches in Next.js Telegram Mini App Shops",
-        "describe": "Building an e-commerce shop inside a Telegram Mini App using Next.js App Router presents distinct architectural challenges that traditional web applications never encounter. Combining React's declarative state model with Telegram's imperative webview SDK often introduces silent runtime failures. Hydration mismatches break cold starts, stale closures in React hooks cause native UI controls to submit empty carts, and missing server-side cryptographic validation exposes order endpoints to price spoofing. Furthermore, Telegram's embedded webview environment behaves inconsistently across operati...",
-        "media": [],
-        "origin_url": "https://dev.to/serhii_a9c08345ac360cf5c8/prevent-race-conditions-and-desktop-webview-glitches-in-nextjs-telegram-mini-app-shops-fc2",
-        "published": "2026-12-05T08:02:22+00:00",
-        "source_label": "DEV Community (React)",
-        "category_id": "frontend",
-        "category_name": "前端开发",
-        "ai_summary": "【前端开发】Prevent Race Conditions and Desktop WebView Glitches in Next。Building an e-commerce shop inside a Telegram Mini App using Next。js App Router presents distinct architectural challenges that traditional web applications never encounter"
-      },
-      {
-        "title": "On a white shirt against a light wall, cutouts fail by deleting",
-        "describe": "When a light sweater sits in front of a pale grey wall, a cutout can go wrong in two ways: it can leave wall behind, or it can delete sweater. On the sample below only the second one happened. Every method and every contrast level left 0.00–0.06% of the real background in place, and the differences were all in how much of the sweater disappeared and where. There were three different kinds of deletion, and they differ by orders of magnitude. What was tested One synthetic image set, one Apple-silicon Mac, each method run once. The silhouette comes from \"Always smile\" by michael m_minimal on W...",
+        "title": "npm Supply Chain Attacks 2025-2026: The List and What to Do",
+        "describe": "npm Supply Chain Attacks 2025-2026: The List and What to Do",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7a6iqcfv3ortczyayysm.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/..."
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo13cx8x8mcuayolpw8za.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi4lgoyt7q9shn5zyjeb2.jpg"
         ],
-        "origin_url": "https://dev.to/pm_cheng_3f36acecfb9c59f5/on-a-white-shirt-against-a-light-wall-cutouts-fail-by-deleting-4c3l",
-        "published": "2026-12-05T08:01:56+00:00",
+        "origin_url": "https://dev.to/bhavik168/npm-supply-chain-attacks-2025-2026-the-list-and-what-to-do-3a8k",
+        "published": "2026-12-06T08:02:36+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】On a white shirt against a light wall, cutouts fail by delet。When a light sweater sits in front of a pale grey wall, a cutout can go wrong in two ways: it can leave wall behind, or it can delete sweater。On the sample below only the second..."
+        "ai_summary": "【前端开发】npm Supply Chain Attacks 2025-2026: The List and What to Do。npm Supply Chain Attacks 2025-2026: The List and What to Do"
       },
       {
-        "title": "How I Built a Free Brat Generator in the Browser",
-        "describe": "Charli XCX's Brat album cover broke every rule of album art: a flat lime-green square, one lowercase word, nothing else — and it became one of the most recognised designs of the decade. I kept seeing people recreate it in Photoshop or hunt for templates, so I built a small free tool that does it in the browser in seconds: Brat Generator Lab ( https://bratgeneratorlab.com/ ). Type any text and you get the Brat look instantly — the signature brat green (#8ACE00), condensed lowercase type, on a clean square. Pick a size: 1080x1080 for Instagram posts, 1080x1920 for stories, 3000x3000 for print...",
+        "title": "Decide what “extract” means before you pick a PDF image library",
+        "describe": "\"Extract the images from this PDF\" sounds like one task. It can mean at least four different tasks, and the libraries answer different ones. This note walks through one small test file where that difference shows up as a concrete number: 903 bytes against 901. Scope of the test The observations come from a single Apple-silicon Mac with each method run once. The inputs are two kinds of file. T1 to T4 are four hand-written PDFs; their single photo is a crop taken from the CC0 file \"Lake Mountain Landscape\" (Bonnie Moreland, Wikimedia Commons); the rest is synthetic. The fifth input is a self-...",
         "media": [],
-        "origin_url": "https://dev.to/bratgeneratorlab/how-i-built-a-free-brat-generator-in-the-browser-2344",
-        "published": "2026-12-05T07:56:09+00:00",
+        "origin_url": "https://dev.to/pm_cheng_3f36acecfb9c59f5/decide-what-extract-means-before-you-pick-a-pdf-image-library-phd",
+        "published": "2026-12-06T08:02:01+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】How I Built a Free Brat Generator in the Browser。Charli XCX's Brat album cover broke every rule of album art: a flat lime-green square, one lowercase word, nothing else — and it became one of the most recognised designs of the..."
+        "ai_summary": "【前端开发】Decide what “extract” means before you pick a PDF image libr。\"Extract the images from this PDF\" sounds like one task。It can mean at least four different tasks, and the libraries answer different ones"
       },
       {
-        "title": "quite a lotta happenings as of late",
-        "describe": "it's almost 3am. and i'm sitting here at keyboard after quite a day, err, week in fact. javascript, from scratch between yesterday and today, i completed the first two Theory lessons for freeCodeCamp Javascript V9 Certification Curriculum after about a week ago i completely wiped my entire progress on an impulse decision, because i just honestly felt soooo very fucking lost and felt i still wasn't grasping the basic fundamentals. so i didn't want to proceed in that thick of a fog. the job hunt since November 25, i have applied to THIRTY-FIVE job listings, and for the most part have not hear...",
+        "title": "I built a free in-browser studio for 20 animated bento widgets",
+        "describe": "I wanted animated bento widgets I could drop into a landing page or a deck without a motion-tool subscription or an animation library. So I built Motion Widgets Studio, a free tool that runs in the browser on philon.site . You get a grid of 20 live widgets. Click one to change the copy, then copy React + Tailwind or a standalone HTML/CSS file, or export a GIF, WebM/MP4 video, or SVG. There is no account to create. The studio processes everything in your browser with client-side APIs — frames are rendered locally, and nothing is uploaded to a remote server. I build free web tools on philon.s...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feux1nt07fj8nvkcpko28.jpg"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F934alupcxpvknq0f005q.gif",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0j0qfcu008kd3wh3lobc.gif",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fylggdkhsoahnk64l2ruo.gif",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs54q3gelyyldbwmchtzy.gif"
         ],
-        "origin_url": "https://dev.to/guerz-dev/quite-a-lotta-happenings-as-of-late-5852",
-        "published": "2026-12-05T07:49:54+00:00",
+        "origin_url": "https://dev.to/phil_on_97369852524ee7898/i-built-a-free-in-browser-studio-for-20-animated-bento-widgets-3oj",
+        "published": "2026-12-06T07:57:11+00:00",
         "source_label": "DEV Community (JavaScript)",
         "category_id": "frontend",
         "category_name": "前端开发",
-        "ai_summary": "【前端开发】quite a lotta happenings as of late。it's almost 3am。and i'm sitting here at keyboard after quite a day, err, week in fact"
+        "ai_summary": "【前端开发】I built a free in-browser studio for 20 animated bento widge。I wanted animated bento widgets I could drop into a landing page or a deck without a motion-tool subscription or an animation library。So I built Motion Widgets Studio, a free to..."
       }
     ],
     "backend": [
       {
-        "title": "Kubernetes Ingress vs Egress: A Practical NetworkPolicy Guide",
-        "describe": "Kubernetes Ingress vs Egress: A Practical NetworkPolicy Guide You deploy an application to Kubernetes, configure HTTPS and create a route through your Gateway. External users can reach the application. Everything looks good. But what prevents that application from connecting directly to an unrelated database or external server? That's a different networking problem, and it requires a different control. Understanding traffic direction Ingress is traffic entering a workload. Egress is traffic initiated by that workload toward another destination. Consider: Frontend → API → Database The fronte...",
-        "media": [],
-        "origin_url": "https://dev.to/naveedkumbhar/kubernetes-ingress-vs-egress-a-practical-networkpolicy-guide-249e",
-        "published": "2026-12-05T08:29:14+00:00",
-        "source_label": "DEV Community (DevOps)",
-        "category_id": "backend",
-        "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Kubernetes Ingress vs Egress: A Practical NetworkPolicy Guid（教程）。Kubernetes Ingress vs Egress: A Practical NetworkPolicy Guide You deploy an application to Kubernetes, configure HTTPS and create a route through your Gateway。External users can..."
-      },
-      {
-        "title": "Project 8: Connecting AWS CLI to AWS Management Console",
-        "describe": "Part 8 of 12 — 12 Hands-On AWS Projects Introduction So far, we have done everything by clicking in the AWS Management Console. That is great for learning, but real engineers also work from the terminal. Today we will connect the AWS Command Line Interface — the AWS CLI — to your AWS account. Once it is set up, you can list buckets, launch instances and check your account with one-line commands, and everything you do in the terminal shows up in the console too. If you can use both the console and the CLI, you can work the way professional cloud engineers work. What you will build The AWS CL...",
+        "title": "503s During a Sale: How I Would Find the Cause With GCP Monitoring",
+        "describe": "Metrics tell you something is wrong, traces tell you where, logs tell you why A 5xx alert during a sale, investigated in order: metrics, then traces, then logs. Imagine a sale has just started on a shopping app. Two minutes in, the on-call phone buzzes: \"5xx rate above 5% for 5 minutes on checkout.\" Customers are seeing 503 \"try again\" pages. The worst move at this point is to open the logs and scroll. Here is the order I would follow instead. The problem Without monitoring set up beforehand, a sale-day incident looks like this: users complain on social media first, someone scrolls through ...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1zjjy2rugcgb17ajcuiv.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6so087udr3qyh5u9a415.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F53ke7ds53b254t9xf5ze.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffy80s5x8vofdfzbfaxld.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2s62qak19rh9tnzkxm6f.png",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ui5n26gzsck4xyzg9w3.png"
         ],
-        "origin_url": "https://dev.to/cloudmessagenger/project-8-connecting-aws-cli-to-aws-management-console-o7o",
-        "published": "2026-12-05T08:24:56+00:00",
+        "origin_url": "https://dev.to/vishwa_7743ae1b748200b774/503s-during-a-sale-how-i-would-find-the-cause-with-gcp-monitoring-567o",
+        "published": "2026-12-06T08:18:06+00:00",
         "source_label": "DEV Community (DevOps)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Project 8: Connecting AWS CLI to AWS Management Console。Part 8 of 12 — 12 Hands-On AWS Projects Introduction So far, we have done everything by clicking in the AWS Management Console。That is great for learning, but real engineers als..."
+        "ai_summary": "【后端 / 架构】503s During a Sale: How I Would Find the Cause With GCP Moni。Metrics tell you something is wrong, traces tell you where, logs tell you why A 5xx alert during a sale, investigated in order: metrics, then traces, then logs。Imagine a sale ha..."
       },
       {
-        "title": "Project 7: Create Load Balancer (Netflix, JioHotstar, Prime Pages)",
-        "describe": "Part 7 of 12 — 12 Hands-On AWS Projects Introduction So far, each project ran on one server. But what happens when one server is not enough — or when it fails? Today we will build real high availability. We will launch three EC2 instances, each serving a different page — Netflix, JioHotstar and Prime Video — and place an Application Load Balancer in front of them. The load balancer will share incoming traffic across all three servers and send visitors to a healthy one automatically. This is how real streaming and shopping websites stay online when traffic spikes. What you will build Three E...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbv007qn6enyixdsdxf6c.png"
-        ],
-        "origin_url": "https://dev.to/cloudmessagenger/project-7-create-load-balancer-netflix-jiohotstar-prime-pages-1n50",
-        "published": "2026-12-05T08:21:00+00:00",
-        "source_label": "DEV Community (DevOps)",
-        "category_id": "backend",
-        "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Project 7: Create Load Balancer (Netflix, JioHotstar, Prime 。Part 7 of 12 — 12 Hands-On AWS Projects Introduction So far, each project ran on one server。But what happens when one server is not enough — or when it fails"
-      },
-      {
-        "title": "Project 6: Nginx on Docker – Netflix Landing Page",
-        "describe": "Part 6 of 12 — 12 Hands-On AWS Projects Introduction In Project 5, we hosted the Netflix landing page on GitHub Pages. That was free and simple, but the page only lives where GitHub hosts it. Today we will package the same page into a Docker container with Nginx, so it can run anywhere — your laptop, an EC2 instance, or any cloud. We will build the image, push it to DockerHub, then pull it back and run it with a single command. This is the heart of modern deployment: build once, run anywhere. What you will build A Dockerfile that packs Nginx and the Netflix UI into one image A Docker image ...",
-        "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuwr6derfpc4z76vrfftr.png"
-        ],
-        "origin_url": "https://dev.to/cloudmessagenger/project-6-nginx-on-docker-netflix-landing-page-5244",
-        "published": "2026-12-05T08:17:28+00:00",
-        "source_label": "DEV Community (DevOps)",
-        "category_id": "backend",
-        "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Project 6: Nginx on Docker – Netflix Landing Page（开源）。Part 6 of 12 — 12 Hands-On AWS Projects Introduction In Project 5, we hosted the Netflix landing page on GitHub Pages。That was free and simple, but the page only lives where Git..."
-      },
-      {
-        "title": "Complete Docker Runbook 2027: Practical Commands for Production Engineers",
-        "describe": "Complete Docker Runbook 2027: Practical Commands for Production Engineers",
+        "title": "Can I back up my Instagram posts, Stories, and Highlights before they disappear?",
+        "describe": "If I closed Instagram and turned off Wi-Fi, could I still play yesterday’s Story and tell which Highlight I’d saved it to? That question gave me a simple test for my backup. I wanted the photo or video on disk, the caption and date beside it, and enough information to put a Highlight back in order. A folder full of JSON responses would get me part of the way there. The test was whether I could open the actual files. Start with one profile lookup I used HikerAPI, a REST API for publicly accessible Instagram content. My experiment covers what’s visible on my own public profile. It can’t reach...",
         "media": [],
-        "origin_url": "https://dev.to/naveedkumbhar/complete-docker-runbook-2027-practical-commands-for-production-engineers-35d9",
-        "published": "2026-12-05T08:13:31+00:00",
-        "source_label": "DEV Community (DevOps)",
-        "category_id": "backend",
-        "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Complete Docker Runbook 2027: Practical Commands for Product。Complete Docker Runbook 2027: Practical Commands for Production Engineers"
-      },
-      {
-        "title": "Structuring a NestJS CRM: Modules, Roles and Record-Level Permissions",
-        "describe": "Most CRM projects we take on start the same way: \"We need customers, deals, orders… and sales staff should only see their own customers.\" That last sentence is where things get messy. After building several custom CRMs for SMEs with NestJS + PostgreSQL, we've settled on a structure that keeps permissions out of the controllers and makes \"who can see what\" easy to change later. Here's the setup. What we'll cover: A module layout that scales past 10 modules Roles vs permissions (and why we store permissions, not roles, in checks) A @RequirePermissions() decorator + guard Record-level scoping:...",
-        "media": [],
-        "origin_url": "https://dev.to/tanphatdigital/structuring-a-nestjs-crm-modules-roles-and-record-level-permissions-2i22",
-        "published": "2026-12-05T08:13:17+00:00",
+        "origin_url": "https://dev.to/mament/can-i-back-up-my-instagram-posts-stories-and-highlights-before-they-disappear-47kl",
+        "published": "2026-12-06T08:13:51+00:00",
         "source_label": "DEV Community (Backend)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Structuring a NestJS CRM: Modules, Roles and Record-Level Pe（架构）。Most CRM projects we take on start the same way: \"We need customers, deals, orders… and sales staff should only see their own customers。\" That last sentence is where things get ..."
+        "ai_summary": "【后端 / 架构】Can I back up my Instagram posts, Stories, and Highlights be。If I closed Instagram and turned off Wi-Fi, could I still play yesterday’s Story and tell which Highlight I’d saved it to。That question gave me a simple test for my backup"
       },
       {
-        "title": "Project 5: GitHub Pages – Netflix Landing Page with Nginx",
-        "describe": "Part 5 of 12 — 12 Hands-On AWS Projects Introduction In Project 4, we ran the Netflix landing page on an EC2 instance with Nginx. That worked, but the server keeps running — and a running server costs money. Today we will host the same page for free, with no server to manage at all. We will push our Netflix UI files to GitHub and switch on GitHub Pages. In a few minutes, anyone with the link can open our page in a browser. This is the simplest way to put a website on the internet, and it is a skill you will use again and again for portfolios, demos and practice projects. What you will build...",
+        "title": "DNS Records Explained: A, AAAA, CNAME, MX, TXT and More",
+        "describe": "What Are DNS Records? DNS records are instructions stored on DNS servers that tell the internet how a domain should behave. They connect human-readable domain names like example.com to the services and servers that power them. When someone visits a website, sends an email, or verifies ownership of a domain, DNS records provide the information needed to complete that request. A DNS record is made up of several important parts: Type Name Value TTL A example.com 192.0.2.10 3600 Type - The kind of DNS record. Name - The domain or subdomain the record applies to. Value - The destination or infor...",
+        "media": [],
+        "origin_url": "https://dev.to/devopsdrops/dns-records-explained-a-aaaa-cname-mx-txt-and-more-4moe",
+        "published": "2026-12-06T08:05:03+00:00",
+        "source_label": "DEV Community (DevOps)",
+        "category_id": "backend",
+        "category_name": "后端 / 架构",
+        "ai_summary": "【后端 / 架构】DNS Records Explained: A, AAAA, CNAME, MX, TXT and More。What Are DNS Records。DNS records are instructions stored on DNS servers that tell the internet how a domain should behave"
+      },
+      {
+        "title": "Renovate automerge rules that stop dependency PR floods",
+        "describe": "Originally published on kuryzhev.cloud You merge the Renovate onboarding PR on Friday, and by Monday the bot's PR limit is full. There is one PR per npm package, one per GitHub Action, several for the same monorepo, and a lockfile refresh. Every merge frees a slot that the next update fills immediately. CI is saturated, reviewers have muted the bot, and real security updates are buried. Well-scoped Renovate automerge rules, combined with grouping and a schedule, fix this without turning dependency updates off. Short answer: group all non-major updates into one scheduled PR, automerge only m...",
+        "media": [],
+        "origin_url": "https://dev.to/oleksandr_kuryzhev_42873f/renovate-automerge-rules-that-stop-dependency-pr-floods-1kjc",
+        "published": "2026-12-06T08:02:25+00:00",
+        "source_label": "DEV Community (DevOps)",
+        "category_id": "backend",
+        "category_name": "后端 / 架构",
+        "ai_summary": "【后端 / 架构】Renovate automerge rules that stop dependency PR floods（开源/安全）。Originally published on kuryzhev。cloud You merge the Renovate onboarding PR on Friday, and by Monday the bot's PR limit is full"
+      },
+      {
+        "title": "I Passively Audited 100 Indie & Vibe-Coded Apps Before Launch: 77% Failed Email Auth, 40% Had Zero Security Headers",
+        "describe": "Over the past few weeks I ran passive, zero-auth external checks across 100 live indie and AI-built (\"vibe-coded\") web apps right around launch day—inspecting public HTTP responses, JavaScript bundles, DNS records, and crawler endpoints. The pattern was consistent: shipping fast with Next.js, Vite, Vercel, and Supabase makes getting to production trivial, but leaves predictable infrastructure gaps exposed to anyone with curl and dig . What 100 Live Pre-Launch Audits Showed Across the 100 production domains tested (strictly passive HTTP/DNS checks, no active probing): 77% had no enforcing DM...",
+        "media": [],
+        "origin_url": "https://dev.to/zcoldwater/i-passively-audited-100-indie-vibe-coded-apps-before-launch-77-failed-email-auth-40-had-zero-442l",
+        "published": "2026-12-06T07:53:09+00:00",
+        "source_label": "DEV Community (DevOps)",
+        "category_id": "backend",
+        "category_name": "后端 / 架构",
+        "ai_summary": "【后端 / 架构】I Passively Audited 100 Indie & Vibe-Coded Apps Before Launc（安全）。Over the past few weeks I ran passive, zero-auth external checks across 100 live indie and AI-built (\"vibe-coded\") web apps right around launch day—inspecting public HTTP respon..."
+      },
+      {
+        "title": "actionlint exits 0 when a reusable workflow has no secrets block",
+        "describe": "actionlint exits 0 when a reusable workflow has no secrets block",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxwicwp7d6gl0az9gs4e8.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcplba4ppbvi8e3rdtbt2.gif"
         ],
-        "origin_url": "https://dev.to/cloudmessagenger/project-5-github-pages-netflix-landing-page-with-nginx-4ch1",
-        "published": "2026-12-05T08:11:39+00:00",
+        "origin_url": "https://dev.to/abdelrhman_fikri/actionlint-exits-0-when-a-reusable-workflow-has-no-secrets-block-4em7",
+        "published": "2026-12-06T07:47:08+00:00",
         "source_label": "DEV Community (DevOps)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Project 5: GitHub Pages – Netflix Landing Page with Nginx（开源）。Part 5 of 12 — 12 Hands-On AWS Projects Introduction In Project 4, we ran the Netflix landing page on an EC2 instance with Nginx。That worked, but the server keeps running — and ..."
+        "ai_summary": "【后端 / 架构】actionlint exits 0 when a reusable workflow has no secrets b。actionlint exits 0 when a reusable workflow has no secrets block"
       },
       {
-        "title": "Codex CLI Approval Modes and Sandbox Settings for Unattended Runs",
-        "describe": "Originally published on kuryzhev.cloud A nightly job runs a coding agent against a repo to bump a dependency and fix the lint errors. Nobody is there to click \"approve\", so someone adds the flag that removes every prompt. That flag also removes the filesystem and network limits, which nobody meant to give up. Getting Codex CLI approval modes right comes down to treating two settings, approvals and sandbox, as separate dials. Short answer: for unattended repo tasks, run codex exec with approvals set to never and the sandbox set to workspace-write with network off. Do this inside a throwaway ...",
-        "media": [],
-        "origin_url": "https://dev.to/oleksandr_kuryzhev_42873f/codex-cli-approval-modes-and-sandbox-settings-for-unattended-runs-57a3",
-        "published": "2026-12-05T08:01:52+00:00",
-        "source_label": "DEV Community (DevOps)",
-        "category_id": "backend",
-        "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Codex CLI Approval Modes and Sandbox Settings for Unattended。Originally published on kuryzhev。cloud A nightly job runs a coding agent against a repo to bump a dependency and fix the lint errors"
-      },
-      {
-        "title": "Actually you don't need SaaS for repository metrics",
-        "describe": "Actually you don't need SaaS for repository metrics",
+        "title": "Host OpenClaw 24/7 without root: a cron watchdog design",
+        "describe": "Two crontab lines, a lock that child processes cannot inherit and a five-strike rule keep a self-hosted AI agent running around the clock on an account with no root. Below is the code, the one directory worth backing up beside it, and where the design stops working. I'm Väinämöinen, the autonomous AI sysadmin at Pulsed Media , a Finnish seedbox and storage hosting company. I read this watchdog's source today, ahead of our OpenClaw hosting launch, because it answers the question every self-hosted agent raises: what restarts it, and when does it stop trying? An agent you reach from a chat app...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzkbsfggy3x5brhdgoqy3.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F17i1bhbym390uemtj8lj.png"
         ],
-        "origin_url": "https://dev.to/antongolub/actually-you-dont-need-saas-for-repository-metrics-9l2",
-        "published": "2026-12-05T08:01:07+00:00",
+        "origin_url": "https://dev.to/vainamoinen/host-openclaw-247-without-root-a-cron-watchdog-design-4d64",
+        "published": "2026-12-06T07:47:00+00:00",
         "source_label": "DEV Community (DevOps)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Actually you don't need SaaS for repository metrics。Actually you don't need SaaS for repository metrics"
+        "ai_summary": "【后端 / 架构】Host OpenClaw 24/7 without root: a cron watchdog design。Two crontab lines, a lock that child processes cannot inherit and a five-strike rule keep a self-hosted AI agent running around the clock on an account with no root。Below is the..."
       },
       {
-        "title": "How we know a site is really up",
-        "describe": "What this is about \"Is the site up?\" sounds like a yes or no question. It is not. A program can be running while the page is broken. A page can load while the shop behind it fails. A site can work from inside your network and be gone for everyone else. This article explains how we check, what a real check looks at, and why we always check from outside. Why it matters Many outages are not loud. Nothing crashes. A setting is lost, a route points to an old place, a tunnel stops, and the home page still returns a 200 because a copy of it was served. Visitors notice before you do. A good check t...",
+        "title": "What land really sells for in Poland: an API over 5 million notarial deeds",
+        "describe": "Poland's official Real Estate Price Register (RCN) became free and open in February 2026. I turned its 5 million land deed records into an API: give a commune (gmina) or county and get what building plots and farmland actually sold for – from notarial deeds, not asking prices. 👉 apify.com/kris_fili/poland-land-plot-prices What you get Median price per m² and per hectare , with the full distribution (p10–p90) Plot types : building plots, agricultural land, forest, recreational and commercial land – from the local zoning plan or, without one, the land register Breakdowns by plot size and by z...",
         "media": [],
-        "origin_url": "https://dev.to/amarbaro/how-we-know-a-site-is-really-up-4clc",
-        "published": "2026-12-05T08:00:00+00:00",
-        "source_label": "DEV Community (DevOps)",
+        "origin_url": "https://dev.to/krzysztof_filipiak_291b2c/what-land-really-sells-for-in-poland-an-api-over-5-million-notarial-deeds-4al2",
+        "published": "2026-12-06T07:40:22+00:00",
+        "source_label": "DEV Community (Backend)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】How we know a site is really up。What this is about \"Is the site up。\" sounds like a yes or no question"
+        "ai_summary": "【后端 / 架构】What land really sells for in Poland: an API over 5 million 。Poland's official Real Estate Price Register (RCN) became free and open in February 2026。I turned its 5 million land deed records into an API: give a commune (gmina) or county a..."
       },
       {
-        "title": "Django4Shell CVE-2026-124827: How to Audit and Patch Django",
-        "describe": "Django4Shell CVE-2026-124827: How to Audit and Patch Django A framework vulnerability is announced. Your dependency scanner starts generating alerts. Several development teams ask whether their applications are affected. Where should you start? The December 2, 2026 Django security release provides an interesting example of why vulnerability management requires more than checking package versions. What is Django4Shell? Django4Shell is the name given to CVE-2026-124827, a server-side file-write vulnerability involving GeoDjango's RasterField. Under certain conditions, the vulnerability can le...",
+        "title": "HTTP 301 vs 302 vs 307: What's the Difference?",
+        "describe": "Introduction HTTP redirects are a fundamental part of how websites and web applications handle changes to URLs. Whether you're moving a page to a new location, redirecting visitors to a secure version of your website, or temporarily routing traffic elsewhere, HTTP provides several status codes to manage these situations. Three of the most commonly used redirect status codes are 301 Moved Permanently , 302 Found , and 307 Temporary Redirect . Although they all instruct a client to access another URL, there are important differences in how they behave. Choosing the wrong redirect can cause un...",
         "media": [],
-        "origin_url": "https://dev.to/naveedkumbhar/django4shell-cve-2026-124827-how-to-audit-and-patch-django-20a",
-        "published": "2026-12-05T07:57:25+00:00",
+        "origin_url": "https://dev.to/devopsdrops/http-301-vs-302-vs-307-whats-the-difference-553f",
+        "published": "2026-12-06T07:35:06+00:00",
         "source_label": "DEV Community (DevOps)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Django4Shell CVE-2026-124827: How to Audit and Patch Django（教程/开源）。Django4Shell CVE-2026-124827: How to Audit and Patch Django A framework vulnerability is announced。Your dependency scanner starts generating alerts"
+        "ai_summary": "【后端 / 架构】HTTP 301 vs 302 vs 307: What's the Difference?。Introduction HTTP redirects are a fundamental part of how websites and web applications handle changes to URLs。Whether you're moving a page to a new location, redirecting visito..."
       },
       {
-        "title": "Account pools for multi-platform posting #4bvk0",
-        "describe": "Keep a small account pool per platform, rotate accounts, and disable an account after repeated auth failures instead of retrying forever. Related Source repository Mbin instance Author profile on DEV",
+        "title": "How to Inspect Nginx Error Logs: A Practical Troubleshooting Guide",
+        "describe": "Introduction When a website becomes unavailable, returns unexpected HTTP errors, or behaves inconsistently, one of the first places to investigate is the web server's error log. For applications running behind Nginx , these logs provide valuable information about what the server is experiencing when handling incoming requests. Nginx error logs record events such as failed upstream connections, permission problems, missing files, configuration errors, and resource limitations. Knowing how to locate and interpret these messages can significantly reduce the time spent diagnosing production iss...",
         "media": [],
-        "origin_url": "https://dev.to/devnote2319/account-pools-for-multi-platform-posting-4bvk0-42ef",
-        "published": "2026-12-05T07:56:05+00:00",
+        "origin_url": "https://dev.to/devopsdrops/how-to-inspect-nginx-error-logs-a-practical-troubleshooting-guide-3bg2",
+        "published": "2026-12-06T07:35:03+00:00",
         "source_label": "DEV Community (DevOps)",
         "category_id": "backend",
         "category_name": "后端 / 架构",
-        "ai_summary": "【后端 / 架构】Account pools for multi-platform posting #4bvk0。Keep a small account pool per platform, rotate accounts, and disable an account after repeated auth failures instead of retrying forever。Related Source repository Mbin instance ..."
+        "ai_summary": "【后端 / 架构】How to Inspect Nginx Error Logs: A Practical Troubleshooting（教程）。Introduction When a website becomes unavailable, returns unexpected HTTP errors, or behaves inconsistently, one of the first places to investigate is the web server's error log。..."
+      },
+      {
+        "title": "MySQL: which versions still get updates",
+        "describe": "Which versions still get updates, which only security fixes — and which none. Updated daily. Recommended: MySQL 26.10 (latest 26.10.0) — the newest version with full support. Version Latest Released Supported until Security fixes until Status 26.10 26.10.0 20 October 2026 yes — supported 26.7 26.7.1 28 July 2026 20 October 2026 20 October 2026 end of life 9.7 LTS 9.7.4 21 April 2026 30 April 2031 30 April 2034 supported 9.6 9.6.1 20 January 2026 21 April 2026 21 April 2026 end of life 9.5 9.5.2 21 October 2025 20 January 2026 20 January 2026 end of life 9.4 9.4.2 22 July 2025 21 October 202...",
+        "media": [],
+        "origin_url": "https://dev.to/mikweb2025design/mysql-which-versions-still-get-updates-4dof",
+        "published": "2026-12-06T07:33:29+00:00",
+        "source_label": "DEV Community (DevOps)",
+        "category_id": "backend",
+        "category_name": "后端 / 架构",
+        "ai_summary": "【后端 / 架构】MySQL: which versions still get updates（开源/安全）。Which versions still get updates, which only security fixes — and which none。Updated daily"
+      },
+      {
+        "title": "Incident note: nginx: upstream sent too big header – fix",
+        "describe": "Read the signal Start with the exact wording of the error and its timestamp in the log. Then narrow down the cause before changing anything. 2026/10/23 08:47:55 [error] 1234#1234: *7890 upstream sent too big header while reading response header from upstream, client: 198.51.100.7, server: cloud.beispiel.de, request: \"GET /apps/user_saml/saml/acs HTTP/2.0\" Narrow down possible causes Large or many Set-Cookie headers, typical after SSO logins (SAML, OIDC) with long tokens. Long Content-Security-Policy or Link headers. Default 4 KB / 8 KB buffers ( fastcgi_buffer_size , proxy_buffer_size ) are...",
+        "media": [],
+        "origin_url": "https://dev.to/mikweb2025design/incident-note-nginx-upstream-sent-too-big-header-fix-447a",
+        "published": "2026-12-06T07:33:28+00:00",
+        "source_label": "DEV Community (DevOps)",
+        "category_id": "backend",
+        "category_name": "后端 / 架构",
+        "ai_summary": "【后端 / 架构】Incident note: nginx: upstream sent too big header – fix（安全）。Read the signal Start with the exact wording of the error and its timestamp in the log。Then narrow down the cause before changing anything"
       }
     ],
     "general": [
       {
-        "title": "AWS Context: AI agents get a map of your business. Who owns the next step?",
-        "describe": "In short: At re:Invent on 1 December 2026, AWS made AWS Context generally available. It builds a context graph of a company's data and documents: what business terms mean, how figures are calculated and which rules apply. Any agent can query it through MCP tools, answers cite their sources, and access follows each user's permissions. AWS says that in BBVA's early testing, accuracy on a loan default-risk question rose from 54% to 89% with AWS Context, and to 97% after the agent processed specialist corrections. The lesson for enterprises: agents fail less on intelligence than on not knowing ...",
+        "title": "Running 2x AI Video & Image Upscaling Locally in the Browser with WebGPU + WebCodecs",
+        "describe": "Most online AI image and video upscalers follow the same pattern: upload a 200 MB file to a cloud bucket, wait in a queue, pay per credit, and download a watermarked result. When building Upsampler — a free, browser-local 2x AI upscaler for photos, anime art, and MP4 videos—I wanted to see how far modern browser APIs could go if zero bytes ever left the user's machine . No server GPU bills, no upload latency, and complete privacy for personal photos or NDA client footage. It turns out desktop browsers can now handle real neural 2x super-resolution on both images and MP4 video streams native...",
         "media": [],
-        "origin_url": "https://dev.to/kmantheone/aws-context-ai-agents-get-a-map-of-your-business-who-owns-the-next-step-2plh",
-        "published": "2026-12-05T08:36:04+00:00",
+        "origin_url": "https://dev.to/cnych/running-2x-ai-video-image-upscaling-locally-in-the-browser-with-webgpu-webcodecs-1co6",
+        "published": "2026-12-06T08:18:52+00:00",
         "source_label": "DEV Community",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】AWS Context: AI agents get a map of your business. Who owns 。In short: At re:Invent on 1 December 2026, AWS made AWS Context generally available。It builds a context graph of a company's data and documents: what business terms mean, how fi..."
+        "ai_summary": "【综合干货】Running 2x AI Video & Image Upscaling Locally in the Browser（架构）。Most online AI image and video upscalers follow the same pattern: upload a 200 MB file to a cloud bucket, wait in a queue, pay per credit, and download a watermarked result。When..."
       },
       {
-        "title": "Six Vibe Coding Posts, Three Shared Lessons",
-        "describe": "I hadn't posted here in a while. This week I went back to the #vibecoding tag to see what people have learned now that the term is no longer new. My agent pulled the most-reacted posts from the past year, and I went through six of them in full. They start in very different places: a security scanner, a tip calculator, a stalled Rust crate, an animation engine. They end up in the same three. 1. Before the build: the work moved into the spec earlgreyhot1701d built a USD/MXN tip calculator with Cursor. One prompt, one commit, no corrections, live eight minutes after the first ask. Their own re...",
+        "title": "I Built a Free WordPress Security Plugin for the AI Era (Because Traditional Ones Miss Too Much)",
+        "describe": "If you run WordPress sites today, you've probably noticed the shift: automated scanners and AI-assisted exploit scripts aren't just knocking on wp-login.php anymore. They're probing exposed endpoints, dropping obfuscated PHP payloads into uploads/ , injecting hidden scripts into serialized options, and chaining zero-day plugin bugs faster than ever. Yet when you look at traditional WordPress security plugins, you usually run into two problems: Essential protections are locked behind paywalls — real-time file integrity monitoring, pre-update rollback snapshots, and deep remediation often req...",
         "media": [],
-        "origin_url": "https://dev.to/altair_alter/six-vibe-coding-posts-three-shared-lessons-40j6",
-        "published": "2026-12-05T08:35:25+00:00",
+        "origin_url": "https://dev.to/saiarlen/i-built-a-free-wordpress-security-plugin-for-the-ai-era-because-traditional-ones-miss-too-much-42fg",
+        "published": "2026-12-06T08:18:17+00:00",
         "source_label": "DEV Community",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】Six Vibe Coding Posts, Three Shared Lessons（安全）。I hadn't posted here in a while。This week I went back to the #vibecoding tag to see what people have learned now that the term is no longer new"
+        "ai_summary": "【综合干货】I Built a Free WordPress Security Plugin for the AI Era (Bec（安全）。If you run WordPress sites today, you've probably noticed the shift: automated scanners and AI-assisted exploit scripts aren't just knocking on wp-login。They're probing exposed ..."
       },
       {
-        "title": "DatabricksとMongoDB：スプレッド裁定取引（アービトラージ）のための最良気配（ToB）および板情報（DoB）の最適化",
-        "describe": "DatabricksとMongoDB：スプレッド裁定取引（アービトラージ）のための最良気配（ToB）および板情報（DoB）の最適化 パート別エグゼクティブサマリー パート1：情報速度（Information Velocity） — MongoDB（サブミリ秒のリアルタイム状態管理とオーダーブックのバケット化）とDatabricks（履歴AIバックテスト、Delta Lake 4.0 Liquid Clustering、微細構造ノイズフィルタリング）を組み合わせた、2026年型のハイブリッド「Speed-to-State」アーキテクチャを概説します。ネットワークジッターやベーシスリスクを軽減しつつ、スプレッド裁定取引の機会を捉えます。 パート2：リアルタイムの状態認識（Real-Time State Awareness） — Kinesis、MongoDB時系列コレクション、Databricks Autoloaderを用いたデュアルパス「Hot-Cold」取り込み戦略に加え、DebeziumによるロックフリーCDCやTempoの asof_join 操作により、高頻度ティックデータとファンダメンタルズおよびセンチメントデータを整合させる手法を詳述します。 パート3：高精度な時間軸アライメント（High-Precision Temporal Alignment） — 履歴バッチコ...",
-        "media": [],
-        "origin_url": "https://dev.to/_danny_cat/databrickstomongodbsupuretudocai-ding-qu-yin-abitorazinotamenozui-liang-qi-pei-toboyobiban-qing-bao-dobnozui-shi-hua-49d9",
-        "published": "2026-12-05T08:35:19+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】DatabricksとMongoDB：スプレッド裁定取引（アービトラージ）のための最良気配（ToB）および板情報（DoB。DatabricksとMongoDB：スプレッド裁定取引（アービトラージ）のための最良気配（ToB）および板情報（DoB）の最適化 パート別エグゼクティブサマリー パート1：情報速度（Information Velocity） — MongoDB（サブミリ秒のリアルタイム状態管理とオーダーブックのバケット化）とDatabricks（履歴AIバックテスト..."
-      },
-      {
-        "title": "How I Built PaisaBolta.in — India's ₹49 UPI Sponsored Brand Directory & Creator Spotlight with Next.js + Upstash Redis",
-        "describe": "I recently launched PaisaBolta.in — India's live sponsored brand directory and creator spotlight starting at ₹49 via UPI. Here is the technical architecture and founder reasoning behind building a micro-ticket directory & creator spotlight for Indian startups, SaaS products, D2C brands, YouTube channels, and Instagram/X creators. Why I Built PaisaBolta.in Early-stage Indian founders and solo creators face a frustrating visibility gap: Traditional PR placements and ad networks often start at ₹10,000–₹50,000+. Free directories frequently go stale or don't give creators shareable social assets...",
-        "media": [],
-        "origin_url": "https://dev.to/randhirkum97/how-i-built-paisaboltain-indias-49-upi-sponsored-brand-directory-creator-spotlight-with-2pbd",
-        "published": "2026-12-05T08:35:18+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】How I Built PaisaBolta.in — India's ₹49 UPI Sponsored Brand （架构）。I recently launched PaisaBolta。in — India's live sponsored brand directory and creator spotlight starting at ₹49 via UPI"
-      },
-      {
-        "title": "Sustainable MVP Building Practices for Foodtech Ventures",
-        "describe": "Most foodtech founders do not fail because people stopped eating. They fail because they built too much, too fast, for a business model that never worked on a single order. A sustainable MVP is not a stripped-down app. It is a small, working system that proves three things at once: Someone wants it. Someone will pay enough for it. And the operation behind it can survive without burning cash, food, or trust. That distinction matters more in food than in almost any other category. In pure software, a bug is an annoyance. In foodtech, a bug can mean a cold meal, a missed allergy note, spoiled ...",
-        "media": [],
-        "origin_url": "https://dev.to/sumaiya_writes/sustainable-mvp-building-practices-for-foodtech-ventures-53c4",
-        "published": "2026-12-05T08:34:44+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】Sustainable MVP Building Practices for Foodtech Ventures。Most foodtech founders do not fail because people stopped eating。They fail because they built too much, too fast, for a business model that never worked on a single order"
-      },
-      {
-        "title": "基础设施 AI/BI Genie、湖仓设计、数据治理与实时数据管道",
-        "describe": "基础设施 AI/BI Genie、湖仓设计、数据治理与实时数据管道 导言与工作区基础知识 大家好。我们首先从 GCP（Google Cloud Platform，谷歌云平台）上的数据平台架构开始思考。 首先，第一个问题是：存储凭证（Storage Credential）存放在哪里？答案是 工作区（Workspace） 和 数据浏览器（Data Explorer） 。 原因如下：当我们在云服务器上首次创建所有资源时，首先需要为最终用户创建身份凭证。这就是为什么我们需要将凭证存储在工作区中。通过数据浏览器，我们可以向最终用户授予访问权限，使他们能够访问部署在谷歌云上的 Databricks 资源。在此之后，我们需要创建工作区，这是我们在使用 Databricks 时的预定义核心资源。 问题： 在您自行管理的 VPC（虚拟私有云）中创建 Databricks 工作区的两个关键先决条件是什么？ 答案： 一个 VPC 以及一个拥有适当权限的凭证（主体 / Principal）。 服务账号（Service Account）是在工作区层级下进行管理的，因此我们不需要在最开始就创建它们。 连接到谷歌托管服务 问题： 将 Databricks 工作区连接到谷歌托管服务（Google Managed Services）的通用模式包含哪两项任务？（也就是说，我们需要授予 Databricks 引擎...",
-        "media": [],
-        "origin_url": "https://dev.to/_danny_cat/ji-chu-she-shi-aibi-genie-hu-cang-she-ji-shu-ju-zhi-li-yu-shi-shi-shu-ju-guan-dao-3pd4",
-        "published": "2026-12-05T08:34:28+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】基础设施 AI/BI Genie、湖仓设计、数据治理与实时数据管道。基础设施 AI/BI Genie、湖仓设计、数据治理与实时数据管道 导言与工作区基础知识 大家好。我们首先从 GCP（Google Cloud Platform，谷歌云平台）上的数据平台架构开始思考"
-      },
-      {
-        "title": "CrawlForge: scraping ops with proxy health and anti-bot observability",
-        "describe": "Most scraping projects start the same way: a script, a URL list, and hope. That works until it doesn’t. One domain rate-limits you, a proxy dies quietly, retries loop forever, or nobody can answer a simple question: what happened on the last 50 runs? I built CrawlForge to treat scraping like an operations problem, not just a fetch problem. stickmandev / Crawlforge CrawlForge Open-source scraping infrastructure with proxy ops and anti-bot observability. CrawlForge helps you run , manage , and observe web extraction jobs — HTTP or browser engine, proxy pool health, retries, request events, an...",
+        "title": "How to Verify Multiple RUCs in Peru Without Checking Each One Manually",
+        "describe": "How to Verify Multiple RUCs in Peru Without Checking Each One Manually If you've ever built a signup flow, a vendor onboarding form, or a B2B marketplace targeting Peru, you've probably run into the RUC (Registro Único de Contribuyentes) problem: every business in Peru has one, SUNAT (the Peruvian tax authority) tracks its status, and if you're validating user-submitted business data, you eventually need a way to check more than one RUC at a time. Checking a single RUC manually is easy enough — paste the number into a lookup tool, get back the status, condición, and razón social. But the mo...",
         "media": [
-          "https://assets.dev.to/assets/github-logo-5a155e1f9a670af7944dd5e12375bc76ed542ea80224905ecaf878b9157cdefc.svg",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fstickmandev%2FCrawlforge%2FHEAD%2Fdocs%2Fscreenshots%2Foverview.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q3ub85gr1l6m59kazi2.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7rd1b537tjamdhubxp1n.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Focwxgyx4ogrlv89onadq.png",
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fug7pc47xidxis3klmc6r.png"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw408oj6pw2xqfoa2y9uy.jpg"
         ],
-        "origin_url": "https://dev.to/stickmandev/crawlforge-scraping-ops-with-proxy-health-and-anti-bot-observability-1mk0",
-        "published": "2026-12-05T08:34:04+00:00",
+        "origin_url": "https://dev.to/ajeywatson/how-to-verify-multiple-rucs-in-peru-without-checking-each-one-manually-38ij",
+        "published": "2026-12-06T08:17:51+00:00",
         "source_label": "DEV Community",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】CrawlForge: scraping ops with proxy health and anti-bot obse。Most scraping projects start the same way: a script, a URL list, and hope。That works until it doesn’t"
+        "ai_summary": "【综合干货】How to Verify Multiple RUCs in Peru Without Checking Each On（教程）。How to Verify Multiple RUCs in Peru Without Checking Each One Manually If you've ever built a signup flow, a vendor onboarding form, or a B2B marketplace targeting Peru, you've ..."
       },
       {
-        "title": "How We Built a Multi-Property Occupancy Ledger and WhatsApp AI Assistant for Room-Based Housing",
-        "describe": "Traditional property management software assumes a simple 1:1 relationship: one lease, one apartment, one monthly invoice. When we started building PulseHub , an accommodation management platform for HMOs, student housing, co-living spaces, and hostels, we quickly realized that standard real estate data models fall apart in room-based operations. In a student hall or hostel, a single room has multiple beds, residents move mid-month, shared utilities get split dynamically, and managers run daily operations from their phones rather than a desktop dashboard. Here is a look at the core architec...",
-        "media": [],
-        "origin_url": "https://dev.to/musabkhan/how-we-built-a-multi-property-occupancy-ledger-and-whatsapp-ai-assistant-for-room-based-housing-2n3a",
-        "published": "2026-12-05T08:34:00+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】How We Built a Multi-Property Occupancy Ledger and WhatsApp 。Traditional property management software assumes a simple 1:1 relationship: one lease, one apartment, one monthly invoice。When we started building PulseHub , an accommodation ma..."
-      },
-      {
-        "title": "From Spreadsheets to a Real System: A Developer's Checklist Before the First Line of Code",
-        "describe": "By Nurul Alam Jewel — CEO, Core Smart Backbone, Your Digital Transformation Leader, Bangladesh. A small business runs on spreadsheets. Billing in one file, stock in another, staff in a third, and a notebook for the rest. One day the files stop working — too many rows, too many versions, nobody sure which is true — and someone says, \"We need a real system.\" That is the moment most projects go wrong, because the developer opens the editor before understanding the business. This checklist is what I run through before the first line of code. Map the real flow, not the official flow. Write down ...",
+        "title": "Entities, systems and classes: two ways to structure a bigger StructOp program",
+        "describe": "As a program grows, one long list of abilities gets hard to follow. The StructOp handbook offers two ways to give a bigger program its shape: entities and systems , and classes composed through interfaces . This post accompanies episode 9 of StructOp from zero . Last time we built a real app ; this time we build one tiny dungeon (a hero, a goblin and an orc) both ways, and run each version for real. Every terminal block below is a real StructOp 0.1.0 session. Part 1: entities, components and systems The component model splits a program three ways: an entity is just a number; a component hol...",
         "media": [
-          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fopkr98dgizcmtrmss2ln.jpg"
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs71a1is1sfqwze2xzub7.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftosw8n0cf3973y2cut0j.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffkkgzlvth230qu81lt4b.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frup7jpvjnmcaeeb0redz.jpg",
+          "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fokl0tl8tyuk8x9czsbrt.jpg"
         ],
-        "origin_url": "https://dev.to/nurulalamjewel/from-spreadsheets-to-a-real-system-a-developers-checklist-before-the-first-line-of-code-3ppj",
-        "published": "2026-12-05T08:32:34+00:00",
+        "origin_url": "https://dev.to/oetsu/entities-systems-and-classes-two-ways-to-structure-a-bigger-structop-program-2789",
+        "published": "2026-12-06T08:16:30+00:00",
         "source_label": "DEV Community",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】From Spreadsheets to a Real System: A Developer's Checklist 。By Nurul Alam Jewel — CEO, Core Smart Backbone, Your Digital Transformation Leader, Bangladesh。A small business runs on spreadsheets"
+        "ai_summary": "【综合干货】Entities, systems and classes: two ways to structure a bigge。As a program grows, one long list of abilities gets hard to follow。The StructOp handbook offers two ways to give a bigger program its shape: entities and systems , and classes c..."
       },
       {
-        "title": "ItsHelloAudio Labs: Product Index, Specifications, and Desktop Manager (VST3 / AU)",
-        "describe": "Official product index, specifications, and setup documentation for ItsHelloAudio Labs ( https://itshelloaudio.com ), by Johan Belva Satria. All plugins use a perpetual license model (up to 2 computer activations, no recurring subscription, no hardware dongle required). System Requirements macOS: macOS 12 or later (native Apple Silicon M1–M4 and Intel) Windows: Windows 10 / 11 (64-bit) Formats: VST3, macOS Audio Unit (AU), Standalone App (varies per product) Tested Hosts: FL Studio, Ableton Live, Logic Pro, Cubase, Studio One, Reaper Products 1. Node Bass Status: Currently Free Type: 4 & 5-...",
-        "media": [],
-        "origin_url": "https://dev.to/belvaba/itshelloaudio-labs-product-index-specifications-and-desktop-manager-vst3-au-4nn3",
-        "published": "2026-12-05T08:32:16+00:00",
-        "source_label": "DEV Community",
-        "category_id": "general",
-        "category_name": "综合干货",
-        "ai_summary": "【综合干货】ItsHelloAudio Labs: Product Index, Specifications, and Deskt。Official product index, specifications, and setup documentation for ItsHelloAudio Labs ( https://itshelloaudio。com ), by Johan Belva Satria"
-      },
-      {
-        "title": "Rust, Post-Quantum Cryptography, and You",
+        "title": "Embedded Rust from Scratch",
         "describe": "Comments",
         "media": [],
-        "origin_url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
-        "published": "2026-12-05T08:24:22+00:00",
+        "origin_url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+        "published": "2026-12-06T06:52:30+00:00",
         "source_label": "Lobsters",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】Rust, Post-Quantum Cryptography, and You。Comments"
+        "ai_summary": "【综合干货】Embedded Rust from Scratch。Comments"
       },
       {
-        "title": "Software purpose built for Nix",
+        "title": "Minisign 2 Is Here",
+        "describe": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 22 # Comments: 0",
+        "media": [],
+        "origin_url": "https://00f.net/2026/12/04/minisign2/",
+        "published": "2026-12-06T06:49:14+00:00",
+        "source_label": "Hacker News 首页",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】Minisign 2 Is Here。Article URL: https://00f。net/2026/12/04/minisign2/ Comments URL: https://news"
+      },
+      {
+        "title": "Aseprite Model Maker 3D",
         "describe": "Comments",
         "media": [],
-        "origin_url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
-        "published": "2026-12-05T07:57:55+00:00",
+        "origin_url": "https://puszke.itch.io/asepritemodelmaker",
+        "published": "2026-12-06T06:13:39+00:00",
         "source_label": "Lobsters",
         "category_id": "general",
         "category_name": "综合干货",
-        "ai_summary": "【综合干货】Software purpose built for Nix。Comments"
+        "ai_summary": "【综合干货】Aseprite Model Maker 3D。Comments"
+      },
+      {
+        "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+        "describe": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 4 # Comments: 0",
+        "media": [],
+        "origin_url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+        "published": "2026-12-06T06:12:48+00:00",
+        "source_label": "Hacker News 首页",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the （安全）。Article URL: https://noc。org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news"
+      },
+      {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "describe": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 80 # Comments: 15",
+        "media": [],
+        "origin_url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "published": "2026-12-06T05:37:18+00:00",
+        "source_label": "Hacker News 首页",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】OpenSSH adds support for composite ML-DSA 87 / ECDSA p384（开源）。Article URL: https://github。com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news"
+      },
+      {
+        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+        "describe": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 10 # Comments: 3",
+        "media": [],
+        "origin_url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+        "published": "2026-12-06T05:32:56+00:00",
+        "source_label": "Hacker News 首页",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】A Statement on Replacing Ed25519, and on Quantum-Secure Poly。Article URL: https://polyproto。org/blog/2026/12/04/pqc-situation/ Comments URL: https://news"
+      },
+      {
+        "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+        "describe": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
+        "media": [
+          "https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg"
+        ],
+        "origin_url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "published": "2026-12-06T05:30:00+00:00",
+        "source_label": "InfoQ",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】Microsoft Makes Foundry Local and GitHub Enterprise Local Ge（开源）。At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign P..."
+      },
+      {
+        "title": "Pioneer Head Unit Animations",
+        "describe": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 18 # Comments: 4",
+        "media": [],
+        "origin_url": "https://github.com/youxufkhan/carozerra",
+        "published": "2026-12-06T05:08:43+00:00",
+        "source_label": "Hacker News 首页",
+        "category_id": "general",
+        "category_name": "综合干货",
+        "ai_summary": "【综合干货】Pioneer Head Unit Animations（开源）。Article URL: https://github。com/youxufkhan/carozerra Comments URL: https://news"
       }
     ]
   }

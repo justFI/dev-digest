@@ -41,6 +41,18 @@ def normalize_url(url: str) -> str:
     return base.lower()
 
 
+def is_safe_http_url(url: str) -> bool:
+    try:
+        parsed = urlparse(url.strip())
+        return (
+            parsed.scheme.lower() in {"http", "https"}
+            and bool(parsed.netloc)
+            and parsed.hostname is not None
+        )
+    except ValueError:
+        return False
+
+
 def item_fingerprint(title: str, link: str) -> str:
     key = f"{normalize_url(link)}|{title.strip().lower()[:120]}"
     return hashlib.sha256(key.encode()).hexdigest()[:16]
@@ -69,7 +81,7 @@ def extract_media(entry: dict, content_html: str) -> list[str]:
     seen: set[str] = set()
 
     def add(url: str | None) -> None:
-        if not url or not url.startswith(("http://", "https://")):
+        if not url or not is_safe_http_url(url):
             return
         if url in seen:
             return
@@ -141,7 +153,7 @@ def fetch_feed(url: str, label: str, retries: int = 3) -> list[dict]:
     for entry in parsed.entries[:30]:
         link = entry.get("link") or entry.get("id")
         title = (entry.get("title") or "").strip()
-        if not link or not title:
+        if not link or not title or not is_safe_http_url(link):
             continue
 
         content_html = ""
@@ -363,6 +375,9 @@ def render_html(items_by_cat: dict[str, list[dict]], config: dict) -> str:
 
             ai_text = html.escape(it.get("ai_summary") or "")
             describe_text = html.escape(it.get("describe") or "（无摘要）")
+            search_text = html.escape(
+                f"{it.get('describe') or ''} {it.get('ai_summary') or ''}".lower()
+            )
             title_esc = html.escape(it["title"])
             url_esc = html.escape(it["origin_url"])
             src_esc = html.escape(it.get("source_label") or "")
@@ -370,7 +385,7 @@ def render_html(items_by_cat: dict[str, list[dict]], config: dict) -> str:
 
             cards.append(
                 f"""
-        <article class="card" data-category="{cid}" data-title="{title_esc.lower()}" data-text="{describe_text[:120].lower()}">
+        <article class="card" data-category="{cid}" data-title="{title_esc.lower()}" data-text="{search_text}">
           <div class="card-top">
             <span class="badge">{badge_name}</span>
             <span class="card-meta">{_SVG_CLOCK} {html.escape(pub_str)}</span>

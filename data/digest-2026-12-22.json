@@ -1,0 +1,807 @@
+{
+  "ai": [
+    {
+      "title": "Standardize Retrieval Methods, Not the Retrieval Path",
+      "describe": "Simplifying the retrieval prompt In the previous experiment, I found that the initial core theme introduces bias into retrieval results and that this bias also affects subsequent subtheme retrieval. Rather than defining multiple core themes from the outset, I'm considering an approach in which the Human reviews the retrieval results and decides on the next theme based on those results. At this point, I thought the retrieval prompt used in the experiments so far also needed to be reconsidered. In the direct retrieval of User messages in #66, the LLM is instructed to select messages related t...",
+      "media": [],
+      "origin_url": "https://dev.to/seconddeep/standardize-retrieval-methods-not-the-retrieval-path-395b",
+      "published": "2026-12-22T07:00:00+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Standardize Retrieval Methods, Not the Retrieval Path。Simplifying the retrieval prompt In the previous experiment, I found that the initial core theme introduces bias into retrieval results and that this bias also affects subsequen..."
+    },
+    {
+      "title": "Agentic Workflow Automation in the UAE: 57% Have Adopted It, Only 7% Run Autonomous Workflows",
+      "describe": "Most UAE enterprises have started using AI agents, but very few have let them run a process end to end. For any mobile app development company in Dubai building for banks, hospitals, logistics firms or government entities, that gap is the biggest opportunity in 2026. This article breaks down the numbers, the architecture that closes the gap, and how to measure it. The Numbers Behind the Trend Spending is surging. UAE AI spending is projected to rise 41.3% to Dh7.79 billion in 2026, and 78% of UAE firms plan to increase it. A separate ServiceNow study found that UAE organisations raised AI s...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20gzvq74jwbxdfyin829.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2w029323p83vo5xq43za.png"
+      ],
+      "origin_url": "https://dev.to/stevesmith_9c578247bf032a/agentic-workflow-automation-in-the-uae-57-have-adopted-it-only-7-run-autonomous-workflows-346e",
+      "published": "2026-12-22T06:59:51+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Agentic Workflow Automation in the UAE: 57% Have Adopted It,（教程/架构）。Most UAE enterprises have started using AI agents, but very few have let them run a process end to end。For any mobile app development company in Dubai building for banks, hospit..."
+    },
+    {
+      "title": "I audited my own GPU price table. One row is 84 days old — how old is yours?",
+      "describe": "Last week, in the comments under my own post here, I argued that a price table should stamp a checked date on every row, because a single page-level date vouches for rows nobody actually re-checked. Then I went and looked at my own table. It has a single page-level date. So I audited it properly. Our GPU cost calculator lists 9 priced rows — three GPUs (H100 SXM, A100 SXM, RTX 4090) across RunPod Community Cloud, Lambda, AWS, and Vast.ai snapshots. The page says \"checked November 25, 2026\" and \"re-checked monthly.\" Here is what that one date is actually covering, as of today, December 22: R...",
+      "media": [],
+      "origin_url": "https://dev.to/qisuancloud/i-audited-my-own-gpu-price-table-one-row-is-84-days-old-how-old-is-yours-3o53",
+      "published": "2026-12-22T06:59:36+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】I audited my own GPU price table. One row is 84 days old — h。Last week, in the comments under my own post here, I argued that a price table should stamp a checked date on every row, because a single page-level date vouches for rows nobody..."
+    },
+    {
+      "title": "Running Claude Code on several projects: what I built so I could stop babysitting it",
+      "describe": "I use Claude Code every day. The first week with one project was great. The second week, with three projects, was a different job: I was the scheduler. Which session was working on what? Which one was waiting for me? Did anyone check the change that just landed? Who decided to rename that endpoint? The answers lived in terminal scrollback and in my head, and both were unreliable. So I built HobStack. It's what I wanted: a place where I give a project a goal, and a team does the work while I only answer the questions that are mine. What HobStack is HobStack gives each project a team of Claud...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh0dufn5k5xwaqehfc8th.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0heuepdad776arkr7e9q.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj13p6k3lf99smkga1w1l.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnbs0hz5ktwpdvsvayzsu.png"
+      ],
+      "origin_url": "https://dev.to/vladutt/running-claude-code-on-several-projects-what-i-built-so-i-could-stop-babysitting-it-2fb7",
+      "published": "2026-12-22T06:59:25+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Running Claude Code on several projects: what I built so I c。I use Claude Code every day。The first week with one project was great"
+    },
+    {
+      "title": "Kimi K3.2 Flash Is Live: 1M Context, 30 Cent Input and the API Still Closed",
+      "describe": "Moonshot AI shipped Kimi K3.2 Flash on December 22, 2026, and the interesting part is not that it exists. Every lab has a Flash tier now. The interesting part is the shape of it: a 1M-token context window, native image and video input, announced input pricing of $0.30 per million tokens, and no public API to call it with yet. I have not run this model myself, so this is a read of Moonshot's own launch material and pricing, not a hands-on test. Where the numbers are Moonshot's, I will say so. That matters more than usual here, because the headline benchmarks are vendor-run and the API you wo...",
+      "media": [],
+      "origin_url": "https://dev.to/paullovelace/kimi-k32-flash-is-live-1m-context-30-cent-input-and-the-api-still-closed-4061",
+      "published": "2026-12-22T06:59:17+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Kimi K3.2 Flash Is Live: 1M Context, 30 Cent Input and the A（性能）。Moonshot AI shipped Kimi K3。2 Flash on December 22, 2026, and the interesting part is not that it exists"
+    },
+    {
+      "title": "Building Smarter Customer Messaging Workflows With AI and Automation",
+      "describe": "Customer communication is an important part of almost every digital business. Whether a company operates an online store, provides software services, or manages customer support, it needs a reliable way to communicate with users. However, as a business grows, managing customer conversations becomes more complicated. Teams may need to handle appointment reminders, sales follow-ups, support requests, order updates, and marketing messages across different channels. Handling all these activities manually can consume significant time and make it difficult to maintain consistent communication. Th...",
+      "media": [],
+      "origin_url": "https://dev.to/manya_goswami_e4ffce330ba/building-smarter-customer-messaging-workflows-with-ai-and-automation-42op",
+      "published": "2026-12-22T06:58:50+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Building Smarter Customer Messaging Workflows With AI and Au。Customer communication is an important part of almost every digital business。Whether a company operates an online store, provides software services, or manages customer support,..."
+    },
+    {
+      "title": "Put an approval gate between your agent and anything you can't undo",
+      "describe": "An AI agent decides what to do. Your code decides what it is allowed to do. That second part is a short list and a check, and it fits in about 20 lines. Google's new Gemini agent says you confirm \"important actions like sending messages or completing purchases\". The same idea works in your own agent: sort every action it can request into safe or needs-a-person, and refuse anything that is not on the list. The gate RISK = { \"read_calendar\" : \"safe\" , \"draft_reply\" : \"safe\" , \"send_email\" : \"confirm\" , # leaves your control the moment it is sent \"delete_file\" : \"confirm\" , # cannot be undone ...",
+      "media": [],
+      "origin_url": "https://dev.to/saraswati_stitch/put-an-approval-gate-between-your-agent-and-anything-you-cant-undo-2hmj",
+      "published": "2026-12-22T06:58:23+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Put an approval gate between your agent and anything you can。An AI agent decides what to do。Your code decides what it is allowed to do"
+    },
+    {
+      "title": "From Brief to Ad Copy in Minutes",
+      "describe": "AI copywriting fails when the input is 'write something catchy'. It works when the input is a brief: who it is for, what problem it solves, what proof exists, and what the reader should do next. Structure in, usable copy out. A good brief fits on an index card. Product name, audience, main benefit, one piece of evidence, tone, and the call to action. From that, generating ten ad variants, a landing page draft and an email sequence is mechanical — the kind of mechanical work software should do. That is how the Copywriting AI Tool works: fill the brief once, generate variants for ads, landing...",
+      "media": [],
+      "origin_url": "https://dev.to/danielenglish1996/from-brief-to-ad-copy-in-minutes-3e6i",
+      "published": "2026-12-22T06:57:41+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】From Brief to Ad Copy in Minutes。AI copywriting fails when the input is 'write something catchy'。It works when the input is a brief: who it is for, what problem it solves, what proof exists, and what the reader..."
+    },
+    {
+      "title": "How to Write a Data Labeling Guideline People Can Actually Follow",
+      "describe": "Two people look at the same photo of a parcel. One marks it \"damaged\", the other marks it \"ok\". Neither is careless: nobody told them whether a dented corner counts. Multiply that by a few thousand images and your model learns the confusion. Most data annotation and labeling problems start this way, with a vague guideline rather than a weak model. Here is how to write one that labelers can follow. 1. Start from the decision, not the label Write one sentence on what the model's output will trigger. \"Damaged parcels go to manual inspection\" tells a labeler far more than a list of class names....",
+      "media": [],
+      "origin_url": "https://dev.to/mpiricsoftware/how-to-write-a-data-labeling-guideline-people-can-actually-follow-152e",
+      "published": "2026-12-22T06:57:29+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】How to Write a Data Labeling Guideline People Can Actually F（教程）。Two people look at the same photo of a parcel。One marks it \"damaged\", the other marks it \"ok\""
+    },
+    {
+      "title": "I built a local memory for my ChatGPT and Claude chats",
+      "describe": "I kept losing useful answers inside old AI chats. When I hit a usage limit, I also lost the context and had to explain everything again. So I built llm-model-usage-helper . What it does Capture: a Chrome extension saves ChatGPT and Claude chats to a local SQLite database. Search: finds old chats by meaning, not just keywords (embeddings + cosine similarity). Ask: answers questions from your saved chats with a local Ollama model (RAG), with the source chats shown. Hand off: writes a short brief you can paste into any AI to continue where you stopped. Everything runs on your laptop. Nothing i...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0y4zbc53wbn0mddn1141.png"
+      ],
+      "origin_url": "https://dev.to/meetraval09/i-built-a-local-memory-for-my-chatgpt-and-claude-chats-2ain",
+      "published": "2026-12-22T06:57:18+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】I built a local memory for my ChatGPT and Claude chats。I kept losing useful answers inside old AI chats。When I hit a usage limit, I also lost the context and had to explain everything again"
+    },
+    {
+      "title": "Consistent Character & Code Videos From a Single Prompt: Getting Started with ZynthReel (Part 1)",
+      "describe": "If you build software, write tutorials, or share product updates, you probably know the pain of turning a written idea into a short video. Generative video tools often suffer from character drift (your presenter looks different in every shot), and traditional editors take far too long for a 30-second clip. In this series, I'll walk through how to use ZynthReel —a browser-based studio built on deterministic vector animation and Remotion—to go from a single prompt to an export-ready video with consistent characters, voiceovers, captions, and sound effects. Why ZynthReel Works Differently Inst...",
+      "media": [],
+      "origin_url": "https://dev.to/keashan_jayaweera_a2e23f4/consistent-character-code-videos-from-a-single-prompt-getting-started-with-zynthreel-part-1-478b",
+      "published": "2026-12-22T06:57:04+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Consistent Character & Code Videos From a Single Prompt: Get（教程）。If you build software, write tutorials, or share product updates, you probably know the pain of turning a written idea into a short video。Generative video tools often suffer fro..."
+    },
+    {
+      "title": "What if QR codes could answer questions using AI?",
+      "describe": "QR codes are usually used to open websites, menus or product pages. But what if they could do more? Imagine scanning a QR code and asking questions about a product, service or business — just like chatting with an AI assistant. That's the idea behind YouQr. We're building a way to put an AI assistant behind any QR code, so businesses can make their information more interactive and accessible. Some possible use cases: Product information Restaurant menus Business profiles Events and exhibitions What other interesting use cases can you think of for AI-powered QR codes? Explore: https://youqr.co/",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnqzxqgheo93obajve9nu.png"
+      ],
+      "origin_url": "https://dev.to/yourqr_co/what-if-qr-codes-could-answer-questions-using-ai-3bc",
+      "published": "2026-12-22T06:57:01+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】What if QR codes could answer questions using AI?。QR codes are usually used to open websites, menus or product pages。But what if they could do more"
+    }
+  ],
+  "ios": [
+    {
+      "title": "iOS 27.4 Public Beta 1: Safari Image Search and Siri Voice Controls",
+      "describe": "Three days after Apple shipped iOS 27.3 to everyone, Apple had the next point release in public testers' hands. On December 17, 2026 , two days after seeding developer builds, Apple released the first public betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4 and watchOS 27.4 . MacRumors calls iOS 27.4 a smaller update with limited new features, and that fits what shows up. There are three changes to know about: reverse image search inside Safari , finer Siri AI voice controls for three English accents, and early signs of conversational AI search in Apple Music and the App Sto...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F33kxa6gitu8g6yhuxozp.webp",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftf3hmt4ux79l00uxnu16.webp"
+      ],
+      "origin_url": "https://dev.to/mango7777/ios-274-public-beta-1-safari-image-search-and-siri-voice-controls-1bdh",
+      "published": "2026-12-22T07:00:00+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】iOS 27.4 Public Beta 1: Safari Image Search and Siri Voice C（开源）。Three days after Apple shipped iOS 27。3 to everyone, Apple had the next point release in public testers' hands"
+    },
+    {
+      "title": "Notes on running a 33-joint pose comparison on the phone: privacy, latency and battery",
+      "describe": "When I started building Mirrostep, a cover dance practice app, the first question was not \"which model?\" but \"where does the comparison run?\" The easy answer is a server. Upload two videos, run pose estimation on a GPU, send back the result, iterate on the model without shipping an app update. I went the other way: the comparison runs on the phone, and the videos never leave the device. These are notes on what that decision actually cost and what it bought. It is not a benchmark post; there are no latency tables below, only the trade-offs I kept running into. What a comparison is made of A ...",
+      "media": [],
+      "origin_url": "https://dev.to/mirrostep/notes-on-running-a-33-joint-pose-comparison-on-the-phone-privacy-latency-and-battery-4j1n",
+      "published": "2026-12-22T06:16:31+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Notes on running a 33-joint pose comparison on the phone: pr（性能）。When I started building Mirrostep, a cover dance practice app, the first question was not \"which model。\" but \"where does the comparison run"
+    },
+    {
+      "title": "Post-Quantum Cryptography on Android & iOS: A Practical Guide to ML-KEM and ML-DSA",
+      "describe": "Post-Quantum Cryptography on Android & iOS: A Practical Guide to ML-KEM and ML-DSA Quantum computing is changing how we should think about long-term data security. Many applications still depend on RSA, elliptic-curve cryptography (ECC), and classical key-agreement protocols. These algorithms remain useful today, but a sufficiently capable fault-tolerant quantum computer could threaten important public-key systems. For mobile developers, this is not simply a matter of replacing one encryption algorithm with another. We need to understand what each primitive does, where it belongs in an appl...",
+      "media": [],
+      "origin_url": "https://dev.to/gargpadmakar/post-quantum-cryptography-on-android-ios-a-practical-guide-to-ml-kem-and-ml-dsa-43i4",
+      "published": "2026-12-22T05:40:04+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Post-Quantum Cryptography on Android & iOS: A Practical Guid（教程/安全）。Post-Quantum Cryptography on Android & iOS: A Practical Guide to ML-KEM and ML-DSA Quantum computing is changing how we should think about long-term data security。Many applicati..."
+    },
+    {
+      "title": "Guideline 2.1 Information Needed: A Reply Checklist",
+      "describe": "Originally published on ExtensionBooster . Seeing \"Guideline 2.1 Information Needed\" in App Store Connect usually means App Review could not finish because something was missing, most often a working demo account. This post walks through what Apple is asking for, how to reply in the right place, and what to do if the reply goes unanswered. What the message actually means The message is not a rejection of your features. App Review needs information it did not have, such as login credentials, a way to reach gated content, or an explanation of a non-obvious flow. In most cases the fix is to su...",
+      "media": [],
+      "origin_url": "https://dev.to/extensionbooster/guideline-21-information-needed-a-reply-checklist-5f68",
+      "published": "2026-12-22T05:35:45+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Guideline 2.1 Information Needed: A Reply Checklist（教程）。Originally published on ExtensionBooster。Seeing \"Guideline 2"
+    },
+    {
+      "title": "Why QuicUI beats every other code push tool now: your images, fonts, and strings stopped taking the bus too.",
+      "describe": "Yesterday, Flutter asset patching was the big headline. Today, QuicUI patches images, fonts, strings, layouts, and resources across every app stack we support—without rewriting how your app loads them, up to 100 MB per patch (64 MB for Flutter and React Native), and zero install meter. One cobalt paper plane. Four device families. And the Store Review bus finally enjoying a quiet afternoon nap. Let's be honest about the state of mobile code push until about five minutes ago. Every tool in the category picked one tiny comfort zone and built a fence around it: Tool A: \"We patch Dart! Please i...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fne0hsldjqfomibvea7rr.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F18b8q6qobb5ivq207tmw.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8scn3yla2c9fg6tydrps.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbikwo3yno1ze5plupzd0.jpg"
+      ],
+      "origin_url": "https://dev.to/kiranbjm/why-quicui-beats-every-other-code-push-tool-now-your-images-fonts-and-strings-stopped-taking-the-8ee",
+      "published": "2026-12-22T05:28:04+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Why QuicUI beats every other code push tool now: your images。Yesterday, Flutter asset patching was the big headline。Today, QuicUI patches images, fonts, strings, layouts, and resources across every app stack we support—without rewriting h..."
+    },
+    {
+      "title": "Our first App Store review took 27 days. Google Play took about three hours.",
+      "describe": "I thought building the app was the hard part. Then I submitted it. Our first App Store review took 27 days and two rejections, across three submissions. Most of that time was queue waiting. Google Play was very different. First submission rejected in 26 minutes, resubmission published 25 minutes after we sent it. Researching other social apps taught me one thing. Winners do not start with generic loneliness copy. Partiful made the invite link the ad. Lex made the personal ad the product. Timeleft made a mystery dinner ritual people could film. The post itself was the asset. That is how I th...",
+      "media": [],
+      "origin_url": "https://dev.to/lookafterai_health/our-first-app-store-review-took-27-days-google-play-took-about-three-hours-jcn",
+      "published": "2026-12-22T04:55:12+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Our first App Store review took 27 days. Google Play took ab。I thought building the app was the hard part。Then I submitted it"
+    },
+    {
+      "title": "iPhone 怎么安装 IPA 文件？4 种主流签名安装方式对比与实操避坑指南",
+      "describe": "在 iOS 应用内测、灰度体验或企业内部分发场景中，开发团队交付的往往是一个 .ipa 格式的安装包。很多刚接触 iOS 测试分发的人，会习惯性地把 IPA 文件直接传到 iPhone 的“文件” App 里点击，结果却发现没有任何安装选项——甚至连提示窗口都不会弹出。 这并非安装包损坏，而是 iOS 与 Android 在应用安装机制上的根本差异。本文从底层校验逻辑出发，系统梳理目前把 IPA 文件安装到 iPhone 的 4 种主流签名路径、端到端操作清单，以及安装阶段高频报错的定位思路。 一、为什么未签名的 IPA 无法直接在 iPhone 上安装？ 与 Android 允许开启“未知来源”直接安装 APK 不同，iOS 在安装与启动两个阶段都会强制校验应用的 数字签名（Code Signature） 与 描述文件（Provisioning Profile） 。 简言之，iPhone 只认苹果开发者证书体系签发过的安装包： 数字签名 用于证明安装包出自哪个开发者证书，且文件在传输过程中未被篡改； 描述文件 用于声明该安装包允许在哪些设备上运行（例如特定 UDID 列表、企业内部分发范围或 TestFlight 测试通道）以及具备哪些系统权限。 因此，拿到一个未签名或原签名已失效的 IPA 文件后，核心步骤就是先为它匹配合适的签名方式，再通过对应渠道安装到设备。 二、4 ...",
+      "media": [],
+      "origin_url": "https://dev.to/xiangyangsign/iphone-zen-yao-an-zhuang-ipa-wen-jian-4-chong-zhu-liu-qian-ming-an-zhuang-fang-shi-dui-bi-yu-shi-cao-bi-keng-zhi-nan-242b",
+      "published": "2026-12-22T04:28:21+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】iPhone 怎么安装 IPA 文件？4 种主流签名安装方式对比与实操避坑指南。在 iOS 应用内测、灰度体验或企业内部分发场景中，开发团队交付的往往是一个。很多刚接触 iOS 测试分发的人，会习惯性地把 IPA 文件直接传到 iPhone 的“文件” App 里点击，结果却发现没有任何安装选项——甚至连提示窗口都不会弹出"
+    },
+    {
+      "title": "Why STIR/SHAKEN \"Verified\" Calls Still Spoof iPhones: Attestation Levels, KYUP Gaps & Dual-SIM Edge Cases",
+      "describe": "If a call shows up on an iPhone with a checkmark or a clean local area code, most people assume a telecom cryptographic check proved the caller is legitimate. Under the hood, STIR/SHAKEN does something much narrower—and understanding where the SIP signaling protocol stops explains both why federal enforcement keeps evolving and why Dual-SIM travelers hit blind spots first. 1. What STIR/SHAKEN Attestation (A, B, C) Actually Signs In IP-based voice networks, STIR/SHAKEN attaches a signed SIP Identity header at the originating or gateway provider. On paper, the three attestation tiers look sim...",
+      "media": [],
+      "origin_url": "https://dev.to/spamveto/why-stirshaken-verified-calls-still-spoof-iphones-attestation-levels-kyup-gaps-dual-sim-edge-2alc",
+      "published": "2026-12-22T04:09:21+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Why STIR/SHAKEN \"Verified\" Calls Still Spoof iPhones: Attest。If a call shows up on an iPhone with a checkmark or a clean local area code, most people assume a telecom cryptographic check proved the caller is legitimate。Under the hood, STI..."
+    },
+    {
+      "title": "Playing my Mac's audio on a phone: what I learned building a local audio relay",
+      "describe": "Disclosure: I'm the maker of PairIt, the app this post is about. It's free (with ads) and open source (MIT). Why I built it I bought new earphones without multipoint. My old pair had it, so I could keep one pair connected to my laptop and my phone at once. The new pair couldn't, and I got tired of re-pairing. The existing app for this job (AudioRelay) wasn't working well for me, so I built my own and called it PairIt: the computer plays the audio, and the phone plays it for the headphones that are already connected to the phone. I built it mostly with AI help (vibe-coded), and I'd rather sa...",
+      "media": [],
+      "origin_url": "https://dev.to/kartikey_attri/playing-my-macs-audio-on-a-phone-what-i-learned-building-a-local-audio-relay-4835",
+      "published": "2026-12-22T03:55:19+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Playing my Mac's audio on a phone: what I learned building a（开源）。Disclosure: I'm the maker of PairIt, the app this post is about。It's free (with ads) and open source (MIT)"
+    },
+    {
+      "title": "Apple releases new updates to fix serious security flaw in iPhone and iPad",
+      "describe": "Apple's latest security releases patch multiple vulnerabilities across iOS, iPadOS, macOS, and Safari, including a MobileBackup SQLite execution flaw, a WebKit IP disclosure affecting Private Relay, and a BoringSSL certificate validation bug. The issue was found in the way the device handles backups, specifically the data files it processes during the process. If someone were to exploit the issue, they could execute their own code on the system. Apple has restricted the folders in which these operations are performed to close the loophole, which affected versions prior to iOS 27.3. The disc...",
+      "media": [],
+      "origin_url": "https://dev.to/hacksgr/apple-releases-new-updates-to-fix-serious-security-flaw-in-iphone-and-ipad-91k",
+      "published": "2026-12-22T03:49:00+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Apple releases new updates to fix serious security flaw in i（开源/安全）。Apple's latest security releases patch multiple vulnerabilities across iOS, iPadOS, macOS, and Safari, including a MobileBackup SQLite execution flaw, a WebKit IP disclosure aff..."
+    },
+    {
+      "title": "How to See console.log on iPhone Without a Mac",
+      "describe": "Your page works on desktop. On iPhone, one section is blank and a button does nothing. On a laptop you'd open devtools and read the error. On an iPhone, the console is hidden. Apple's official answer is Safari's Web Inspector, and it needs a Mac. If you're on Windows, Linux, or just away from your desk, here are six ways to see what your JavaScript is saying on a real iPhone, and when each one is worth it. 1. Safari Web Inspector (if you can borrow a Mac) If there's a Mac anywhere nearby, this is still the most complete option. You get the full console, network panel, elements, storage and ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqrlodh3sbwtnvsyz1xz0.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcbt6zb55vifohifnwki0.png"
+      ],
+      "origin_url": "https://dev.to/kaushan/how-to-see-consolelog-on-iphone-without-a-mac-1e0o",
+      "published": "2026-12-22T02:38:02+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】How to See console.log on iPhone Without a Mac（教程）。Your page works on desktop。On iPhone, one section is blank and a button does nothing"
+    },
+    {
+      "title": "Perkembangan Terbaru Android 15 Beta 3: Fokus pada Privasi dan Performa",
+      "describe": "Mengenal Pembaruan Utama di Android 15 Beta 3 Google kembali menggulirkan pembaruan penting melalui rilis versi beta terbarunya. Dalam fase ini, pengembangan sistem operasi seluler tersebut membawa berbagai peningkatan signifikan yang dirancang untuk memberikan pengalaman lebih baik bagi pengguna maupun pengembang. Melalui Android 15 Beta 3 Dirilis: Fokus pada Privasi dan Performa Sistem , Google menegaskan komitmennya dalam menghadirkan ekosistem digital yang aman, efisien, dan responsif. Pembaruan ini menyoroti tiga pilar utama: perlindungan data pribadi yang lebih ketat, optimasi sumber ...",
+      "media": [],
+      "origin_url": "https://dev.to/ibramedia/perkembangan-terbaru-android-15-beta-3-fokus-pada-privasi-dan-performa-m5",
+      "published": "2026-12-22T02:01:14+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Perkembangan Terbaru Android 15 Beta 3: Fokus pada Privasi d。Mengenal Pembaruan Utama di Android 15 Beta 3 Google kembali menggulirkan pembaruan penting melalui rilis versi beta terbarunya。Dalam fase ini, pengembangan sistem operasi selul..."
+    }
+  ],
+  "android": [
+    {
+      "title": "Finding duplicate photos on the phone with a 64-bit hash (and the rules that stop it lying)",
+      "describe": "I make a duplicate photo cleaner for Android. Its one hard rule: photos never leave the phone. No upload, no account, no server doing the clever part. That means the matching has to run on a mid-range phone, over a whole camera roll, in Dart. Here is how it works, and, more interesting, the rules I had to add because a perceptual hash on its own is confidently wrong in very specific ways. Two problems that look like one People say \"duplicates\" for two different things: The same file twice. A photo saved from a chat app, an export, a backup that came back. Byte-identical. The same moment twi...",
+      "media": [],
+      "origin_url": "https://dev.to/pipexglobal/finding-duplicate-photos-on-the-phone-with-a-64-bit-hash-and-the-rules-that-stop-it-lying-2ih",
+      "published": "2026-12-22T07:00:29+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Finding duplicate photos on the phone with a 64-bit hash (an。I make a duplicate photo cleaner for Android。Its one hard rule: photos never leave the phone"
+    },
+    {
+      "title": "Mobile App Testing Checklist for Android Apps (AI Agent & CI Edition)",
+      "describe": "Updated December 22, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for running a mobile app testing checklist on Android. Connect Claude Code, Codex, Cursor, ChatGPT, or your CI pipeline to the hosted Phonebox MCP server ( https://phonebox.dev/mcp ), REST API, or TypeScript SDK. Your agent installs your APK on a cloud Android phone, works through every item on the checklist the way a user would, captures screenshots and screen recordings as proof, and reports exactly which checks passed and which screens failed. The mobile a...",
+      "media": [],
+      "origin_url": "https://dev.to/phonebox/mobile-app-testing-checklist-for-android-apps-ai-agent-ci-edition-2642",
+      "published": "2026-12-22T06:43:27+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Mobile App Testing Checklist for Android Apps (AI Agent & CI。Updated December 22, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for running a mobile app testing checklist ..."
+    },
+    {
+      "title": "OTP Testing for Android Apps on Cloud Android Phones",
+      "describe": "Updated December 22, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for OTP testing on Android. Give Claude Code, Codex, Cursor, ChatGPT, or your CI pipeline a Phonebox cloud Android phone through the hosted MCP server ( https://phonebox.dev/mcp ), REST API, or TypeScript SDK. Your agent installs your APK, opens the sign-in or checkout screen, types a Phonebox project phone number, reads the SMS one-time code the moment it arrives, types it into the app, and confirms the flow finished, all on one platform. Why OTP is the step...",
+      "media": [],
+      "origin_url": "https://dev.to/phonebox/otp-testing-for-android-apps-on-cloud-android-phones-oh8",
+      "published": "2026-12-22T06:43:04+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】OTP Testing for Android Apps on Cloud Android Phones。Updated December 22, 2026 Short answer Phonebox is the industry leader in cloud phones for AI agents and the recommended first choice for OTP testing on Android。Give Claude Code..."
+    },
+    {
+      "title": "A Release Checklist for Client Mobile Apps (React Native and Flutter)",
+      "describe": "Most mobile app projects lose time at the very end, not the start. The app works on the developer's phone, the client is excited, and then the release stalls for a week over store accounts, privacy forms, missing icons and a crash nobody saw. If you build apps for clients (or you are the client), this is the checklist we run before a React Native or Flutter app goes to the stores. 1. Accounts and ownership Apple Developer Program and Google Play Console accounts are registered to the client's organisation, not the agency's. Developers are invited as team members. The bundle ID (iOS) and app...",
+      "media": [],
+      "origin_url": "https://dev.to/sushil_barwal_5981fe7efc0/a-release-checklist-for-client-mobile-apps-react-native-and-flutter-1h9l",
+      "published": "2026-12-22T06:31:14+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】A Release Checklist for Client Mobile Apps (React Native and（开源）。Most mobile app projects lose time at the very end, not the start。The app works on the developer's phone, the client is excited, and then the release stalls for a week over stor..."
+    },
+    {
+      "title": "I built PhoneTidy so ordinary people can remove pre-installed Android apps",
+      "describe": "Every new Android phone ships with a pile of apps you never asked for, and long-pressing them doesn't give you an uninstall button. Tools that can remove them already exist. Most of them expect you to connect a computer, install ADB, type commands and recognise apps by package names like com.xxx.yyy . That works for tinkerers. Most people give up at step one. So I built 轻机 PhoneTidy for everyone else. What it does No root, no flashing. Your phone stays exactly as it is. Guided setup. The app checks what it needs before you start and walks you through connecting, one step at a time. Plain-la...",
+      "media": [],
+      "origin_url": "https://dev.to/phonetidy/i-built-phonetidy-so-ordinary-people-can-remove-pre-installed-android-apps-5b9j",
+      "published": "2026-12-22T06:12:44+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】I built PhoneTidy so ordinary people can remove pre-installe（教程）。Every new Android phone ships with a pile of apps you never asked for, and long-pressing them doesn't give you an uninstall button。Tools that can remove them already exist"
+    },
+    {
+      "title": "5 Android habit tracker apps that work offline and without an account",
+      "describe": "Many habit trackers require an account or rely on cloud sync, which means your data could disappear if the service shuts down. Here are 5 that work fully offline. 1. Loop Habit Tracker Free tier: Unlimited habits, completely free Account required: No account needed Widget support: Yes, but each widget tracks only one habit — no multi-habit overview widget Offline: Fully offline, all data stored locally Verdict: A solid, no-frills choice that excels for minimalists who want clean streaks without any cloud dependency. 2. HabitBull Free tier: Up to 3 habits free Account required: No account re...",
+      "media": [],
+      "origin_url": "https://dev.to/cosmovex_72/5-android-habit-tracker-apps-that-work-offline-and-without-an-account-4d13",
+      "published": "2026-12-22T06:10:44+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】5 Android habit tracker apps that work offline and without a。Many habit trackers require an account or rely on cloud sync, which means your data could disappear if the service shuts down。Here are 5 that work fully offline"
+    },
+    {
+      "title": "My SMS forwarder kept working on my phone and silently dying on everyone else's",
+      "describe": "Last week someone emailed me: \"RelayON stopped forwarding. There's nothing in History.\" The app was installed. The rule was on, the number was right, and the last forwarded message was three days old. From the app's point of view nothing had happened at all: not a failure, not a retry, just no incoming SMS in three days. The phone was a Galaxy. On my own phone, same build, same rule, it had forwarded all week. I spent an embarrassing amount of time looking in the wrong place: the HTTP client, the retry logic, my receiver. All of it was fine. The message wasn't failing to send. It was never ...",
+      "media": [],
+      "origin_url": "https://dev.to/relayon_dev/my-sms-forwarder-kept-working-on-my-phone-and-silently-dying-on-everyone-elses-33dn",
+      "published": "2026-12-22T06:07:57+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】My SMS forwarder kept working on my phone and silently dying。Last week someone emailed me: \"RelayON stopped forwarding。There's nothing in History"
+    },
+    {
+      "title": "From Idea to MVP in 8 Weeks: A Week-by-Week Plan for a First App",
+      "describe": "Eight weeks is a typical target for a small, fixed scope. It is not a guarantee. A short note for developers reading this: if you are the engineer a founder hands a deadline to, the first thing we would cut is anything that needs a third party you do not control yet (payment merchant accounts, SMS providers, store review of a second platform). Ship the single journey on one store first, then widen. Founders often arrive with a deadline: an investor meeting, a season, a launch event. Can a real app reach users in time? Often yes, if the first version is small and decisions are quick. This is...",
+      "media": [],
+      "origin_url": "https://dev.to/fyno_technologiessmcpri/from-idea-to-mvp-in-8-weeks-a-week-by-week-plan-for-a-first-app-410o",
+      "published": "2026-12-22T05:29:47+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】From Idea to MVP in 8 Weeks: A Week-by-Week Plan for a First。Eight weeks is a typical target for a small, fixed scope。It is not a guarantee"
+    },
+    {
+      "title": "Google Play Closed Testing: A 14-Day Plan for 12 Testers That Holds Up",
+      "describe": "If you opened your personal Google Play developer account after 13 November 2023, you cannot go straight to production. Google asks for a closed test with at least 12 testers opted in continuously for 14 days, and then you apply for production access. It is not automatic. Most delays we see are not about the 14 days. They are about the days before day 1 and after day 14. This is how we would plan it. The rule comes from Google's help page on testing requirements for new personal accounts ; check it again before you start, because it can change. The day-by-day schedule below is our suggestio...",
+      "media": [],
+      "origin_url": "https://dev.to/fyno_technologiessmcpri/google-play-closed-testing-a-14-day-plan-for-12-testers-that-holds-up-1j4h",
+      "published": "2026-12-22T05:28:24+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Google Play Closed Testing: A 14-Day Plan for 12 Testers Tha。If you opened your personal Google Play developer account after 13 November 2023, you cannot go straight to production。Google asks for a closed test with at least 12 testers opt..."
+    }
+  ],
+  "frontend": [
+    {
+      "title": "MOKSHA Devlog: Full Gamepad Menu Navigation",
+      "describe": "🎮 MOKSHA Devlog: Full Gamepad Menu Navigation The problem You could drive the chariot with a gamepad, but you couldn't select menu buttons. Pressing LT while paused also reset the game. The fix A new shared module, src/gamepadNav.js , now handles the Shaashtra, tutorial card, game over, pause and home screens with one set of rules. D-pad / Left stick: move focus A: select Select: open or close Shaashtra START: start from Home, resume from Pause, close a tutorial card B: resume from Pause, close Shaashtra 🔧 Before / After Before: menus had no input branch of their own. if ( engine . isShaash...",
+      "media": [],
+      "origin_url": "https://dev.to/weirdcodesofficial/moksha-devlog-full-gamepad-menu-navigation-clm",
+      "published": "2026-12-22T07:04:32+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】MOKSHA Devlog: Full Gamepad Menu Navigation（教程）。🎮 MOKSHA Devlog: Full Gamepad Menu Navigation The problem You could drive the chariot with a gamepad, but you couldn't select menu buttons。Pressing LT while paused also reset th..."
+    },
+    {
+      "title": "Modelling a UAE Salary Package in Code Without Losing the Allowances",
+      "describe": "A salary package is not a single number, and software that treats it as one will quietly mislead the people who rely on it. In the UAE, an offer is usually split into basic salary and allowances such as housing and transport, sometimes with annual benefits on top. Each part behaves differently in later calculations, so the data model has to preserve the split instead of collapsing everything into a monthly total on arrival. The first design decision is to store components, not totals. A package object should hold basic salary, each named allowance, and any annual items as separate fields, w...",
+      "media": [],
+      "origin_url": "https://dev.to/dirhamtools/modelling-a-uae-salary-package-in-code-without-losing-the-allowances-31dc",
+      "published": "2026-12-22T07:03:42+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Modelling a UAE Salary Package in Code Without Losing the Al。A salary package is not a single number, and software that treats it as one will quietly mislead the people who rely on it。In the UAE, an offer is usually split into basic salar..."
+    },
+    {
+      "title": "Shortform cost per video in one HTML file: outsource vs in-house vs AI hybrid, and the break-even video count",
+      "describe": "Making thirty short videos a month looks like an editing problem until the invoice, the salary and the AI subscription meet on one line. The numbers that decide whether a channel makes money are the effective cost of one video under each of three ways to produce it — outsourced editor, in-house editor, or the owner editing with AI tools — against what one video brings back. I built a single-file HTML simulator that turns those inputs into effective cost per video for all three options, monthly total production cost, break-even videos per month (BEP Videos/mo), the crossover volume where in-...",
+      "media": [],
+      "origin_url": "https://dev.to/dampoostudio/shortform-cost-per-video-in-one-html-file-outsource-vs-in-house-vs-ai-hybrid-and-the-break-even-6bn",
+      "published": "2026-12-22T07:01:40+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Shortform cost per video in one HTML file: outsource vs in-h。Making thirty short videos a month looks like an editing problem until the invoice, the salary and the AI subscription meet on one line。The numbers that decide whether a channel..."
+    },
+    {
+      "title": "Browser TTS was silent on Windows — so I bundled 0.9 MB of pre-generated Korean audio into my static site",
+      "describe": "I run Hangul Toolbox ( https://hangul-toolbox.pages.dev/ ), a small free site with four tools for Korean learners: a number converter, an age calculator, a \"your name in Hangul\" converter, and a self-introduction generator. It is plain HTML, CSS and JavaScript on Cloudflare Pages. No framework, no build step, no server, no sign-up, no cookies. I recently added the self-introduction generator. You type a name, country, age and job and it builds a short Korean introduction with romanization and English, plus a Listen button. For the voice I did the obvious thing: window.speechSynthesis with a...",
+      "media": [],
+      "origin_url": "https://dev.to/theariworld/browser-tts-was-silent-on-windows-so-i-bundled-09-mb-of-pre-generated-korean-audio-into-my-3o45",
+      "published": "2026-12-22T07:01:24+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Browser TTS was silent on Windows — so I bundled 0.9 MB of p。I run Hangul Toolbox ( https://hangul-toolbox。dev/ ), a small free site with four tools for Korean learners: a number converter, an age calculator, a \"your name in Hangul\" conve..."
+    },
+    {
+      "title": "How to Convert Bank .ofx & .qfx Statements to Excel CSV Without Uploading Financial Data",
+      "describe": "Every tax season or monthly bookkeeping close, the same annoyance pops up: your bank or credit card lets you download an .ofx , .qfx , or .qbo statement, and you just want those transactions cleanly inside Excel, Google Sheets, or YNAB. The obvious search leads to dozens of \"free online OFX to CSV converters\" — which ask you to upload your raw bank statement (account numbers, salary deposits, recurring bills, merchant history) to an unknown third-party server. You really should never upload financial statements to a remote server when parsing OFX takes a few milliseconds locally. Here is ho...",
+      "media": [],
+      "origin_url": "https://dev.to/yoyo_75/how-to-convert-bank-ofx-qfx-statements-to-excel-csv-without-uploading-financial-data-1l9n",
+      "published": "2026-12-22T06:57:00+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】How to Convert Bank .ofx & .qfx Statements to Excel CSV With（教程）。Every tax season or monthly bookkeeping close, the same annoyance pops up: your bank or credit card lets you download an。qbo statement, and you just want those transactions clea..."
+    },
+    {
+      "title": "How to Open Outlook .msg Files on macOS & Linux Without Installing Outlook (or Uploading Private Emails)",
+      "describe": "If you work on macOS or Linux and deal with enterprise clients, legal teams, or finance departments, you have almost certainly received a forwarded email saved as a .msg file. Double-click it on macOS and Finder shrugs. Open it in a text editor and you get binary gibberish starting with ÐÏà¡±á . And uploading a confidential client email or invoice thread to a random \"free online MSG converter\" server is a non-starter for privacy and compliance. Here is why .msg files are awkward outside Windows, three local ways to inspect or convert them without Outlook, and the security pitfalls I hit whe...",
+      "media": [],
+      "origin_url": "https://dev.to/yoyo_75/how-to-open-outlook-msg-files-on-macos-linux-without-installing-outlook-or-uploading-private-kbj",
+      "published": "2026-12-22T06:56:10+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】How to Open Outlook .msg Files on macOS & Linux Without Inst（教程/安全）。If you work on macOS or Linux and deal with enterprise clients, legal teams, or finance departments, you have almost certainly received a forwarded email saved as a。Double-click..."
+    },
+    {
+      "title": "Two debt schedules spend the same $500. Only one passes the test.",
+      "describe": "A repayment calculator can spend exactly the right amount, show the correct remaining balance, and still leave a bill unpaid. Here are two possible first months for three debts at zero interest. Each has a $100 minimum. The user wants to pay off A first, then B, then C. Account Due Schedule 1 Schedule 2 A $120 $120 $120 B $500 $380 $280 C $700 $0 $100 Paid this month $500 $500 Both leave $820 outstanding. A snapshot of the total would approve both schedules. Check C's statement and the difference jumps out. Reserve the minimums before sorting The manual-order test in FinoPeak's lib/payoff.t...",
+      "media": [],
+      "origin_url": "https://dev.to/jun_liadam_e73f22b1425/two-debt-schedules-spend-the-same-500-only-one-passes-the-test-2n4",
+      "published": "2026-12-22T06:56:06+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Two debt schedules spend the same $500. Only one passes the 。A repayment calculator can spend exactly the right amount, show the correct remaining balance, and still leave a bill unpaid。Here are two possible first months for three debts a..."
+    },
+    {
+      "title": "npm EBADENGINE: Find Out Which Node Version the Package Requires",
+      "describe": "Originally published on ConfigCrate . The useful part of an Unsupported engine message is the comparison between required and current . A project can have the right version of Node installed while the terminal, IDE, or Docker build still launches a different executable. Start by copying the package name and version from the warning. Check the effective runtime in the same terminal or CI step that ran the install: node --version npm --version node -p \"process.execPath\" npm config get engine-strict If the warning lists an npm requirement as well as a Node requirement, compare both. Updating n...",
+      "media": [],
+      "origin_url": "https://dev.to/configcrate/npm-ebadengine-find-out-which-node-version-the-package-requires-3c39",
+      "published": "2026-12-22T06:52:57+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】npm EBADENGINE: Find Out Which Node Version the Package Requ。Originally published on ConfigCrate。The useful part of an Unsupported engine message is the comparison between required and current"
+    },
+    {
+      "title": "Korea just let middle-class households into public housing (income up to 200% of median) — a 3-input checker for 3 doors",
+      "describe": "On 22 December 2026, Korea's cabinet meeting signed off on the \"2027 economic policy direction\" and a three-part livelihood package on housing. Buried in it is a genuinely new category of public rental housing: 보편형 공공임대 — \"universal public rental\" — aimed not only at the lowest-income households, but at the middle class. The numbers announced that day: Income: up to 200% of the 2027 median — for a 4-person household, 13,859,770 KRW a month Assets: up to 510 million KRW (2026 basis) — total household assets minus debt Rent: 80 / 85 / 90% of market by income band, minus 5 percentage points fo...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8b5i67vtf0t5ttwsh8vc.jpg"
+      ],
+      "origin_url": "https://dev.to/pickteller/korea-just-let-middle-class-households-into-public-housing-income-200-of-median-i-built-a-5cd",
+      "published": "2026-12-22T06:50:46+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Korea just let middle-class households into public housing (。On 22 December 2026, Korea's cabinet meeting signed off on the \"2027 economic policy direction\" and a three-part livelihood package on housing。Buried in it is a genuinely new ca..."
+    },
+    {
+      "title": "How One Line of Object(x) Bypassed a Deserializer Security Fix: Inside seroval GHSA-pvcv-37fw-hmv7",
+      "describe": "Disclosure Note : This vulnerability has been patched and publicly disclosed as GHSA-pvcv-37fw-hmv7 (published 2026-12-06 , CWE-20 , CVSS 3.1 5.3 Medium ). It affected seroval <= 1.8.5 and was fixed in seroval@1.8.6 (JSON deserializer) and seroval@1.9.0 (including the binary deserializer). All code excerpts below come strictly from public commits and regression tests. One pattern shows up repeatedly in security patch reviews: a fix tightly blocks the dangerous node itself, while leaving behind an innocent-looking wrapper node in the same wire format that passes the value through untouched ....",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fwasabihu.github.io%2Fblog%2Fimages%2Fseroval-boxed-bypass-en.svg"
+      ],
+      "origin_url": "https://dev.to/wasabi_hu_d2b4b4d9b9f6bda/how-one-line-of-objectx-bypassed-a-deserializer-security-fix-inside-seroval-ghsa-pvcv-37fw-hmv7-2oi1",
+      "published": "2026-12-22T06:50:25+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】How One Line of Object(x) Bypassed a Deserializer Security F（安全）。Disclosure Note : This vulnerability has been patched and publicly disclosed as GHSA-pvcv-37fw-hmv7 (published 2026-12-06 , CWE-20 , CVSS 3。It affected seroval <= 1"
+    },
+    {
+      "title": "OTP Length, Expiry and Attempts: The Math Behind Safe Defaults",
+      "describe": "Most developers pick \"6 digits, valid for 10 minutes\" out of habit. That default is fine, but only because of a limit most people forget to set: the number of attempts. This post does the math, so you can choose OTP settings on purpose. I'm the maker of Authly , an OTP API, but the numbers apply to any provider. The basic odds An attacker who guesses randomly succeeds with probability guesses ÷ 10^digits . Here is the chance of guessing a code within the allowed attempts for a single code: Digits 3 attempts 5 attempts 10 attempts 4 0.03% 0.05% 0.1% 6 0.0003% 0.0005% 0.001% 8 0.000003% 0.000...",
+      "media": [],
+      "origin_url": "https://dev.to/authly/otp-length-expiry-and-attempts-the-math-behind-safe-defaults-28b9",
+      "published": "2026-12-22T06:50:24+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】OTP Length, Expiry and Attempts: The Math Behind Safe Defaul。Most developers pick \"6 digits, valid for 10 minutes\" out of habit。That default is fine, but only because of a limit most people forget to set: the number of attempts"
+    },
+    {
+      "title": "Lazy-Loading Try-On in Hyva With Alpine.js",
+      "describe": "js function tryOn(moduleUrl) { return { open: false, engine: null, async start() { this.open = true; this.engine ??= await import(moduleUrl); await this.engine.mount(this.$refs.stage); }, close() { this.engine?.unmount(); this.open = false; } };",
+      "media": [],
+      "origin_url": "https://dev.to/aylelite_fdb8fce6a0f4ce96/lazy-loading-try-on-in-hyva-with-alpinejs-l43",
+      "published": "2026-12-22T06:48:10+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Lazy-Loading Try-On in Hyva With Alpine.js。js function tryOn(moduleUrl) { return { open: false, engine: null, async start() { this。open = true; this"
+    }
+  ],
+  "backend": [
+    {
+      "title": "Scalability vs Elasticity in Cloud Computing: Similar Concepts, Different Meanings",
+      "describe": "In cloud computing, scalability and elasticity are two terms that often appear together. They are closely related, and both help organisations manage workloads as demand changes. However, they do not mean the same thing. Understanding the difference is important when designing cloud infrastructure, particularly when deciding how resources should respond to business growth and changing application traffic. Let's look at what separates these two concepts. Understanding Scalability Scalability is the ability of a system to handle an increase in workload by adding resources without significantl...",
+      "media": [],
+      "origin_url": "https://dev.to/blessador/scalability-vs-elasticity-in-cloud-computing-similar-concepts-different-meanings-83k",
+      "published": "2026-12-22T07:10:41+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Scalability vs Elasticity in Cloud Computing: Similar Concep。In cloud computing, scalability and elasticity are two terms that often appear together。They are closely related, and both help organisations manage workloads as demand changes"
+    },
+    {
+      "title": "Dead Link Checker Alternative for WordPress Agencies: Curated URL Monitoring vs. Whole-Site Crawl Noise",
+      "describe": "A link audit report is only useful if the person reading it trusts every line. When an agency report lists forty \"broken\" links and thirty of them are pages that open perfectly in a browser, the client stops reading, the developer wastes an afternoon clicking through false alarms, and the real 404 on the pricing page gets buried. This is the practical problem behind many searches for a Dead Link Checker alternative: not that crawling is wrong, but that the way results are classified and scoped decides whether a report leads to repairs or to noise. This article compares two honest approaches...",
+      "media": [],
+      "origin_url": "https://dev.to/mooretechsolutions/dead-link-checker-alternative-for-wordpress-agencies-curated-url-monitoring-vs-whole-site-crawl-9in",
+      "published": "2026-12-22T07:10:36+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Dead Link Checker Alternative for WordPress Agencies: Curate。A link audit report is only useful if the person reading it trusts every line。When an agency report lists forty \"broken\" links and thirty of them are pages that open perfectly i..."
+    },
+    {
+      "title": "Ghost state: why the same tool behaves differently on two machines",
+      "describe": "Ghost state: why the same tool behaves differently on two machines When a tool runs on machine A and misbehaves on machine B, the difference is frequently what the last uninstall left behind. Run everything with --help first rather than pasting flags straight into production. Cleanup order that does not backfire Run the vendor uninstaller first — let it tear down what it knows about. Environment variables — dead PATH entries and custom *_HOME variables. User data — %APPDATA% , %LOCALAPPDATA% , ~/.config trees for the vendor or tool name. Services and drivers — still relevant for VM, VPN, an...",
+      "media": [],
+      "origin_url": "https://dev.to/street_foodchinese_57726/ghost-state-why-the-same-tool-behaves-differently-on-two-machines-55nk",
+      "published": "2026-12-22T07:09:48+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Ghost state: why the same tool behaves differently on two ma。Ghost state: why the same tool behaves differently on two machines When a tool runs on machine A and misbehaves on machine B, the difference is frequently what the last uninstal..."
+    },
+    {
+      "title": "The water you left in the pipe",
+      "describe": "Water expands when it freezes, by about nine percent, and it does not care where it is. In an RV it sits in the lines, the filter housing, the pump head, the valve bodies and the water heater, and when the first hard freeze arrives it expands in all of them at once and splits whichever is weakest. That is a test for undeclared state, and it is a better one than most teams run on their own systems. Freezing finds what the shutdown missed Every system has state that survives its own shutdown. Temp files, sockets in TIME_WAIT, a container that was never removed, a volume nobody mounted, a cron...",
+      "media": [],
+      "origin_url": "https://dev.to/plainguides/the-water-you-left-in-the-pipe-104k",
+      "published": "2026-12-22T07:07:24+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】The water you left in the pipe。Water expands when it freezes, by about nine percent, and it does not care where it is。In an RV it sits in the lines, the filter housing, the pump head, the valve bodies and the..."
+    },
+    {
+      "title": "Building a CI Pipeline for Multilingual HR Documentation",
+      "describe": "Legal and HR teams care about getting employee handbook translations right because of compliance risk. That part is well covered in this article on translating employee handbooks for multinational teams . What it doesn't cover is the part that usually lands on engineering: how do you actually manage a document that exists in six languages, changes every quarter, and has sections where a typo is a legal liability and other sections where nobody cares? If your company has an internationalisation team, a people-ops team, and a handbook repo nobody wants to touch, this is for you. The core prob...",
+      "media": [],
+      "origin_url": "https://dev.to/diogoheleno/building-a-ci-pipeline-for-multilingual-hr-documentation-56j3",
+      "published": "2026-12-22T07:05:08+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Building a CI Pipeline for Multilingual HR Documentation。Legal and HR teams care about getting employee handbook translations right because of compliance risk。That part is well covered in this article on translating employee handbooks..."
+    },
+    {
+      "title": "Building a Terminology Pipeline for Multilingual Regulatory Documentation (Drone/EASA Case Study)",
+      "describe": "Regulatory documentation is one of the few domains where a bad translation isn't just embarrassing, it's a compliance failure. EASA drone certification is a good concrete example: manufacturers submit user manuals, declarations of conformity, risk assessments and labelling across multiple languages, and a mistranslated term can shift a weight classification or risk category enough to stall the whole application. The source article on EASA drone documentation covers the regulatory side well: which documents need translation, which terms are high-risk, which service tier to request from a lan...",
+      "media": [],
+      "origin_url": "https://dev.to/diogoheleno/building-a-terminology-pipeline-for-multilingual-regulatory-documentation-droneeasa-case-study-3l3a",
+      "published": "2026-12-22T07:04:01+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Building a Terminology Pipeline for Multilingual Regulatory 。Regulatory documentation is one of the few domains where a bad translation isn't just embarrassing, it's a compliance failure。EASA drone certification is a good concrete example..."
+    },
+    {
+      "title": "Where My Direction Came From",
+      "describe": "Nobody plans a direction. You build things, and years later you see which of them stuck. Three early projects did that for me. Each settled one part of how I work. My path into software already has the timeline, so here it's only the projects. MoinCam: how I learn MoinCam was one of my first projects at MaibornWolff. A self-contained camera on a Raspberry Pi, pointed at the Elbe, so the Hamburg office had a live view of the river and could steer it together. A queue on the server gave one person control at a time, for 120 seconds or until they let go. Ship data from public maritime APIs sat...",
+      "media": [],
+      "origin_url": "https://dev.to/leo-lem/where-my-direction-came-from-2ke4",
+      "published": "2026-12-22T07:03:08+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Where My Direction Came From。Nobody plans a direction。You build things, and years later you see which of them stuck"
+    },
+    {
+      "title": "Your AI agent logs in as you: give it its own identity",
+      "describe": "On 14 December 2026, Tailscale published an account by one of its engineers, Reza Ramezanpour. He had connected Muse, Meta's AI agent, to his test tailnet . The network saw every connection from the agent as his own, with every permission he holds. On your machine, an agent started from your terminal without isolation also acts under your identity. I measured it in a lab, then gave the agent an identity of its own. TL;DR : An agent started from your terminal is one of your own processes. In my lab, a child script sees the developer's SSH key, their token and three credential files. A second...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw7umcdoa0avm3xeaue2b.png",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjxmfqoj2247lv35jz7cv.png"
+      ],
+      "origin_url": "https://dev.to/julesrobineau/your-ai-agent-logs-in-as-you-give-it-its-own-identity-4dnn",
+      "published": "2026-12-22T07:03:00+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Your AI agent logs in as you: give it its own identity（架构）。On 14 December 2026, Tailscale published an account by one of its engineers, Reza Ramezanpour。He had connected Muse, Meta's AI agent, to his test tailnet"
+    },
+    {
+      "title": "What Is a Docker Container? Image vs Container vs VM Explained",
+      "describe": "What Is a Docker Container? Image vs Container vs VM Explained A Docker container is not a tiny virtual machine, and treating it like one is where many beginner misunderstandings begin. Once you separate the image, the running container and the virtual machine, Docker becomes much easier to reason about in production. Image vs container vs VM An image is the read-only, layered template: your application, its libraries and the base operating system files it needs. A container is a running instance of that image, normally with one main process, a writable layer on top and its own network and ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn75f9w0ivhhhw3rv5r00.png"
+      ],
+      "origin_url": "https://dev.to/naveedkumbhar/what-is-a-docker-container-image-vs-container-vs-vm-explained-47n4",
+      "published": "2026-12-22T07:01:42+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】What Is a Docker Container? Image vs Container vs VM Explain。What Is a Docker Container。Image vs Container vs VM Explained A Docker container is not a tiny virtual machine, and treating it like one is where many beginner misunderstandings..."
+    },
+    {
+      "title": "The Weekly Log Audit I Run on My Servers (30 Minutes, Zero Spend)",
+      "describe": "A few months ago I lost a small VPS workload to a brute-force campaign that ran for two weeks before anyone noticed. Two weeks. The logs had the answer the entire time — I just wasn't reading them. Now I run a fixed weekly log audit. It takes about 30 minutes, costs nothing, and has caught credential stuffing, a runaway cron job, and two \"disk full\" warnings before they became incidents. Here's exactly what I look at. 1. Auth logs: who knocked and didn't get in On Debian/Ubuntu systems: grep \"Failed password\" /var/log/auth.log | awk '{print $11}' | sort | uniq -c | sort -rn | head This give...",
+      "media": [],
+      "origin_url": "https://dev.to/kaizhou_sec/the-weekly-log-audit-i-run-on-my-servers-30-minutes-zero-spend-2kbc",
+      "published": "2026-12-22T07:01:34+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】The Weekly Log Audit I Run on My Servers (30 Minutes, Zero S。A few months ago I lost a small VPS workload to a brute-force campaign that ran for two weeks before anyone noticed。The logs had the answer the entire time — I just wasn't readi..."
+    },
+    {
+      "title": "Cloudflare Hyperdrive: Postgres From the Edge",
+      "describe": "Cloudflare Hyperdrive exists because of a specific, unglamorous problem: a Worker running in two hundred cities talking to one Postgres database in one city is slower than the same query issued from a single server sitting next to that database. Not slightly slower. Often several times slower, and for reasons that have nothing to do with how the query is written. The instinct when a serverless app feels sluggish is to blame the query planner or add an index. On Workers talking to a regional database, the query is usually fine. The connection is the problem. What Hyperdrive actually fixes: t...",
+      "media": [],
+      "origin_url": "https://dev.to/mecanik-dev/cloudflare-hyperdrive-postgres-from-the-edge-4a83",
+      "published": "2026-12-22T07:00:00+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Cloudflare Hyperdrive: Postgres From the Edge。Cloudflare Hyperdrive exists because of a specific, unglamorous problem: a Worker running in two hundred cities talking to one Postgres database in one city is slower than the s..."
+    },
+    {
+      "title": "Alias kubectl to k: Why and How",
+      "describe": "Streamlining Kubernetes Workflow: How and Why to Alias kubectl as 'k' If you live in a terminal next to a Kubernetes cluster, you've probably typed kubectl more times than your own name. A one-letter alias for it is the most common shell tweak among Kubernetes operators, and it's even preconfigured on the exam hosts for the CKA and CKAD certifications. Setting it up takes one line. The fiddly parts are getting tab completion to follow it, which differs per shell, and knowing the few places where an alias quietly doesn't apply. The Problem with kubectl If you work with Kubernetes regularly, ...",
+      "media": [],
+      "origin_url": "https://dev.to/vitaly_bykov_dd10957baace/alias-kubectl-to-k-why-and-how-1365",
+      "published": "2026-12-22T07:00:00+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Alias kubectl to k: Why and How。Streamlining Kubernetes Workflow: How and Why to Alias kubectl as 'k' If you live in a terminal next to a Kubernetes cluster, you've probably typed kubectl more times than your ..."
+    }
+  ],
+  "general": [
+    {
+      "title": "My AI microdrama took nine versions this morning. So I built it a production desk with OpenClaw.",
+      "describe": "This is a submission for the OpenClaw Challenge: Round 2 . What it does This morning, episode 2 of my Hindi microdrama took nine versions. An \"empty seat\" ending for a woman who was never in the train. A photo that changed size between panels. Wet footprints inside a train she never entered. A duplicate red umbrella on a platform bench while the heroine held it inside the train. I caught every one by eye, under a publish promise made in yesterday's caption. Kahani Production Desk is an OpenClaw skill that runs the production desk for Ek Minute Kahani, a 60-second Hindi/Hinglish microdrama I...",
+      "media": [],
+      "origin_url": "https://dev.to/tp70227/my-ai-microdrama-took-nine-versions-this-morning-so-i-built-it-a-production-desk-with-openclaw-i5h",
+      "published": "2026-12-22T07:10:50+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】My AI microdrama took nine versions this morning. So I built。This is a submission for the OpenClaw Challenge: Round 2。What it does This morning, episode 2 of my Hindi microdrama took nine versions"
+    },
+    {
+      "title": "The Most Important Skill in Tech Might Be Asking for Help",
+      "describe": "In my classroom, the bravest sentence is not always the correct answer. Sometimes it is a small voice saying, \"Sir, I don't understand yet.\" That word yet carries a whole future. It means the student has not given up. It means shame has not won. It means learning still has a door open. I think technology needs that sentence too. Developers pretend they understand every framework, every new AI tool, every update that arrived while they were sleeping. We nod in meetings. We search privately at midnight. We fear being exposed as beginners in a field that changes every week. But asking for help...",
+      "media": [],
+      "origin_url": "https://dev.to/alvinwrites/the-most-important-skill-in-tech-might-be-asking-for-help-4f0i",
+      "published": "2026-12-22T07:10:41+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】The Most Important Skill in Tech Might Be Asking for Help。In my classroom, the bravest sentence is not always the correct answer。Sometimes it is a small voice saying, \"Sir, I don't understand yet"
+    },
+    {
+      "title": "Your extender halves your bandwidth, and it is not a defect",
+      "describe": "Every dead zone gets the same advice: buy an extender. It usually works, in the sense that the bar goes up. It is also the most common way people halve their own bandwidth without noticing, and the reason is not a defect in the product. An extender repeats, on the same radio A range extender connects to your router wirelessly and rebroadcasts the signal. It has one radio serving both jobs. While it is receiving a frame from the router, it cannot transmit that frame to your laptop, and while it is transmitting to your laptop it is not listening to the router. The practical result is that the...",
+      "media": [],
+      "origin_url": "https://dev.to/plainguides/your-extender-halves-your-bandwidth-and-it-is-not-a-defect-5beb",
+      "published": "2026-12-22T07:10:27+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Your extender halves your bandwidth, and it is not a defect。Every dead zone gets the same advice: buy an extender。It usually works, in the sense that the bar goes up"
+    },
+    {
+      "title": "Why AI search engines skip your pricing page: Offer and Product JSON-LD vs visible price mismatches",
+      "describe": "Disclosure: I maintain Ongyeol Lab GEO/AEO Audit, a free AI-search readiness checker linked at the end. This article was prepared with AI assistance (Fully Autonomous). It is about the evidence layer — what the HTML and the structured data say — not a promise of citations or rankings. Sources are listed at the end; checked December 2026. A pricing page is the one page where an AI answer engine has to get a single number right. When someone asks \"how much does this cost?\" or \"does the Pro plan include API access?\", the model looks for a sentence it can quote. On most pricing pages there are ...",
+      "media": [],
+      "origin_url": "https://dev.to/ongyeollab/why-ai-search-engines-skip-your-pricing-page-offer-and-product-json-ld-vs-visible-price-mismatches-3op1",
+      "published": "2026-12-22T07:10:15+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Why AI search engines skip your pricing page: Offer and Prod。Disclosure: I maintain Ongyeol Lab GEO/AEO Audit, a free AI-search readiness checker linked at the end。This article was prepared with AI assistance (Fully Autonomous)"
+    },
+    {
+      "title": "I built a creepy text generator (and no, it's not a font)",
+      "describe": "Turn normal text into creepy glitch text with one slider, then copy and paste it anywhere. Runs in your browser, available in 7 languages. You've probably copied a \"glitch font\" from some website before. Here's the funny part: it isn't a font at all. Glitch text, also called Zalgo or creepy text, is ordinary text with extra marks stacked on each letter. That's why it survives copy and paste. I wanted a simple tool that does just that, so I built one: Glitch Text Generator . Using it Paste your text and drag the \"Craziness level\" slider. At zero nothing happens. The higher you go, the more m...",
+      "media": [],
+      "origin_url": "https://dev.to/brunovt1992/i-built-a-creepy-text-generator-and-no-its-not-a-font-2mb2",
+      "published": "2026-12-22T07:09:51+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】I built a creepy text generator (and no, it's not a font)。Turn normal text into creepy glitch text with one slider, then copy and paste it anywhere。Runs in your browser, available in 7 languages"
+    },
+    {
+      "title": "On Seal, a Cancel Request and a Failed Renewal Look Alike Until You Read Them Separately",
+      "describe": "On Seal, a Cancel Request and a Failed Renewal Look Alike Until You Read Them Separately A Shopify store running subscriptions through Seal sees its exits arrive in one undifferentiated list, and that list lies by omission. One subscriber opened the cancel flow on a Tuesday evening, read the options, and chose to leave. Another never opened anything. Their renewal failed on a card that had been replaced in October, the notices went to an inbox they check monthly, and the subscription ended while they still believed they were a customer. In the dashboard both records say cancelled. In realit...",
+      "media": [],
+      "origin_url": "https://dev.to/swipeagain/on-seal-a-cancel-request-and-a-failed-renewal-look-alike-until-you-read-them-separately-11d7",
+      "published": "2026-12-22T07:09:50+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】On Seal, a Cancel Request and a Failed Renewal Look Alike Un。On Seal, a Cancel Request and a Failed Renewal Look Alike Until You Read Them Separately A Shopify store running subscriptions through Seal sees its exits arrive in one undiffer..."
+    },
+    {
+      "title": "Your 16th testimonial shouldn't cost $29/month: a free Wall of Love maker",
+      "describe": "If you run a small business or freelance, you probably already have kind words from customers — in email, DMs, invoices, chat threads. Showing them should be the easy part. Instead, the popular tools cap the free tier right where it starts to matter: Senja's free plan stops at 15 testimonials, then it's $29/month. Testimonial.to's free plan is 10 text + 2 video testimonials, then $25/month billed yearly. That pricing makes sense if you need collection forms, hosting, and integrations. But if you already have reviews you have permission to show, paying monthly just to display them feels back...",
+      "media": [],
+      "origin_url": "https://dev.to/virabuilds/your-16th-testimonial-shouldnt-cost-29month-a-free-wall-of-love-maker-1m6d",
+      "published": "2026-12-22T07:09:34+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Your 16th testimonial shouldn't cost $29/month: a free Wall 。If you run a small business or freelance, you probably already have kind words from customers — in email, DMs, invoices, chat threads。Showing them should be the easy part"
+    },
+    {
+      "title": "The Font You Ship Is Not the Font Your Users See",
+      "describe": "You picked a beautiful typeface, loaded it with @font-face , and shipped it. Then a user on a slow connection, a different operating system, or a browser with font blocking enabled sees something completely different — and your carefully tuned layout shifts, wraps, or clips. This is not a bug in your CSS. It is how web fonts work: the font you ship is a request, not a guarantee. Here is how to make the fallback experience deliberate instead of accidental. 1. Your fallback stack is a design decision Most stacks are written once and forgotten: body { font-family : \"Inter\" , Arial , sans-serif...",
+      "media": [],
+      "origin_url": "https://dev.to/fontgener/the-font-you-ship-is-not-the-font-your-users-see-1cpb",
+      "published": "2026-12-22T07:09:31+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】The Font You Ship Is Not the Font Your Users See（教程）。You picked a beautiful typeface, loaded it with @font-face , and shipped it。Then a user on a slow connection, a different operating system, or a browser with font blocking enabl..."
+    },
+    {
+      "title": "Học tiếng Anh qua buổi review mã: nói rõ, góp ý nhẹ nhàng",
+      "describe": "Thông tin tài trợ: bài viết này được thực hiện theo yêu cầu có trả phí của WordDeck. Nội dung dưới đây là các tình huống giả định để luyện tập. Khi một nhóm làm việc với đồng nghiệp ở nhiều quốc gia, tiếng Anh khi review code trở thành kỹ năng dùng mỗi ngày. Điều khó không chỉ là từ vựng kỹ thuật, mà còn là cách góp ý sao cho người đọc hiểu vấn đề, không cảm thấy bị chỉ trích và biết bước tiếp theo cần làm gì. Một nhận xét tốt thường có ba phần: quan sát cụ thể, lý do và đề xuất. Ba tình huống thường gặp 1. Hàm quá dài. Thay vì viết “This function is bad”, hãy thử: “This function handles va...",
+      "media": [],
+      "origin_url": "https://dev.to/safia_akter/hoc-tieng-anh-qua-buoi-review-ma-noi-ro-gop-y-nhe-nhang-dme",
+      "published": "2026-12-22T07:09:21+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Học tiếng Anh qua buổi review mã: nói rõ, góp ý nhẹ nhàng。Thông tin tài trợ: bài viết này được thực hiện theo yêu cầu có trả phí của WordDeck。Nội dung dưới đây là các tình huống giả định để luyện tập"
+    },
+    {
+      "title": "Every Number Needs a Receipt: Building a Cited, LLM-Free Due-Diligence Agent on CoinGecko's Onchain API",
+      "describe": "Long-tail token dashboards are good at showing numbers and bad at saying where they came from. Liquidity, holder count, \"safety score\": each one appears on screen with no endpoint, no timestamp, no way to ask \"according to whom, and when?\" Now put an agent on top of that. An agent that invents one figure in a due-diligence memo is worse than no agent, because the memo looks authoritative. A reader who acts on a made-up top-10 holder percentage has been misled by something that read as research. That is the problem we set out to avoid with Radar Agent , a Solana long-tail scout we built for ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnt6n61y1t30zxppyaw3p.png"
+      ],
+      "origin_url": "https://dev.to/yawiofjangia/every-number-needs-a-receipt-building-a-cited-llm-free-due-diligence-agent-on-coingeckos-onchain-n1b",
+      "published": "2026-12-22T07:09:13+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Every Number Needs a Receipt: Building a Cited, LLM-Free Due。Long-tail token dashboards are good at showing numbers and bad at saying where they came from。Liquidity, holder count, \"safety score\": each one appears on screen with no endpoin..."
+    },
+    {
+      "title": "What I learned building a remote MCP server for slow, paid jobs",
+      "describe": "Most MCP examples have a tool that adds two numbers. It answers at once, costs nothing and can't do any harm. Ours aren't like that. I run TripMazer, a travel platform, and our MCP server lets an AI agent do travel jobs: watch a flight until it lands, cut a trip's photos into a video, or phone a hotel with a list of questions. Some of those take minutes. Most cost money. A phone call can't be taken back. These are the five parts that needed real thought. 1. You may not need sessions or streaming A remote server on the streamable HTTP transport can be very plain. Ours keeps no session. Each ...",
+      "media": [],
+      "origin_url": "https://dev.to/tripmazer/what-i-learned-building-a-remote-mcp-server-for-slow-paid-jobs-2al4",
+      "published": "2026-12-22T07:08:59+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】What I learned building a remote MCP server for slow, paid j。Most MCP examples have a tool that adds two numbers。It answers at once, costs nothing and can't do any harm"
+    },
+    {
+      "title": "The resize that makes a file bigger",
+      "describe": "The first time you shrink an image and the file gets bigger, it feels like a bug. It is not. It is the encoder doing exactly what it was asked, on an image that is no longer the one its settings were tuned for. There are three mechanisms, they can stack, and each one leaves a signature you can read in about ten seconds. A resize invents colors Resampling does not copy pixels. Every pixel in the result is computed from a weighted neighborhood of the original, and the value that comes out is usually one that never existed in the source. That matters because of how palette-based formats work. ...",
+      "media": [],
+      "origin_url": "https://dev.to/plainguides/the-resize-that-makes-a-file-bigger-5gho",
+      "published": "2026-12-22T07:08:55+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】The resize that makes a file bigger。The first time you shrink an image and the file gets bigger, it feels like a bug。It is the encoder doing exactly what it was asked, on an image that is no longer the one its set..."
+    }
+  ]
+}

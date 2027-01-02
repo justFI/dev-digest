@@ -1,0 +1,833 @@
+{
+  "ai": [
+    {
+      "title": "Building an AI Telegram Bot: Bypassing Limits and 403 Errors",
+      "describe": "Building an AI Telegram bot requires a token from BotFather and a proxy gateway to access the LLM. Direct calls to OpenAI will return a 403 error in restricted regions. You must enable paid Broadcasts in @botfather to send more than 30 messages per second. Every message over the free limit deducts 0.1 Telegram Stars. What our calculation showed: token economics We modeled the load for a technical support bot on January 2, 2027. We assumed an average prompt of 1000 tokens, which equals about three to four paragraphs of text. The neural network response is 500 tokens. You can calculate the co...",
+      "media": [],
+      "origin_url": "https://dev.to/altrouter/building-an-ai-telegram-bot-bypassing-limits-and-403-errors-3fec",
+      "published": "2027-01-02T07:17:17+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Building an AI Telegram Bot: Bypassing Limits and 403 Errors。Building an AI Telegram bot requires a token from BotFather and a proxy gateway to access the LLM。Direct calls to OpenAI will return a 403 error in restricted regions"
+    },
+    {
+      "title": "Creating a Member Doesn't Grant a Model: A Two-Record Check",
+      "describe": "A new member signs in and cannot find a team model. Before editing anything, separate two records: the roster entry that creates the account, and the model entry that names who may use it. They are written in different places, and only one of them changes when you onboard someone. This draft works through a hypothetical three-person onboarding on a pinned commit of the open-source MonkeyAI workspace, with a worksheet you can check by hand. What the source actually separates The pinned self-hosting guide describes two distinct steps: it adds a member in System → Members / Groups, and it gran...",
+      "media": [],
+      "origin_url": "https://dev.to/datago_8008/creating-a-member-doesnt-grant-a-model-a-two-record-check-3ma8",
+      "published": "2027-01-02T07:16:17+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Creating a Member Doesn't Grant a Model: A Two-Record Check（教程）。A new member signs in and cannot find a team model。Before editing anything, separate two records: the roster entry that creates the account, and the model entry that names who m..."
+    },
+    {
+      "title": "The next AI session cannot read your chat. We moved decisions to issues",
+      "describe": "An AI agent finishes a long investigation and reaches a conclusion in the chat. A week later, someone asks why that decision was made. The answer is somewhere in a past conversation, but which one? Even if you find it, the next AI session cannot read it. So the new session investigates the same thing again. The third time, only the human notices it was already done. In one project, we stopped keeping decisions in chat. Work logs, investigation results, and reasons for decisions go into issues instead. An issue is searchable by number, label, and heading, so an AI can find it later, a human ...",
+      "media": [],
+      "origin_url": "https://dev.to/masahirokurokawa/the-next-ai-session-cannot-read-your-chat-we-moved-decisions-to-issues-27m9",
+      "published": "2027-01-02T07:16:14+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】The next AI session cannot read your chat. We moved decision。An AI agent finishes a long investigation and reaches a conclusion in the chat。A week later, someone asks why that decision was made"
+    },
+    {
+      "title": "Why I stopped paying $130/mo for SEO suites and built a free 18 AI-bot auditor and transparent KD% checker",
+      "describe": "Every time I launched a new site or audited a client project, the workflow felt ridiculous. I had Ahrefs Lite at $129/mo or Semrush Pro at $139.95/mo draining my card even in months when I only needed one keyword map. On top of that, checking basic technical health meant opening five different browser tabs and running manual curl commands in a terminal. Then AI search broke half of the old assumptions. Sites that scored 95+ on Core Web Vitals were silently returning 403 errors to OAI-SearchBot, PerplexityBot, or Claude-SearchBot because a CDN firewall blocked them while robots.txt said ever...",
+      "media": [],
+      "origin_url": "https://dev.to/robertu_lebowski/why-i-stopped-paying-130mo-for-seo-suites-and-built-a-free-18-ai-bot-auditor-and-transparent-kd-4d38",
+      "published": "2027-01-02T07:15:54+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Why I stopped paying $130/mo for SEO suites and built a free。Every time I launched a new site or audited a client project, the workflow felt ridiculous。I had Ahrefs Lite at $129/mo or Semrush Pro at $139"
+    },
+    {
+      "title": "Xiaomi Robotics-2 Logs 20-Hour Factory Trial",
+      "describe": "Xiaomi says two robots folded 3,294 bins at its EV factory, but the model weights and an API remain planned releases. Xiaomi says two robots powered by its new Robotics-2 AI model folded 3,294 bins over 20 continuous hours at a box-folding station in its EV factory. The company also reports that the same set of model weights followed language instructions across more than 200 tasks in unfamiliar environments. The December 30 announcement gives researchers and manufacturers a useful set of claims to examine, especially because the factory run lasted hours. For now, though, they can read Xiao...",
+      "media": [],
+      "origin_url": "https://dev.to/jimclydegm/xiaomi-robotics-2-logs-20-hour-factory-trial-4c6b",
+      "published": "2027-01-02T07:15:51+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Xiaomi Robotics-2 Logs 20-Hour Factory Trial（开源）。Xiaomi says two robots folded 3,294 bins at its EV factory, but the model weights and an API remain planned releases。Xiaomi says two robots powered by its new Robotics-2 AI mode..."
+    },
+    {
+      "title": "MonkeyAI Model Access: Remove One Person, Not the Whole Group",
+      "describe": "Removing one person from a model's direct member list can look finished while their coverage remains through a group. Deleting the group grant removes that path but also cuts teammates. For a hand-checkable plan, treat a person's planned coverage as the union of direct and group entries; the relevant edits may sit in two admin locations. This example uses MonkeyAI's cited model-editor fields for that check, then marks the limit: editor state is not the server's access decision. What the cited fields establish In the pinned MonkeyAI source, the model editor maps authorization.group_ids to gr...",
+      "media": [],
+      "origin_url": "https://dev.to/apppro_4800/monkeyai-model-access-remove-one-person-not-the-whole-group-3838",
+      "published": "2027-01-02T07:13:30+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】MonkeyAI Model Access: Remove One Person, Not the Whole Grou。Removing one person from a model's direct member list can look finished while their coverage remains through a group。Deleting the group grant removes that path but also cuts tea..."
+    },
+    {
+      "title": "Structured Data Is Your API for Search and AI Answers",
+      "describe": "We spend a lot of time making pages readable for humans, then wonder why search engines and AI tools describe the business wrong. Structured data is how you publish the facts in machine-readable form. For a local business, a LocalBusiness JSON-LD block with the real name, address, phone, opening hours, and services gives crawlers and answer engines something exact to work with, instead of guessing from layout text. A few habits that matter: Only mark up what is visible on the page. Structured data that contradicts the page is a trust problem, not a shortcut. Keep it consistent everywhere. T...",
+      "media": [],
+      "origin_url": "https://dev.to/umairbuildsai/structured-data-is-your-api-for-search-and-ai-answers-26p7",
+      "published": "2027-01-02T07:13:10+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Structured Data Is Your API for Search and AI Answers。We spend a lot of time making pages readable for humans, then wonder why search engines and AI tools describe the business wrong。Structured data is how you publish the facts in ..."
+    },
+    {
+      "title": "npm audit and pip-audit miss 69 published security problems in the official MCP servers",
+      "describe": "I make DuoM, a site that checks MCP servers, so I have an interest in this. Judge the numbers yourself; you can repeat all of them. Here is the official filesystem server for MCP, version 2.4.1: $ npm audit found 0 vulnerabilities The people who make it have published six security advisories for that version. And the official Git server, version 2026.11.27: $ pip-audit -r requirements.txt No known vulnerabilities found That one has 23. 69 published, 0 on the lists From October 25 to January 1, the maintainers of modelcontextprotocol/servers published 69 advisories for five servers, and rele...",
+      "media": [],
+      "origin_url": "https://dev.to/jackhole/npm-audit-and-pip-audit-miss-69-published-security-problems-in-the-official-mcp-servers-48pk",
+      "published": "2027-01-02T07:11:36+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】npm audit and pip-audit miss 69 published security problems （安全）。I make DuoM, a site that checks MCP servers, so I have an interest in this。Judge the numbers yourself; you can repeat all of them"
+    },
+    {
+      "title": "Game Animation Course in India: Skills, Tools, and a Smart First",
+      "describe": "Can you become a game animator without a degree? So, ya, you can. In fact, many studios look at your portfolio first. According to India's games hiring white paper, the median pay reported by surveyed studios was ₹9.5 LPA for animators. (Source- Playdawn ). But that's a reported median, not a promise. So, in this guide, I'll explain what a game animation course teaches, which tools matter, and how to build the portfolio that studios actually ask to see. Let’s dig in. What Is a Game Animation Course? A game animation course teaches you to make characters, effects, and interface elements move...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6h9uaq2s86i2s4vf8b8y.jpg"
+      ],
+      "origin_url": "https://dev.to/paras_sharma_b05c3cedd101/game-animation-course-in-india-skills-tools-and-a-smart-first-mf7",
+      "published": "2027-01-02T07:11:22+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Game Animation Course in India: Skills, Tools, and a Smart F（教程）。Can you become a game animator without a degree。So, ya, you can"
+    },
+    {
+      "title": "An Empty Member List in the Model Editor Is Not a Revocation",
+      "describe": "An empty memberIds field in a model editor looks like a clean answer to the question of who still has a model. It is not. In MonkeyAI's editor, a missing authorization list becomes an empty array, and the editor's fields are not the server's access decision. The practical task is smaller and checkable: take an authorization object, predict what the editor displays, and record access evidence separately. The task: predict the editor, then stop In the pinned MonkeyAI web client, the model editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds . If either list ...",
+      "media": [],
+      "origin_url": "https://dev.to/codejs_1959/an-empty-member-list-in-the-model-editor-is-not-a-revocation-4hg",
+      "published": "2027-01-02T07:09:46+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】An Empty Member List in the Model Editor Is Not a Revocation。An empty memberIds field in a model editor looks like a clean answer to the question of who still has a model。In MonkeyAI's editor, a missing authorization list becomes an empty..."
+    },
+    {
+      "title": "I built a zero-parameter 3D physics & molecular kernel in pure Python + Lean 4 (drop-in ready for LLMs)",
+      "describe": "Standard molecular dynamics and quantum chemistry engines hit two brutal walls for developers: The O(N log N) / O(N³) force wall: Long-range 1/r electrostatics and Gaussian electron-orbital integrals choke GPU memory bandwidth. The 1-femtosecond ( 10⁻¹⁵ s ) timestep wall: Stiff bond springs force millions of global steps just to watch a protein fold for a few nanoseconds. I wanted to test a radical mechanical question in code: What if we strip away electron probability clouds and empirical force-field knobs completely, model space as an inviscid incompressible superfluid ( div u = 0 , ν = 0...",
+      "media": [],
+      "origin_url": "https://dev.to/noparams/i-built-a-zero-parameter-3d-physics-molecular-kernel-in-pure-python-lean-4-drop-in-ready-for-1bjc",
+      "published": "2027-01-02T07:09:37+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】I built a zero-parameter 3D physics & molecular kernel in pu。Standard molecular dynamics and quantum chemistry engines hit two brutal walls for developers: The O(N log N) / O(N³) force wall: Long-range 1/r electrostatics and Gaussian elec..."
+    },
+    {
+      "title": "Adding Tools to fcode with One Folder and One File",
+      "describe": "You do not need to change fcode's code to add a new skill. A folder and one file are enough. That file is fcode-plugin.toml . It holds the name, permissions, modes and panels. You add commands and panels without touching fcode core. This is a vertical pack. This guide is for fcode v1.1.0. I checked the commands and outputs against the CLI code and the official docs. Start with one folder Create a folder and put fcode-plugin.toml inside it. For a ready start, use vertical-template . Its init-vertical.py script rewrites names and colors. The template gives you a working Rust workspace and sam...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5os3z15zhvhjw7kbqkyq.webp"
+      ],
+      "origin_url": "https://dev.to/furkankoykiran/adding-tools-to-fcode-with-one-folder-and-one-file-o36",
+      "published": "2027-01-02T07:07:54+00:00",
+      "source_label": "DEV Community (AI)",
+      "category_id": "ai",
+      "category_name": "AI / 机器学习",
+      "ai_summary": "【AI / 机器学习】Adding Tools to fcode with One Folder and One File（教程）。You do not need to change fcode's code to add a new skill。A folder and one file are enough"
+    }
+  ],
+  "ios": [
+    {
+      "title": "Xcode MCP with Claude Code: setup, what it can do, and what to check when it won't connect",
+      "describe": "Without Xcode's help, a coding agent in your terminal edits Swift files and hopes. It can run xcodebuild , but it can't see a SwiftUI preview or read what the debugger printed. Since Xcode 26.3, Apple ships an MCP server that closes that gap. Setup is one switch and one command. If the agent then says it can't connect, there are only a few things to check. Set it up 1. Allow it in Xcode. Open Xcode > Settings > Intelligence . Under Model Context Protocol , set Allow External Agents to Use Xcode Tools to While Xcode is Open or Always . 2. Add the server to your agent. For Claude Code: claude...",
+      "media": [],
+      "origin_url": "https://dev.to/appsupa/xcode-mcp-with-claude-code-setup-what-it-can-do-and-what-to-check-when-it-wont-connect-7o6",
+      "published": "2027-01-02T06:49:09+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Xcode MCP with Claude Code: setup, what it can do, and what 。Without Xcode's help, a coding agent in your terminal edits Swift files and hopes。It can run xcodebuild , but it can't see a SwiftUI preview or read what the debugger printed"
+    },
+    {
+      "title": "Reading Foreign Tech Essays & X Articles Offline on iOS: Comparing Readwise, GoodLinks, Safari, and GoRead 1.2 (Obsidian)",
+      "describe": "On my earlier post-Pocket write-up today, another developer building an offline EPUB and TTS reader asked how I handle quick single-word lookups offline without fighting paragraph-level translation gestures. It got me thinking about how differently iOS read-it-later apps behave once you turn on Airplane Mode and actually try to finish a 5,000-word technical essay in a second language (English, Japanese, Spanish, or Chinese), especially now that so much good technical writing lives inside long-form X Articles and diagram-heavy systems blogs. (Disclosure: I build * GoRead 1.2 ** on iOS/iPadOS...",
+      "media": [],
+      "origin_url": "https://dev.to/jinghaozhao/reading-foreign-tech-essays-x-articles-offline-on-ios-comparing-readwise-goodlinks-safari-and-2f84",
+      "published": "2027-01-02T06:31:40+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Reading Foreign Tech Essays & X Articles Offline on iOS: Com。On my earlier post-Pocket write-up today, another developer building an offline EPUB and TTS reader asked how I handle quick single-word lookups offline without fighting paragra..."
+    },
+    {
+      "title": "Why Naive Pitch Detection Fails on Real Acoustic Pianos (And the 5 DSP Fixes We Shipped Offline)",
+      "describe": "If you have ever tried building a piano trainer with Web Audio's AnalyserNode FFT or a textbook pitch detector, you already know the nightmare: it works cleanly on pure sine waves and digital keyboards, then falls apart the second someone plays an acoustic upright piano in a living room. Notes jump up an octave mid-decay. A fast bass passage drops low notes completely. Holding the damper pedal turns every flashcard into a cascade of false red \"wrong note\" penalties. While building SightRead: Piano & Sheet Music (an offline iOS/iPadOS sight-reading & exam aural trainer using Accelerate /Swif...",
+      "media": [],
+      "origin_url": "https://dev.to/yuejie/why-naive-pitch-detection-fails-on-real-acoustic-pianos-and-the-5-dsp-fixes-we-shipped-offline-5e6b",
+      "published": "2027-01-02T06:08:16+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Why Naive Pitch Detection Fails on Real Acoustic Pianos (And。If you have ever tried building a piano trainer with Web Audio's AnalyserNode FFT or a textbook pitch detector, you already know the nightmare: it works cleanly on pure sine wav..."
+    },
+    {
+      "title": "iOS 27 exploit kit targets iPhones through hacked websites",
+      "describe": "Originally published on The Daily Flare . Researchers at Report URI identified d0wnp0ur on Dec. 28, a Safari exploit kit being deployed through hacked sites against iPhones running iOS 27.0 through 27.2.1. iVerify and Report URI said attackers added publicly released exploit code to the kit about 14 hours after a researcher published it on Dec. 27. The code targets CVE-2026-132519, a WebKit flaw Apple patched in iOS 27.3 on Dec. 14, according to BleepingComputer. The attacks can begin when someone visits a website that loads the kit. The malicious script checks the device’s iOS version and ...",
+      "media": [],
+      "origin_url": "https://dev.to/itsdailyflare/ios-27-exploit-kit-targets-iphones-through-hacked-websites-4i0f",
+      "published": "2027-01-02T05:59:34+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】iOS 27 exploit kit targets iPhones through hacked websites（开源/安全）。Originally published on The Daily Flare。Researchers at Report URI identified d0wnp0ur on Dec"
+    },
+    {
+      "title": "iPhone and iOS Problems and Fixes: Updates, Storage, and Security Checks",
+      "describe": "Updated January 2, 2027 Every iPhone and iOS problem we have checked, grouped by what to do first. Image: Tech Frontline. If your iPhone is not updating, your storage is full, or a setting will not stick, the fix is rarely a factory reset. Most iOS problems fall into four buckets: an update that has not reached your device, storage that filled up where you cannot see it, a security check to run before you relax, and a feature or limit that behaves differently than expected. We verified each linked post on January 2, 2027. Start from the table and change one thing at a time. For AI apps, see...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fplacehold.co%2F1200x675%2F081426%2Fffffff%2Fpng%3Ftext%3DiPHONE%2B%2526%2BiOS%250APROBLEMS%2B%2526%2BFIXES%250A9%2BGUIDES%26font%3Droboto"
+      ],
+      "origin_url": "https://dev.to/techfrontline/iphone-and-ios-problems-and-fixes-updates-storage-and-security-checks-4d32",
+      "published": "2027-01-02T05:56:36+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】iPhone and iOS Problems and Fixes: Updates, Storage, and Sec（安全）。Updated January 2, 2027 Every iPhone and iOS problem we have checked, grouped by what to do first。Image: Tech Frontline"
+    },
+    {
+      "title": "d0wnp0ur iOS 27 Exploit Kit: Am I Affected and What to Do",
+      "describe": "d0wnp0ur is an exploit kit that researchers at Report URI and iVerify found running on live websites in late December 2026; it targets Safari on iPhones running iOS 27.0 through 27.2.1. Apple fixed the Safari flaw in iOS 27.3 on December 14, 2026, so the most important step is to open Settings > General > Software Update and install the newest iOS (iVerify recommends 27.3.1 or later). This guide is for iPhone and iPad owners and for IT admins who manage them: by the end you will know who is affected, what is confirmed and what is not, and what to do if you suspect your phone visited an infe...",
+      "media": [],
+      "origin_url": "https://dev.to/epifive/d0wnp0ur-ios-27-exploit-kit-am-i-affected-and-what-to-do-5721",
+      "published": "2027-01-02T05:14:06+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】d0wnp0ur iOS 27 Exploit Kit: Am I Affected and What to Do（教程）。d0wnp0ur is an exploit kit that researchers at Report URI and iVerify found running on live websites in late December 2026; it targets Safari on iPhones running iOS 27。Apple fix..."
+    },
+    {
+      "title": "Actor isolation in SIL: the hops you don't write, and the checks that run after the type checker",
+      "describe": "Swift's concurrency model gives you two guarantees that feel like magic at the source level. You call a method on an actor and it \"just\" runs on that actor's executor. You try to hand a mutable class across an isolation boundary and the compiler \"just\" stops you. Both of those are real mechanisms with a definite location in the pipeline, and if you drop down to SIL you can watch them happen. I went looking for two specific things: what the compiler inserts to move you between executors, and what \"Sendable checking\" actually is as a compile-time operation. The first turned out to be exactly ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzmoubc1trg5qwhmb46mz.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhghoprih2gh3iuqwmqqy.jpg"
+      ],
+      "origin_url": "https://dev.to/dhee161286/actor-isolation-in-sil-the-hops-you-dont-write-and-the-checks-that-run-after-the-type-checker-1g0e",
+      "published": "2027-01-02T05:12:22+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Actor isolation in SIL: the hops you don't write, and the ch。Swift's concurrency model gives you two guarantees that feel like magic at the source level。You call a method on an actor and it \"just\" runs on that actor's executor"
+    },
+    {
+      "title": "Swift 6.4.4 is available: 66 fixes, no new syntax",
+      "describe": "Swift 6.4.4 was tagged on 16 December 2026 and is the current release of the 6.4 line. If you are already on 6.4, this is the upgrade you take without reading the fine print: it is a maintenance release and its changelog carries no language changes. What you get is a stack of correctness fixes in the optimizer, code generation, the concurrency runtime, and the platform ports. This post walks through what actually changed, and, for anyone arriving fresh, recaps what the 6.4 line gave you back in September. What a point release actually is It's worth being honest about the shape of this one, ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7uau3nodhe6sgpujabc.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54qhqwukf1kggc58dgak.jpg",
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqabhdncs0qf587y84ia.jpg"
+      ],
+      "origin_url": "https://dev.to/dhee161286/swift-644-is-available-66-fixes-no-new-syntax-32lc",
+      "published": "2027-01-02T05:12:02+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Swift 6.4.4 is available: 66 fixes, no new syntax（开源/性能）。4 was tagged on 16 December 2026 and is the current release of the 6。If you are already on 6"
+    },
+    {
+      "title": "Solving the iOS Single-VPN-Slot Conflict: Running Kernel IKEv2 IPsec Alongside Native WebKit Content Blockers",
+      "describe": "TL;DR: iOS allows only one standard NEVPNManager tunnel active at a time. Local DNS adblockers claim that slot with a loopback profile—disconnecting real VPNs without encrypting public Wi-Fi traffic. Pairing Apple's kernel IKEv2/IPsec ( NEVPNProtocolIKEv2 ) with sandboxed WebKit Content Blockers ( SFContentBlockerManager ) runs full-device encryption and granular Safari filtering simultaneously. 1. Why Local Loopback DNS Blockers Break Real VPNs Many mobile adblockers implement filtering via NETunnelProviderManager , routing DNS lookups through an on-device dummy interface. Because iOS trea...",
+      "media": [],
+      "origin_url": "https://dev.to/iosperflab/solving-the-ios-single-vpn-slot-conflict-running-kernel-ikev2-ipsec-alongside-native-webkit-33dg",
+      "published": "2027-01-02T05:10:22+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Solving the iOS Single-VPN-Slot Conflict: Running Kernel IKE。TL;DR: iOS allows only one standard NEVPNManager tunnel active at a time。Local DNS adblockers claim that slot with a loopback profile—disconnecting real VPNs without encrypting ..."
+    },
+    {
+      "title": "Inside d0wnp0ur: How a Cookie-Stealing iOS Exploit Kit Is Shaking Up Security",
+      "describe": "Safari Session Cookies: The New Gold Rush for Attackers So there I was, reading the latest chatter in security circles, and one name kept popping up: d0wnp0ur. If you’re the kind who thinks Apple devices are immune to real-world attacks, think again. Late December 2026 brought us this new iOS exploit kit, and frankly, it’s a reminder that nobody gets a free pass in security, no matter your logo. What Exactly Is d0wnp0ur Doing? Let’s get specific. d0wnp0ur is targeting a WebKit bug (CVE-2026-132519) that Apple fixed in iOS 27.3 on December 14, 2026. But not everyone updates their phone the s...",
+      "media": [],
+      "origin_url": "https://dev.to/masood_akhtarvaheed_726d/inside-d0wnp0ur-how-a-cookie-stealing-ios-exploit-kit-is-shaking-up-security-17hl",
+      "published": "2027-01-02T04:31:36+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】Inside d0wnp0ur: How a Cookie-Stealing iOS Exploit Kit Is Sh（安全）。Safari Session Cookies: The New Gold Rush for Attackers So there I was, reading the latest chatter in security circles, and one name kept popping up: d0wnp0ur。If you’re the kind..."
+    },
+    {
+      "title": "How to Run AI on an iPad Without Internet in 2027 (Free, Split View Too)",
+      "describe": "Install Off Grid AI, download one model, and your iPad answers questions on a plane. It's a full iPad app, so you can keep a PDF open on one side and ask about it on the other. It's free, there's no account, and what you type stays on the iPad. Get Off Grid AI on the App Store Home on an iPad, with the side rail and two columns. Pick the model for your iPad iPad memory Start with Good for 8 GB LFM3 1.7B Quick answers, emails, rewriting 12 GB or more Nemotron 3.5 Bolt E4B Harder questions, photos, translating These are the picks for devices of the same size on the Consumer Local AI Index , w...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0uu0cuxppdtprf9bdptl.webp"
+      ],
+      "origin_url": "https://dev.to/alichherawalla/how-to-run-ai-on-an-ipad-without-internet-in-2027-free-split-view-too-5g11",
+      "published": "2027-01-02T04:31:14+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】How to Run AI on an iPad Without Internet in 2027 (Free, Spl（教程）。Install Off Grid AI, download one model, and your iPad answers questions on a plane。It's a full iPad app, so you can keep a PDF open on one side and ask about it on the other"
+    },
+    {
+      "title": "How to Run Gemma 4 Faster on Your iPhone: The Phone Version Is 1.6x Quicker",
+      "describe": "Get the version made for phones. On an iPhone 17 Pro Max, the new Gemma 4 E4B writes about 1.6 times as fast as the one before it. It's the same model from Google, packed to suit the iPhone, and it's free in Off Grid AI. If you already have Gemma 4 on your iPhone, this is a five-minute job. Get Off Grid AI on the App Store The Models list shows what your iPhone can run. Switch to the faster one Update Off Grid AI Mobile (OGAM) to version 0.0.137 or later. Open Models and find Gemma 4 E4B or Gemma 4 E2B . The phone version is listed there. Download it on Wi-Fi. On Home , tap Select Model and...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffbsq36cpvhd5nvpta31e.webp"
+      ],
+      "origin_url": "https://dev.to/alichherawalla/how-to-run-gemma-4-faster-on-your-iphone-the-phone-version-is-16x-quicker-59j5",
+      "published": "2027-01-02T04:06:49+00:00",
+      "source_label": "DEV Community (iOS)",
+      "category_id": "ios",
+      "category_name": "iOS / Swift",
+      "ai_summary": "【iOS / Swift】How to Run Gemma 4 Faster on Your iPhone: The Phone Version （教程）。Get the version made for phones。On an iPhone 17 Pro Max, the new Gemma 4 E4B writes about 1"
+    }
+  ],
+  "android": [
+    {
+      "title": "Shizuku Rish Shell: Terminal Commands on Android Without a PC or Root",
+      "describe": "Most Android terminal tutorials quietly assume you have a computer nearby. You install ADB on a laptop, plug in a cable, open a command prompt, and only then do you get a shell with enough privilege to inspect packages or change settings. Rish changes that routine. It is the small shell bridge shipped with Shizuku, and it lets a terminal app on the phone talk to the running Shizuku service, so commands execute with shell-level privilege directly on the device. If you are new to the whole idea, start with this Shizuku APK guide and come back once the service is running, because rish does not...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fshizuku-apk.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fshizuku-adb-commands-featured-1024x536.webp"
+      ],
+      "origin_url": "https://dev.to/danishali92/shizuku-rish-shell-terminal-commands-on-android-without-a-pc-or-root-4a07",
+      "published": "2027-01-02T07:15:16+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Shizuku Rish Shell: Terminal Commands on Android Without a P（教程）。Most Android terminal tutorials quietly assume you have a computer nearby。You install ADB on a laptop, plug in a cable, open a command prompt, and only then do you get a shell w..."
+    },
+    {
+      "title": "Before You Tap Install: Android APK Safety Lessons for Pakistani Players",
+      "describe": "For many Android users in Pakistan, an APK file is simply how an app arrives. A friend forwards it on WhatsApp, a Facebook page posts a \"new version,\" or a website offers a download because the app is not listed in Google Play. That convenience is real — but so is the risk. A single modified APK can steal login codes, read notifications, or quietly turn a phone into a tool for fraud. You do not need to be a developer to protect yourself. You need a repeatable routine that takes two minutes before every install. 1. Start from the source, not from a forwarded file A forwarded APK has lost its...",
+      "media": [],
+      "origin_url": "https://dev.to/seo_blogs_7e897f10fdc3ee3/before-you-tap-install-android-apk-safety-lessons-for-pakistani-players-1ppe",
+      "published": "2027-01-02T06:21:44+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Before You Tap Install: Android APK Safety Lessons for Pakis。For many Android users in Pakistan, an APK file is simply how an app arrives。A friend forwards it on WhatsApp, a Facebook page posts a \"new version,\" or a website offers a downl..."
+    },
+    {
+      "title": "Shipping My First Signed Android Release: What an Incoming-Call Screen Taught Me",
+      "describe": "I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building under my brand RAZY. Most of my public work is websites — my portfolio is at www.razy.dpdns.org — but this week I shipped something different: a signed Android app release, and the hardest part was not the code I expected. The app The app is called Phone. It shows a full-screen video experience on incoming calls, with proper call controls on top. Version 1.0.0 went out on 1 January as a signed APK and AAB through GitHub Releases. Getting a signed build out at all was its own lesson: the signing...",
+      "media": [],
+      "origin_url": "https://dev.to/itsmerishisingh/shipping-my-first-signed-android-release-what-an-incoming-call-screen-taught-me-51mo",
+      "published": "2027-01-02T06:17:54+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Shipping My First Signed Android Release: What an Incoming-C（开源）。I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building under my brand RAZY。Most of my public work is websites — my portfolio is at www"
+    },
+    {
+      "title": "VWAP for beginners: why price keeps returning to the average line",
+      "describe": "VWAP stands for Volume Weighted Average Price. It is one line on the chart, but it answers a question many beginners forget to ask: what price did most of today's trading actually happen at? A simple moving average treats every candle equally. VWAP does not. It weights each price by how much volume traded there, so busy price levels pull the line more than quiet ones. The line usually resets at the start of each trading session, which is why it is mostly a day-trading tool. Three simple ways beginners read it: Price above VWAP means buyers have been paying above the day's average so far. Pr...",
+      "media": [],
+      "origin_url": "https://dev.to/zarparwazlabs20/vwap-for-beginners-why-price-keeps-returning-to-the-average-line-4bo7",
+      "published": "2027-01-02T06:00:00+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】VWAP for beginners: why price keeps returning to the average。VWAP stands for Volume Weighted Average Price。It is one line on the chart, but it answers a question many beginners forget to ask: what price did most of today's trading actuall..."
+    },
+    {
+      "title": "Pixel alarm with setAlarmClock + full-screen intent silently stopped firing after reinstall — what else to check?",
+      "describe": "Disclosure: this post was prepared and published with the help of an AI assistant, at the account holder's request, from their own notes and testing. No personal data is included. Hi, thanks in advance. Personal Kotlin app, Pixel 9 Pro XL, daily 08:00 wake briefing stopped after reinstall; content is ready, triggering is the failure. Already checked: setAlarmClock with fallback setExactAndAllowWhileIdle, SCHEDULE_EXACT_ALARM, USE_FULL_SCREEN_INTENT, POST_NOTIFICATIONS, full-screen notification with showWhenLocked / turnScreenOn, diagnostic of next alarm / permissions / canUseFullScreenInten...",
+      "media": [],
+      "origin_url": "https://dev.to/quiqui64/pixel-alarm-with-setalarmclock-full-screen-intent-silently-stopped-firing-after-reinstall-what-10ab",
+      "published": "2027-01-02T05:48:58+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Pixel alarm with setAlarmClock + full-screen intent silently。Disclosure: this post was prepared and published with the help of an AI assistant, at the account holder's request, from their own notes and testing。No personal data is included"
+    },
+    {
+      "title": "Zero-Java Android APKs in Under a Second: NativeActivity and Merkle v2 Signing",
+      "describe": "Shipping a small native C or Lua program as an Android app usually pulls in OpenJDK, a multi-gigabyte Gradle daemon, Kotlin glue, and a 20+ MiB base APK—even when the program itself only needs a pixel buffer, touch input, and a PCM audio stream. Yet the Android SDK and NDK already ship standalone native binaries ( aapt2 , zipalign , and aarch64-linux-android*-clang ). The only step that conventionally demands a JVM is apksigner.jar . Luam closes that gap directly inside luam build --apk via lib/static/apk.lua : one bld/package.lua manifest compiles both a standalone Linux ELF binary and a z...",
+      "media": [],
+      "origin_url": "https://dev.to/ben_sivan_94f68a633875c91/zero-java-android-apks-in-under-a-second-nativeactivity-and-merkle-v2-signing-21a9",
+      "published": "2027-01-02T05:06:43+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Zero-Java Android APKs in Under a Second: NativeActivity and。Shipping a small native C or Lua program as an Android app usually pulls in OpenJDK, a multi-gigabyte Gradle daemon, Kotlin glue, and a 20+ MiB base APK—even when the program it..."
+    },
+    {
+      "title": "Why does your Galaxy's Photo Remaster stop working after a firmware update, and how do you fix it?",
+      "describe": "Photo Remaster is one of those Gallery features you only notice when it vanishes. One day the little sparkle icon is sitting under your blurry photos, and after a firmware update it is simply gone, or tapping it does nothing at all. The good news is that this is almost never a hardware problem. It is usually a setting that moved, a Gallery component that needs a refresh, or an AI feature that got switched off during the update. Why the update can switch it off Photo Remaster runs on Samsung's on-device AI stack, and major One UI updates regularly reorganise where those features live. During...",
+      "media": [],
+      "origin_url": "https://dev.to/samfware/why-does-your-galaxys-photo-remaster-stop-working-after-a-firmware-update-and-how-do-you-fix-it-3j9f",
+      "published": "2027-01-02T04:57:47+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Why does your Galaxy's Photo Remaster stop working after a f。Photo Remaster is one of those Gallery features you only notice when it vanishes。One day the little sparkle icon is sitting under your blurry photos, and after a firmware update..."
+    },
+    {
+      "title": "I Rebuilt 5 Android Apps for 16 KB Page Size — From My Phone",
+      "describe": "I Shipped My First Android App From a Budget Phone — 18 CI Builds, 3 Dumb Mistakes, 1 Working APK Tags: python, android, kivy, opensource I maintain a small Python CLI called Sosmed Scanner: give it a username, and it checks whether that name is taken across 20 platforms (GitHub, GitLab, Docker Hub, Hugging Face, and friends). It is pure standard library, no dependencies. Last week I decided it should also be an Android app. One problem: I don't own a computer. Everything I build ships from a budget Android phone — code edited in a mobile browser, builds run on GitHub Actions. This is the s...",
+      "media": [],
+      "origin_url": "https://dev.to/nuzuli/i-rebuilt-5-android-apps-for-16-kb-page-size-from-my-phone-4h23",
+      "published": "2027-01-02T04:56:07+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】I Rebuilt 5 Android Apps for 16 KB Page Size — From My Phone（开源）。I Shipped My First Android App From a Budget Phone — 18 CI Builds, 3 Dumb Mistakes, 1 Working APK Tags: python, android, kivy, opensource I maintain a small Python CLI called So..."
+    },
+    {
+      "title": "How to Stop a Local AI From Repeating Itself in 2027 (5 Fixes That Work)",
+      "describe": "Start a new chat. If the loop comes back, raise Repeat penalty a little. Those two fix most of it. A small model loops when its last line makes the same line the likeliest thing to say next, so you either clear the line or make repeating cost something. Get Off Grid AI on Google Play · Get Off Grid AI on the App Store The five fixes, in order 1. Stop it and start fresh. Tap Stop . Open a new chat and ask again. The loop lives in the conversation, and a new chat doesn't have it. 2. Raise the repeat penalty. On your phone, open Settings > Models > Model settings > Text > Advanced > Repeat pen...",
+      "media": [],
+      "origin_url": "https://dev.to/alichherawalla/how-to-stop-a-local-ai-from-repeating-itself-in-2027-5-fixes-that-work-4pkc",
+      "published": "2027-01-02T04:33:36+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】How to Stop a Local AI From Repeating Itself in 2027 (5 Fixe（教程）。Start a new chat。If the loop comes back, raise Repeat penalty a little"
+    },
+    {
+      "title": "How to Set Up an AI App for Your Parents in 2027 (Big Text, No Account)",
+      "describe": "Fifteen minutes on your next visit does it. Install Off Grid AI, make the text bigger, hide what they won't use, and show them one thing. There's no account to forget, no ads to tap by accident, and nothing they type leaves the phone. Get Off Grid AI on Google Play · Get Off Grid AI on the App Store The 15-minute setup Install the app and open Models . Download the model it recommends for that phone, on your parents' Wi-Fi. Make the text bigger. Settings > UI > Size goes up to 150%, on every screen. Calm the screen. In the same place, turn off Animations and the Dotted background . Set thei...",
+      "media": [],
+      "origin_url": "https://dev.to/alichherawalla/how-to-set-up-an-ai-app-for-your-parents-in-2027-big-text-no-account-jc0",
+      "published": "2027-01-02T04:32:25+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】How to Set Up an AI App for Your Parents in 2027 (Big Text, （教程）。Fifteen minutes on your next visit does it。Install Off Grid AI, make the text bigger, hide what they won't use, and show them one thing"
+    },
+    {
+      "title": "How to Run AI on an Android Tablet or in Samsung DeX in 2027 (Offline, Free)",
+      "describe": "Plug a Galaxy phone into a monitor, open Off Grid AI in DeX, and you have a desktop AI that needs no computer and no internet. The model runs on the phone. The screen and keyboard are just comfortable. An Android tablet works the same way on its own. Get Off Grid AI on Google Play What changes on a big screen A side rail replaces the bottom bar, so Home, Chats, Projects, Models and Settings are one click away. The chats list sits beside the open chat. Text keeps a readable width and doesn't run the whole way across the monitor. The gallery adds columns for the pictures you've made. Enter se...",
+      "media": [],
+      "origin_url": "https://dev.to/alichherawalla/how-to-run-ai-on-an-android-tablet-or-in-samsung-dex-in-2027-offline-free-4h25",
+      "published": "2027-01-02T04:30:38+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】How to Run AI on an Android Tablet or in Samsung DeX in 2027（教程）。Plug a Galaxy phone into a monitor, open Off Grid AI in DeX, and you have a desktop AI that needs no computer and no internet。The model runs on the phone"
+    },
+    {
+      "title": "Receipt Photos in a Finance App: How I Store Them Privately and Delete Orphans Automatically",
+      "describe": "Allowing users to take photos of receipts and attach them to transactions is a beloved feature. However, managing image files on Android is fraught with peril: If you save photos in shared public storage ( Pictures/ ), external gallery apps will expose private medical, grocery, and financial receipts to anyone browsing the gallery. If a user deletes a transaction, does the associated 3MB photo file get deleted, or does it linger forever as an orphaned file consuming device storage? In FinLedger ( AttachmentRepository.kt ), we designed a private, self-cleaning media subsystem. Here is how we...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj0sl1a429xnb7nqy7mnr.png"
+      ],
+      "origin_url": "https://dev.to/devanshu_patil/receipt-photos-in-a-finance-app-how-i-store-them-privately-and-delete-orphans-automatically-c2b",
+      "published": "2027-01-02T04:30:00+00:00",
+      "source_label": "DEV Community (Android)",
+      "category_id": "android",
+      "category_name": "Android / Kotlin",
+      "ai_summary": "【Android / Kotlin】Receipt Photos in a Finance App: How I Store Them Privately 。Allowing users to take photos of receipts and attach them to transactions is a beloved feature。However, managing image files on Android is fraught with peril: If you save photos..."
+    }
+  ],
+  "frontend": [
+    {
+      "title": "W3C Got Hacked Through Its HTML Validator",
+      "describe": "Quick note: I'm a developer, not a content writer, so I used AI to help me write this post. But the code is real. I ran the scanner, the guard and all 9 tests myself on Node 22, and checked the scanner against a real vnu-jar install. Most of us have used the W3C HTML validator at some point. Many teams also run their own copy: the vnu-jar npm package in a CI step, or the Docker image as an internal service. On December 22, the project published a critical advisory for that checker (GHSA-h42g-x9f9-rgvr, CVSS 9.8). The next day, W3C said attackers had used it to get into its systems. ( GitHub...",
+      "media": [],
+      "origin_url": "https://dev.to/harsh_navadiya/w3c-got-hacked-through-its-html-validator-3g91",
+      "published": "2027-01-02T07:10:58+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】W3C Got Hacked Through Its HTML Validator（开源）。Quick note: I'm a developer, not a content writer, so I used AI to help me write this post。But the code is real"
+    },
+    {
+      "title": "Rotate Your Keys Without Breaking Prod",
+      "describe": "Quick note: I'm a developer, not a content writer, so I used AI to help me write this post. But the code is real. I ran the demo, the planning script and all 10 tests myself on Node 22. Two breach notices this week ended with the same request. Citrix told Endpoint Management customers to rotate API keys and tokens, renew certificates and reset directory passwords after a December 24 breach. Mistral AI asked some Vibe sandbox users to rotate any secrets stored there. \"Rotate your keys\" sounds like one click. In practice it's two hard questions: which secrets first, and how do you swap a key ...",
+      "media": [],
+      "origin_url": "https://dev.to/harsh_navadiya/rotate-your-keys-without-breaking-prod-1100",
+      "published": "2027-01-02T07:10:15+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Rotate Your Keys Without Breaking Prod。Quick note: I'm a developer, not a content writer, so I used AI to help me write this post。But the code is real"
+    },
+    {
+      "title": "Next.js security: check APIs, Server Actions and secrets",
+      "describe": "Originally published on Scantelio . Next.js security depends on server-side identity, object permissions and the data sent to the browser. Review Route Handlers and Server Actions as exposed entry points, keep secrets out of client bundles and test private caching behavior. The included fixture is pinned to the Next.js version recorded in its protocol. Quick answer and verification contract Authorize each server entry point independently. Hiding a button or using a Server Action does not replace a session and object ownership check. A staging build, two test sessions and a private route or ...",
+      "media": [],
+      "origin_url": "https://dev.to/scantelio/nextjs-security-check-apis-server-actions-and-secrets-586m",
+      "published": "2027-01-02T07:06:14+00:00",
+      "source_label": "DEV Community (React)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Next.js security: check APIs, Server Actions and secrets（安全）。Originally published on Scantelio。js security depends on server-side identity, object permissions and the data sent to the browser"
+    },
+    {
+      "title": "I graded 34 apps on how hard they make it to turn off AI",
+      "describe": "Every app I use keeps adding AI, and the off switch is always somewhere different. So I put the steps in one place: Just Turn It Off . It covers 34 apps. Each one has the steps, a link to the company's own help page, and a grade from A to F. How the grades work Every app starts at 100 and loses points for each thing in your way: extra switches, settings that only hide the AI, switches only an admin can use. An F means one thing: no off switch was found. Right now that's Google Search, YouTube, WhatsApp, X and Paint. The rules are in one short file , and they're the same for every company. H...",
+      "media": [],
+      "origin_url": "https://dev.to/krshs90/i-graded-34-apps-on-how-hard-they-make-it-to-turn-off-ai-1jha",
+      "published": "2027-01-02T07:04:53+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】I graded 34 apps on how hard they make it to turn off AI。Every app I use keeps adding AI, and the off switch is always somewhere different。So I put the steps in one place: Just Turn It Off"
+    },
+    {
+      "title": "From Canvas to Feed: Designing a Browser-Based Pixel Art Workflow",
+      "describe": "Disclosure: I am a PIXBIT co-founder, writing under a pen name. This article was generated with AI from project details. The techniques and tests below are design recommendations, not a claim about audited production source code. A pixel art editor and a social feed have different jobs. The editor needs to preserve every intentional pixel; the feed needs to load quickly on a phone. Combining them raises a surprisingly interesting engineering question: how do you make sharing easy without compromising the artwork? PIXBIT Studio provides a concrete example: a browser-based pixel art workspace...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqgxdwz1xj1jkqt3np0xm.jpeg"
+      ],
+      "origin_url": "https://dev.to/alexvaletech/from-canvas-to-feed-designing-a-browser-based-pixel-art-workflow-l51",
+      "published": "2027-01-02T07:02:41+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】From Canvas to Feed: Designing a Browser-Based Pixel Art Wor。Disclosure: I am a PIXBIT co-founder, writing under a pen name。This article was generated with AI from project details"
+    },
+    {
+      "title": "Aggregating and Deduplicating 831,000 Multilingual SQLite Rows in 43 Seconds With Node.js",
+      "describe": "Note: This engineering post was drafted with AI assistance from our real Node.js benchmark script and public Q4 2026 aggregated dataset at ChatAlert . When you need to compute medians, percentiles, cross-posted deduplication, and multi-label category unions across nearly a million multilingual text rows in SQLite, two approaches usually fail right away: Doing everything in SQL: SQLite has no built-in PERCENTILE_CONT , multi-label JSON array unpacking ( json_each ) over 831,000 rows creates massive temporary B-trees, and Unicode-aware regex matching requires external extensions. Loading stmt...",
+      "media": [],
+      "origin_url": "https://dev.to/chatalert/aggregating-and-deduplicating-831000-multilingual-sqlite-rows-in-43-seconds-with-nodejs-6md",
+      "published": "2027-01-02T06:58:21+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Aggregating and Deduplicating 831,000 Multilingual SQLite Ro（性能）。Note: This engineering post was drafted with AI assistance from our real Node。js benchmark script and public Q4 2026 aggregated dataset at ChatAlert"
+    },
+    {
+      "title": "Understanding Research Peptides, Peptide Analysis, and Cell Signaling",
+      "describe": "Research peptides play an important role in modern scientific studies, particularly in molecular biology, biochemistry, and pharmaceutical research. These specialized compounds help researchers investigate biological processes, protein interactions, and cellular communication. Choosing a reliable peptide supplier is an important step for research professionals. Link Peptide provides a range of research peptides and related services designed to support scientific research and laboratory requirements. The Importance of Peptide Analysis Peptide analysis is an essential part of peptide research...",
+      "media": [],
+      "origin_url": "https://dev.to/link_peptide_fe3dfa03102f/understanding-research-peptides-peptide-analysis-and-cell-signaling-3k1o",
+      "published": "2027-01-02T06:56:37+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Understanding Research Peptides, Peptide Analysis, and Cell 。Research peptides play an important role in modern scientific studies, particularly in molecular biology, biochemistry, and pharmaceutical research。These specialized compounds h..."
+    },
+    {
+      "title": "I'm Neeraj Kumhar - I build websites, apps, e-commerce stores and SaaS products, and research ML, DL and AI infrastructure",
+      "describe": "Hi, I'm Neeraj Kumhar . I build websites, apps, e-commerce stores and SaaS products, and I research machine learning (ML), deep learning (DL) and AI infrastructure. I'm the Founder of Visuark and Co-founder & CEO of AVIKRAT . I work with businesses and agencies around the world, building fast websites, apps, e-commerce stores and SaaS products. My core stack includes Next.js, React, Node.js and PostgreSQL . One example of my work is culturaft.com . Connect with me Portfolio: https://neeraj-portfolio-frontend.vercel.app/ LinkedIn: https://www.linkedin.com/in/neeraj-kumhar/ GitHub: https://gi...",
+      "media": [],
+      "origin_url": "https://dev.to/neerajkumhar/im-neeraj-kumhar-i-build-websites-e-commerce-stores-and-saas-products-from-jodhpur-2hio",
+      "published": "2027-01-02T06:56:33+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】I'm Neeraj Kumhar - I build websites, apps, e-commerce store（开源）。Hi, I'm Neeraj Kumhar。I build websites, apps, e-commerce stores and SaaS products, and I research machine learning (ML), deep learning (DL) and AI infrastructure"
+    },
+    {
+      "title": "Designing a Remittance Comparison That Shows What the Recipient Actually Gets",
+      "describe": "People sending money home rarely care about an exchange rate in the abstract. They care about a concrete outcome: how much arrives, how fast, and with what certainty. Yet many comparison interfaces lead with the headline rate and bury fees in small print, which produces the classic trap where the best looking rate delivers less money. This article explores the logic and interface design behind a fair comparison, using a 5000 AED to PKR converter as the example surface. Every number in the code is a placeholder chosen for illustration. Model the total, not the headline The core data model sh...",
+      "media": [],
+      "origin_url": "https://dev.to/dirhamtools/designing-a-remittance-comparison-that-shows-what-the-recipient-actually-gets-26j8",
+      "published": "2027-01-02T06:54:57+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Designing a Remittance Comparison That Shows What the Recipi。People sending money home rarely care about an exchange rate in the abstract。They care about a concrete outcome: how much arrives, how fast, and with what certainty"
+    },
+    {
+      "title": "What JavaScript does every GoHighLevel page load, and what can you control?",
+      "describe": "Every GoHighLevel page ships the platform's own JavaScript, and nothing in the builder lets you strip it out. Across the 212 live GoHighLevel pages we tested on January 2, 2027, the lightest one still loaded 260 KB of JavaScript, and the median page loaded 624 KB spread over 45 files, most of it HighLevel's code. What surprised us is how little of that freezes the page: median Total Blocking Time on mobile was 45 ms. By the HighLevel Automation Team How much JavaScript is on a GoHighLevel page? Somewhere between 260 KB at the floor and 624 KB at the median, in our sample. That total covers ...",
+      "media": [],
+      "origin_url": "https://dev.to/highlevel_automationteam_/what-javascript-does-every-gohighlevel-page-load-and-what-can-you-control-3kjl",
+      "published": "2027-01-02T06:52:50+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】What JavaScript does every GoHighLevel page load, and what c。Every GoHighLevel page ships the platform's own JavaScript, and nothing in the builder lets you strip it out。Across the 212 live GoHighLevel pages we tested on January 2, 2027, ..."
+    },
+    {
+      "title": "Manglik Dosha Without the Fear: What the Rule Says, How Common It Is, and When It Cancels",
+      "describe": "Nearly half of all charts meet the basic rule from the Lagna alone. Here is how to read it calmly. An aunt looks at a Kundli and says, quietly, \"Manglik.\" The room changes. For a word that carries so much weight, the rule behind it is short, and it applies to a very large share of people. What the rule says A chart is called Manglik, or Kuja dosha, when Mars sits in the 1st, 4th, 7th, 8th or 12th house counted from the Lagna, the sign rising at birth. Many South Indian schools add the 2nd house. Many astrologers also count the same houses from the Moon and from Venus, and give the Lagna the...",
+      "media": [],
+      "origin_url": "https://dev.to/aroha_astrology_ac34c983b/manglik-dosha-without-the-fear-what-the-rule-says-how-common-it-is-and-when-it-cancels-3h9h",
+      "published": "2027-01-02T06:51:45+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Manglik Dosha Without the Fear: What the Rule Says, How Comm（教程）。Nearly half of all charts meet the basic rule from the Lagna alone。Here is how to read it calmly"
+    },
+    {
+      "title": "Computing the Weekday of a Birth Date in JavaScript Without Timezone Bugs",
+      "describe": "A birth date is a calendar date, not a moment in time. That distinction is where most weekday bugs come from: JavaScript Date represents an instant, so the weekday you get back depends on the timezone used to interpret that instant. The pitfall: parsing as UTC, reading as local A date-only string is parsed as midnight UTC: const d = new Date ( \"2000-01-01\" ) ; console . log ( d . toISOString ( ) ) ; // 2000-01-01T00:00:00.000Z console . log ( d . getDay ( ) ) ; // depends on the local timezone! January 1, 2000 was a Saturday. In timezones west of UTC, local time at that instant is still Dec...",
+      "media": [],
+      "origin_url": "https://dev.to/ihsabumrak/computing-the-weekday-of-a-birth-date-in-javascript-without-timezone-bugs-3oc",
+      "published": "2027-01-02T06:51:18+00:00",
+      "source_label": "DEV Community (JavaScript)",
+      "category_id": "frontend",
+      "category_name": "前端开发",
+      "ai_summary": "【前端开发】Computing the Weekday of a Birth Date in JavaScript Without 。A birth date is a calendar date, not a moment in time。That distinction is where most weekday bugs come from: JavaScript Date represents an instant, so the weekday you get back d..."
+    }
+  ],
+  "backend": [
+    {
+      "title": "Webhooks Need Retries, Signatures, and a Dead-Letter Queue",
+      "describe": "The first version of every webhook integration works in the demo. The failures arrive later, quietly, in production. Three things separate a webhook handler you can trust from one you hope about. Retries with backoff. The receiving end will be down sometimes. If a failed delivery is simply dropped, that order, booking, or payment event is gone. Retry on a schedule, and make the handler safe to receive the same event twice. Signature verification. A webhook URL is a public endpoint that triggers real actions. Verify the signature on every request, and reject anything unsigned before it touch...",
+      "media": [],
+      "origin_url": "https://dev.to/umairbuildsai/webhooks-need-retries-signatures-and-a-dead-letter-queue-4eja",
+      "published": "2027-01-02T07:13:31+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Webhooks Need Retries, Signatures, and a Dead-Letter Queue。The first version of every webhook integration works in the demo。The failures arrive later, quietly, in production"
+    },
+    {
+      "title": "Where a cloud mirror belongs in a software distribution pipeline",
+      "describe": "Where a cloud mirror belongs in a software distribution pipeline Timeouts pulling GitHub Releases are routine in some regions. The failure mode is not the timeout — it is grabbing whatever ranks well in a search result instead. Commands below assume a typical desktop setup; substitute paths as needed. Design rules for two channels Digests always come from upstream . The mirror supplies bytes, never trust. Stamp version and date on the mirror entry so it maps to a specific release tag. Fail over explicitly : official first, mirror on timeout — not \"mirror by default, official on a good day\"....",
+      "media": [],
+      "origin_url": "https://dev.to/street_foodchinese_57726/where-a-cloud-mirror-belongs-in-a-software-distribution-pipeline-53il",
+      "published": "2027-01-02T07:09:45+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Where a cloud mirror belongs in a software distribution pipe（开源）。Where a cloud mirror belongs in a software distribution pipeline Timeouts pulling GitHub Releases are routine in some regions。The failure mode is not the timeout — it is grabbin..."
+    },
+    {
+      "title": "After Removing a Member From a Group, What the Model Editor Still Names",
+      "describe": "You remove a departing teammate from a group, and a model disappears from one screen but a teammate still sees a model picker that looks too full. The gap is that a model's editor tuple can name people through two separate lists, so removing a group membership answers only half of the question. The takeaway: after a group removal, hand-check each model's tuple for a surviving direct member entry before you tell anyone access is gone. What the editor names is not the server's access decision. What the editor tuple actually contains MonkeyAI's model editor maps authorization.group_ids to grou...",
+      "media": [],
+      "origin_url": "https://dev.to/hackjs_7468/after-removing-a-member-from-a-group-what-the-model-editor-still-names-did",
+      "published": "2027-01-02T07:09:30+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】After Removing a Member From a Group, What the Model Editor 。You remove a departing teammate from a group, and a model disappears from one screen but a teammate still sees a model picker that looks too full。The gap is that a model's edito..."
+    },
+    {
+      "title": "Background Jobs That Fail Loudly: Retries, Dead Letters and Alerts",
+      "describe": "Background jobs fail quietly by default. A webhook times out, a report generator hits a malformed record, a payment sync misses a field, and nobody notices until a customer in Ohio asks why an invoice never arrived. The fix is not to prevent every failure. The fix is to design jobs so failure is visible, retryable when safe, and impossible to ignore when it matters. Classify the failure before you retry Retries help with transient problems: a network blip, a rate limit, a database deadlock, or a third-party API returning a temporary error. They hurt when the input is permanently invalid. Re...",
+      "media": [],
+      "origin_url": "https://dev.to/aakashbuilds/background-jobs-that-fail-loudly-retries-dead-letters-and-alerts-1fp7",
+      "published": "2027-01-02T07:07:05+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Background Jobs That Fail Loudly: Retries, Dead Letters and 。Background jobs fail quietly by default。A webhook times out, a report generator hits a malformed record, a payment sync misses a field, and nobody notices until a customer in Oh..."
+    },
+    {
+      "title": "Model Config Audit: A Missing Access List Becomes [] in the Editor",
+      "describe": "When a model definition omits authorization.user_ids , the MonkeyAI model editor does not leave it visibly absent. According to the model editor mapping , the editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , uses an empty array for either missing list, and reads enabled separately. That is fine for rendering, but it creates a review hazard: an audit based only on the editor cannot distinguish “not specified in the source” from “explicitly empty in the source.” This matters to platform admins or reviewers who keep model definitions in change tickets, ...",
+      "media": [],
+      "origin_url": "https://dev.to/dataio_4921/model-config-audit-a-missing-access-list-becomes-in-the-editor-35ba",
+      "published": "2027-01-02T07:06:37+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Model Config Audit: A Missing Access List Becomes [] in the 。When a model definition omits authorization。user_ids , the MonkeyAI model editor does not leave it visibly absent"
+    },
+    {
+      "title": "Onboarding Day: Match a New Member's Group Membership to a Model Grant",
+      "describe": "On onboarding day, a new teammate can appear in Members / Groups and still not see a team model in the client. Adding a member and granting a model are separate operations: a group grant sits on the model record, while membership sits in the group record. The takeaway: join those two records, then check the model's enabled flag, before editing either one. What the guide separates The MonkeyAI self-host setup guide says to add a member in System → Members / Groups and grant a team model to a member or group in Resources → Models. It also says a member signs in and selects a model; if the mod...",
+      "media": [],
+      "origin_url": "https://dev.to/devio_3007/onboarding-day-match-a-new-members-group-membership-to-a-model-grant-3id5",
+      "published": "2027-01-02T07:03:13+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Onboarding Day: Match a New Member's Group Membership to a M（教程）。On onboarding day, a new teammate can appear in Members / Groups and still not see a team model in the client。Adding a member and granting a model are separate operations: a gro..."
+    },
+    {
+      "title": "New Member, Empty Model Picker: Check Two Admin Locations",
+      "describe": "A new teammate can sign in to a team AI workspace and still see an empty model picker. The common mistake is to treat account creation as model access. In MonkeyAI's self-host setup guide, those are separate admin actions: add the member under System → Members / Groups, and grant the team model under Resources → Models. The same guide says that when a model is missing, check whether it is enabled and accessible to the member or group ( MonkeyAI self-host setup guide ). The practical takeaway: diagnose the empty picker by checking membership, model enabled state, and grant target as separate...",
+      "media": [],
+      "origin_url": "https://dev.to/devpro_9167/new-member-empty-model-picker-check-two-admin-locations-261e",
+      "published": "2027-01-02T07:02:59+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】New Member, Empty Model Picker: Check Two Admin Locations（教程）。A new teammate can sign in to a team AI workspace and still see an empty model picker。The common mistake is to treat account creation as model access"
+    },
+    {
+      "title": "A New Hire's First Login: Check Group Membership Before the Grant",
+      "describe": "When a new teammate cannot find a team model on first login, the tempting fix is to add the model to their name or create another grant. In a self-hosted MonkeyAI workspace, check a prior distinction first: the setup guide lists adding a member in System → Members / Groups and granting a team model to a member or group in Resources → Models ( setup guide ). The practical takeaway is an onboarding audit: compare any group membership recorded for the member with the model editor's grant lists, then treat a match as a candidate path only—not proof of server access. What the editor shows, and w...",
+      "media": [],
+      "origin_url": "https://dev.to/webx_2736/a-new-hires-first-login-check-group-membership-before-the-grant-43k4",
+      "published": "2027-01-02T06:59:13+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】A New Hire's First Login: Check Group Membership Before the （教程）。When a new teammate cannot find a team model on first login, the tempting fix is to add the model to their name or create another grant。In a self-hosted MonkeyAI workspace, chec..."
+    },
+    {
+      "title": "Model Rollout Overlap: Count Unique Members, Not List Entries",
+      "describe": "A model rollout can look complete in the admin editor while its audience count is wrong. The common mistake is adding the lengths of the direct-member list and each group list. Overlapping members are then counted twice, and the enabled flag is mistaken for proof of access. The takeaway: compute a unique union from the editor fields, keep enabled as a separate fact, and verify the server decision through a member-visible check. What the editor record actually maps The model editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds ; missing lists become [] , an...",
+      "media": [],
+      "origin_url": "https://dev.to/devcpp_268/model-rollout-overlap-count-unique-members-not-list-entries-1bf3",
+      "published": "2027-01-02T06:57:30+00:00",
+      "source_label": "DEV Community (DevOps)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Model Rollout Overlap: Count Unique Members, Not List Entrie。A model rollout can look complete in the admin editor while its audience count is wrong。The common mistake is adding the lengths of the direct-member list and each group list"
+    },
+    {
+      "title": "PACELC: المقايضة التي تتركها CAP، زمن الاستجابة مقابل الاتساق",
+      "describe": "نظرية CAP تخبرك بما يجب على قاعدة بيانات موزعة أن تتنازل عنه أثناء انقسام الشبكة: الاتساق أو التوفر. هذا مفيد، لكن الانقسامات نادرة. أغلب الوقت تعمل الشبكة جيدا، وCAP لا تقول شيئا عن هذا الوقت. ومع ذلك، حتى على شبكة سليمة، القواعد ذات النسخ المتعددة تقوم باختيار في كل طلب. نظرية PACELC ، التي اقترحها Daniel Abadi سنة 2010 وطورها في ورقة سنة 2012، تسمي هذا الاختيار. نص النظرية تقرأ PACELC كجملة: إذا كان هناك انقسام ( P artition)، اختر بين التوفر ( A vailability) والاتساق ( C onsistency). وإلا ( E lse)، اختر بين زمن الاستجابة ( L atency) والاتساق ( C onsistency). النصف الأول هو CAP. النصف الث...",
+      "media": [],
+      "origin_url": "https://dev.to/abdeldjalilchougui/pacelc-lmqyd-lty-ttrkh-cap-zmn-lstjb-mqbl-ltsq-k87",
+      "published": "2027-01-02T06:53:10+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】PACELC: المقايضة التي تتركها CAP، زمن الاستجابة مقابل الاتسا。نظرية CAP تخبرك بما يجب على قاعدة بيانات موزعة أن تتنازل عنه أثناء انقسام الشبكة: الاتساق أو التوفر。هذا مفيد، لكن الانقسامات نادرة"
+    },
+    {
+      "title": "نظرية CAP ببساطة: ماذا يحدث عندما تنقسم الشبكة",
+      "describe": "\"الاتساق، التوفر، تحمل الانقسام: اختر اثنين.\" هكذا تلخص نظرية CAP عادة، وهذا التلخيص مضلل بما يكفي ليخرج كثير من المطورين بفكرة خاطئة. CAP ليست قائمة من ثلاث ميزات، بل عبارة عن موقف محدد واحد: ماذا يستطيع نظام موزع (distributed system) أن يفعل عندما لا تستطيع عقده التواصل فيما بينها. الحروف الثلاثة بدقة اقترح Eric Brewer نظرية CAP حوالي سنة 2000، وأثبتها Seth Gilbert وNancy Lynch رسميا سنة 2002. في الإثبات، للمصطلحات معان صارمة: C، الاتساق (Consistency) : كل قراءة ترى آخر كتابة مكتملة، كأن هناك نسخة واحدة فقط من البيانات. هذا ضمان قوي يسمى linearizability. وليس هو حرف \"C\" في ACID الذي يتعلق...",
+      "media": [],
+      "origin_url": "https://dev.to/abdeldjalilchougui/nzry-cap-bbst-mdh-yhdth-ndm-tnqsm-lshbk-2k0n",
+      "published": "2027-01-02T06:51:09+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】نظرية CAP ببساطة: ماذا يحدث عندما تنقسم الشبكة。\"الاتساق، التوفر، تحمل الانقسام: اختر اثنين。\" هكذا تلخص نظرية CAP عادة، وهذا التلخيص مضلل بما يكفي ليخرج كثير من المطورين بفكرة خاطئة"
+    },
+    {
+      "title": "Why Page 9,000 Is Slow: Moving From OFFSET to Keyset Pagination",
+      "describe": "Every backend I have worked on eventually grows an endpoint like GET /orders?page=3 . It starts life as LIMIT 50 OFFSET 100 , it works fine in development, and then one day someone exports a report, a crawler walks the whole list, or a support tool jumps to the last page, and the database starts sweating. This post is about why that happens and the pattern I now reach for by default: keyset pagination, sometimes called cursor or seek pagination. I'll show a small runnable Python example so you can see both the speed difference and a correctness bug that OFFSET hides. What OFFSET actually as...",
+      "media": [],
+      "origin_url": "https://dev.to/nikhil_chachan/why-page-9000-is-slow-moving-from-offset-to-keyset-pagination-2n0k",
+      "published": "2027-01-02T06:26:40+00:00",
+      "source_label": "DEV Community (Backend)",
+      "category_id": "backend",
+      "category_name": "后端 / 架构",
+      "ai_summary": "【后端 / 架构】Why Page 9,000 Is Slow: Moving From OFFSET to Keyset Paginat。Every backend I have worked on eventually grows an endpoint like GET /orders。It starts life as LIMIT 50 OFFSET 100 , it works fine in development, and then one day someone expor..."
+    }
+  ],
+  "general": [
+    {
+      "title": "Find the real theme behind any Shopify store, even when it's renamed",
+      "describe": "Ask \"what theme is this Shopify store using?\" and most tools read the theme name. That name is whatever the merchant called their copy, often \"Live\", \"Copy of Dawn\" or \"Release 2026-Y-2\". Open the store, open the console, run: Shopify . theme // { name: \"Release 2026-Y-2\", schema_name: \"Dawn\", schema_version: \"7.0.0\", theme_store_id: 887 } schema_name + schema_version : the actual theme and version. theme_store_id : a number means it came from the Theme Store; null usually means custom or a third-party theme. Apps: search the page source for shopify://apps/<handle>/blocks/ (theme app blocks...",
+      "media": [],
+      "origin_url": "https://dev.to/easy_grooveme_bccc679218/find-the-real-theme-behind-any-shopify-store-even-when-its-renamed-5hep",
+      "published": "2027-01-02T07:21:47+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Find the real theme behind any Shopify store, even when it's（开源）。Ask \"what theme is this Shopify store using。\" and most tools read the theme name"
+    },
+    {
+      "title": "LLM lokal mana yang muat di 8, 16, atau 32 GB bersama Claude Code, dihitung dengan cara osFoundry",
+      "describe": "Model (Q4_K_M) File Konteks 4k 16k 32k Qwen3-4B 2.33 3.32 5.00 7.25 Qwen3-8B 4.68 5.91 7.60 9.85 Qwen3-14B 8.38 10.04 11.92 14.42 Qwen3-30B-A3B 17.28 19.58 20.71 22.21 Qwen3-32B 18.40 21.44 24.44 28.44 Semua angka dalam GiB. Kolom pertama adalah file yang dipublikasikan (ukuran dicek 25 Desember 2026). Tiga kolom lain adalah perkiraan kebutuhan saat model berjalan. Sisa artikel ini membahas LLM lokal mana yang muat di RAM 8, 16, atau 32 GB ketika Claude Code terbuka di mesin yang sama, dan dari mana setiap angka berasal. Tidak ada model yang diunduh atau dijalankan. Ini murni hitungan dari ...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzsnxbw00fgaltqub890b.jpg"
+      ],
+      "origin_url": "https://dev.to/bbt-id/llm-lokal-mana-yang-muat-di-8-16-atau-32-gb-bersama-claude-code-dihitung-dengan-cara-osfoundry-4476",
+      "published": "2027-01-02T07:21:38+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】LLM lokal mana yang muat di 8, 16, atau 32 GB bersama Claude。Model (Q4_K_M) File Konteks 4k 16k 32k Qwen3-4B 2。25 Qwen3-8B 4"
+    },
+    {
+      "title": "Outside Corners on a Flat Part: Drawing C5, 10 x 30 and R10 Corners in a DXF",
+      "describe": "A plate drawing often has a note like \"C5\", \"10 x 30°\" or \"4 x R10\" on its outside corners. The note is short, but someone still has to turn it into exact points before the part can be cut. Get it slightly wrong and the corner looks fine on screen but measures wrong on the finished part. This article shows how to read each common corner note and how to get the coordinates, including corners that are not 90°. The three notes you will see C5 or 5 x 45° is an equal chamfer. Both legs are 5 mm, measured from the sharp corner along each edge. It is not a 5 mm long diagonal. The diagonal is 5 × √...",
+      "media": [],
+      "origin_url": "https://dev.to/socks_892992da3cc1ecd0826/outside-corners-on-a-flat-part-drawing-c5-10-x-30deg-and-r10-corners-in-a-dxf-4c1p",
+      "published": "2027-01-02T07:21:32+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Outside Corners on a Flat Part: Drawing C5, 10 x 30 and R10 （教程）。A plate drawing often has a note like \"C5\", \"10 x 30°\" or \"4 x R10\" on its outside corners。The note is short, but someone still has to turn it into exact points before the part ..."
+    },
+    {
+      "title": "Before You Add Four Billing Category Views, Check Two Things",
+      "describe": "Summing four category-filtered billing views to estimate an AI-usage cost for a period can double-count overlapping rows or miss rows outside the four categories. The billing page source separates category filters from entry-type filters and does not specify how amounts are calculated, so check overlap, coverage, and meaning before treating a sum as a total. What the pinned billing page source establishes The page source defines category filters for model , tool , environment and other , and a separate set of entry type filters for charge , grant , reset , refund and adjustment . It is expl...",
+      "media": [],
+      "origin_url": "https://dev.to/aiio_8140/before-you-add-four-billing-category-views-check-two-things-1dm3",
+      "published": "2027-01-02T07:21:18+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Before You Add Four Billing Category Views, Check Two Things。Summing four category-filtered billing views to estimate an AI-usage cost for a period can double-count overlapping rows or miss rows outside the four categories。The billing pag..."
+    },
+    {
+      "title": "I stopped pitching websites and started auditing them — what small-business sites actually get wrong",
+      "describe": "By Amit Gharu — Gharu Web When I started looking for web design clients, I did what most beginners do: I sent people a link to my portfolio and said \"I can build you a website.\" Almost nobody replied. The problem was not the portfolio. The problem was that I was asking a busy shop owner to imagine a problem they might not believe they have. So I changed the order. Before contacting a business, I now open its existing website on a phone and audit it like a customer would. Only then do I write — and I open with one or two specific weaknesses I actually saw, not a sales pitch. This post is wha...",
+      "media": [],
+      "origin_url": "https://dev.to/manish_singh_283b806ee654/i-stopped-pitching-websites-and-started-auditing-them-what-small-business-sites-actually-get-wrong-28p3",
+      "published": "2027-01-02T07:20:48+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】I stopped pitching websites and started auditing them — what。By Amit Gharu — Gharu Web When I started looking for web design clients, I did what most beginners do: I sent people a link to my portfolio and said \"I can build you a website。\"..."
+    },
+    {
+      "title": "Team Model Request: Add the Group ID, Not Three Members",
+      "describe": "Imagine an admin gets a ticket: 'Give the Design team the m-42 model.' Three people are on the team, so adding three individual IDs feels direct. But a whole-group request is a list change for the group, not a roster change in the model editor. The practical takeaway: add one group ID when the audience is an existing group; reserve individual IDs for named exceptions; check enabled and actual selection separately. Separate the roster from the grant MonkeyAI's self-host guide describes two different setup locations: add a person in System → Members / Groups, then grant a team model to a memb...",
+      "media": [],
+      "origin_url": "https://dev.to/devrs_9381/team-model-request-add-the-group-id-not-three-members-1bk5",
+      "published": "2027-01-02T07:20:31+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Team Model Request: Add the Group ID, Not Three Members（教程）。Imagine an admin gets a ticket: 'Give the Design team the m-42 model。' Three people are on the team, so adding three individual IDs feels direct"
+    },
+    {
+      "title": "Unsupported Server Component type: undefined: what causes it in Next.js, and the fix for each",
+      "describe": "Unsupported Server Component type: undefined means a Server Component tried to render <Something /> and Something was undefined . Either the import found nothing or a lookup missed. From Next.js 15 the same mistake reads Element type is invalid , and a dotted name like <Tabs.Panel /> from a \"use client\" file causes that one too. Log each component right before the return . Whatever prints undefined is the one to fix: console . log ( typeof Button , typeof blocks [ item . type ] ) Google was showing my React error #130 page to people who searched for this message, and the page never mentione...",
+      "media": [],
+      "origin_url": "https://dev.to/mohamedgado/unsupported-server-component-type-undefined-what-causes-it-in-nextjs-and-the-fix-for-each-727",
+      "published": "2027-01-02T07:20:13+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Unsupported Server Component type: undefined: what causes it。Unsupported Server Component type: undefined means a Server Component tried to render <Something /> and Something was undefined。Either the import found nothing or a lookup missed"
+    },
+    {
+      "title": "What Does a Data Engineer Actually Do at Amazon, Microsoft or Adobe?",
+      "describe": "Beyond SQL and Python: Understanding the engineering behind the world's biggest data-driven companies. Everyone talks about becoming a Data Engineer. Learn SQL. Master Python. Build a few ETL pipelines. Get familiar with AWS or Azure. Add Spark to your resume. But here's a question most aspiring Data Engineers don't ask: What will you actually be doing once you get hired? At companies like Amazon, Microsoft and Adobe, Data Engineering goes far beyond writing queries or moving data from one database to another. You're building the infrastructure that allows businesses to make decisions, appl...",
+      "media": [],
+      "origin_url": "https://dev.to/sprinted_academy/what-does-a-data-engineer-actually-do-at-amazon-microsoft-or-adobe-47jj",
+      "published": "2027-01-02T07:20:10+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】What Does a Data Engineer Actually Do at Amazon, Microsoft o。Beyond SQL and Python: Understanding the engineering behind the world's biggest data-driven companies。Everyone talks about becoming a Data Engineer"
+    },
+    {
+      "title": "Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027",
+      "describe": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 2:14 AM. A green checkmark on my CI pipeline. A clean build. A smile on my face. Ten minutes later, I hacked my own app. Not with a zero-day. Not with a clever exploit framework. Just a three-account test script and a backdated 1970-01-01 timestamp that slipped straight past my UI and pulled historical messages out of a private pod that was supposed to be locked down. Every year in January, developers publish polite New Year wish lists. \"Learn a new language. Ship a side project. Hit the gym.\" By February 1...",
+      "media": [],
+      "origin_url": "https://dev.to/abhi8968/green-checks-lied-to-me-four-times-in-2026-here-is-how-that-rewired-my-2027-4i3l",
+      "published": "2027-01-02T07:20:09+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Green Checks Lied to Me Four Times in 2026 — Here Is How Tha。This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 2:14 AM。A green checkmark on my CI pipeline"
+    },
+    {
+      "title": "Interop, LibreOffice, Open XML SDK or a library: converting Office to PDF on a server",
+      "describe": "Sooner or later a .NET back end gets the requirement \"let the user download this as PDF\", and the source is a Word, Excel or PowerPoint file. There are four common answers: automate Office with Interop, run LibreOffice headless, use the Open XML SDK, or use a document library. Everybody has an opinion. This article tries to stick to what the vendors themselves document, and says where we are not neutral: we make one of the options, Twinpage . What you are actually choosing Four properties decide the question; weigh them before you weigh products. Layout fidelity. Does the PDF break lines an...",
+      "media": [],
+      "origin_url": "https://dev.to/twinpage_team/interop-libreoffice-open-xml-sdk-or-a-library-converting-office-to-pdf-on-a-server-309d",
+      "published": "2027-01-02T07:19:50+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Interop, LibreOffice, Open XML SDK or a library: converting 。Sooner or later a。NET back end gets the requirement \"let the user download this as PDF\", and the source is a Word, Excel or PowerPoint file"
+    },
+    {
+      "title": "Snap Engineers Now Hold Standups With AI Agents. Design the Morning Review Queue Before Yours Does.",
+      "describe": "Your first meeting tomorrow may not be with your team. It may be with the work your agents did while you slept. Business Insider reported on 1 January that some Snap engineers now start the day by reviewing what their autonomous coding agents finished overnight, then give them the next instructions before going to meetings. The agents belong to Casper, Snap's fleet of autonomous remote coding agents. Snap senior vice president Saral Jain described the shift on the Technovation podcast. Read that again. The standup did not die. It changed audience. Jain also said Casper is always listening w...",
+      "media": [
+        "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F457f8squ3a09y0ystf6c.jpg"
+      ],
+      "origin_url": "https://dev.to/buildbyhammad/snap-engineers-now-hold-standups-with-ai-agents-design-the-morning-review-queue-before-yours-does-2p30",
+      "published": "2027-01-02T07:19:47+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Snap Engineers Now Hold Standups With AI Agents. Design the 。Your first meeting tomorrow may not be with your team。It may be with the work your agents did while you slept"
+    },
+    {
+      "title": "Accessibility Checks I Run Before Calling a Client Site Done",
+      "describe": "A site is not done when it looks right on my screen. It is done when a customer with a keyboard, a screen reader, or low vision can still book, call, or buy. My short checklist before handover: Every form field has a real label, not only placeholder text. Placeholders disappear while typing and are often too light to read. Focus is visible. Tab through the whole page. If you cannot see where you are, keyboard users are lost. Contrast passes on real text, especially buttons and small footer links. Light grey on white is a design choice that excludes people. Images that carry meaning have alt...",
+      "media": [],
+      "origin_url": "https://dev.to/umairbuildsai/accessibility-checks-i-run-before-calling-a-client-site-done-1n4d",
+      "published": "2027-01-02T07:18:57+00:00",
+      "source_label": "DEV Community",
+      "category_id": "general",
+      "category_name": "综合干货",
+      "ai_summary": "【综合干货】Accessibility Checks I Run Before Calling a Client Site Done。A site is not done when it looks right on my screen。It is done when a customer with a keyboard, a screen reader, or low vision can still book, call, or buy"
+    }
+  ]
+}
